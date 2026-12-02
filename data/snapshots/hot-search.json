@@ -3,38 +3,38 @@
   "dataset": "hot-search",
   "name": "全网热搜",
   "description": "抖音热榜、微博热搜、百度热搜的当下快照。只有热度与名次，没有播放量与发布时间",
-  "generatedAt": "2026-12-01T16:48:02.343Z",
-  "fetchedAt": "2026-12-01T16:47:24.672Z",
+  "generatedAt": "2026-12-02T22:12:06.380Z",
+  "fetchedAt": "2026-12-02T22:11:21.230Z",
   "mode": "refresh",
-  "count": 148,
+  "count": 150,
   "counts": {
-    "hot-search": 148
+    "hot-search": 150
   },
   "staleAfterMinutes": 120,
   "ageMinutes": 1,
-  "contentHash": "sha256:ffc8ac61631971b0",
-  "collectMs": 1652,
+  "contentHash": "sha256:90860cba99560228",
+  "collectMs": 5290,
   "warnings": [],
   "items": [
     {
-      "id": "douyin:hot:“中餐”申遗成功",
+      "id": "douyin:hot:东部战区就东海战备巡航发声",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "“中餐”申遗成功",
+      "title": "东部战区就东海战备巡航发声",
       "author": null,
-      "url": "https://www.douyin.com/search/%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F",
+      "url": "https://www.douyin.com/search/%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E5%B0%B1%E4%B8%9C%E6%B5%B7%E6%88%98%E5%A4%87%E5%B7%A1%E8%88%AA%E5%8F%91%E5%A3%B0",
       "cover": null,
       "summary": "抖音热榜第 1 位",
       "metrics": {
-        "heat": 11974848,
+        "heat": 11959136,
         "rank": 1,
-        "videoCount": 15
+        "videoCount": 6
       },
       "comments": [],
       "badges": [
         {
           "key": "hot",
-          "label": "🔥 热度 1197.5万",
+          "label": "🔥 热度 1195.9万",
           "tone": "error"
         },
         {
@@ -49,59 +49,28 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 80.78
     },
     {
-      "id": "douyin:hot:U17世界杯国少2:4塞尔维亚",
+      "id": "douyin:hot:巴萨马竞对决悬念拉满了",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "U17世界杯国少2:4塞尔维亚",
+      "title": "巴萨马竞对决悬念拉满了",
       "author": null,
-      "url": "https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E5%B0%912%3A4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
+      "url": "https://www.douyin.com/search/%E5%B7%B4%E8%90%A8%E9%A9%AC%E7%AB%9E%E5%AF%B9%E5%86%B3%E6%82%AC%E5%BF%B5%E6%8B%89%E6%BB%A1%E4%BA%86",
       "cover": null,
       "summary": "抖音热榜第 2 位",
       "metrics": {
-        "heat": 11199444,
+        "heat": 11044004,
         "rank": 2,
-        "videoCount": 15
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 热度 1119.9万",
-          "tone": "error"
-        },
-        {
-          "key": "dark-horse",
-          "label": "📈 前十",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 80.49
-    },
-    {
-      "id": "douyin:hot:发展智能经济新形态新趋势",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "发展智能经济新形态新趋势",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF",
-      "cover": null,
-      "summary": "抖音热榜第 3 位",
-      "metrics": {
-        "heat": 11158436,
-        "rank": 3,
         "videoCount": 1
       },
       "comments": [],
       "badges": [
         {
           "key": "hot",
-          "label": "🔥 热度 1115.8万",
+          "label": "🔥 热度 1104.4万",
           "tone": "error"
         },
         {
@@ -111,20 +80,51 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 80.48
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 80.43
     },
     {
-      "id": "baidu:hot:中央决定任职 省委书记为何还要选举",
+      "id": "douyin:hot:中国首次迈入极高人类发展水平",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "中国首次迈入极高人类发展水平",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3",
+      "cover": null,
+      "summary": "抖音热榜第 3 位",
+      "metrics": {
+        "heat": 10899183,
+        "rank": 3,
+        "videoCount": 5
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 热度 1089.9万",
+          "tone": "error"
+        },
+        {
+          "key": "dark-horse",
+          "label": "📈 前十",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 80.37
+    },
+    {
+      "id": "baidu:hot:华为超6.1万名员工工资升一等",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "中央决定任职 省委书记为何还要选举",
+      "title": "华为超6.1万名员工工资升一等",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%E4%BB%BB%E8%81%8C%20%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E4%B8%BA%E4%BD%95%E8%BF%98%E8%A6%81%E9%80%89%E4%B8%BE",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
-      "summary": "近期多地省级党委换届，省委书记当选消息引发网友疑问：中央已经决定任职，为什么还要选举？中央任命是届中干部调整，保障工作衔接；全会选举是换届法定程序。两项程序并不矛盾，是坚持党管干部、发扬党内民主、落实民主集中制的体现。",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E8%B6%856.1%E4%B8%87%E5%90%8D%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/2c2758bd422ad57a497ceeebf0720edc",
+      "summary": "12月2日，华为发布嘉奖令，授予“鸿蒙生态团队”集体大功连。本次共有61987名员工、9356名研发OD人员获嘉奖。其中61987名员工工资升一等，9356名研发OD人员获两个月工资的特别服务激励。上述奖励自12月2日起生效。",
       "metrics": {
-        "heat": 7809159,
+        "heat": 7807911,
         "rank": 1
       },
       "comments": [],
@@ -141,20 +141,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 78.93
     },
     {
-      "id": "baidu:hot:满身勋章的老兵走了一上午没到检票口",
+      "id": "baidu:hot:沈晓明被查",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "满身勋章的老兵走了一上午没到检票口",
+      "title": "沈晓明被查",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=%E6%BB%A1%E8%BA%AB%E5%8B%8B%E7%AB%A0%E7%9A%84%E8%80%81%E5%85%B5%E8%B5%B0%E4%BA%86%E4%B8%80%E4%B8%8A%E5%8D%88%E6%B2%A1%E5%88%B0%E6%A3%80%E7%A5%A8%E5%8F%A3",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/abafb7732bdb4f9ef9e72bc00a434a31",
-      "summary": "近日，一位满身勋章的老兵到访河南一景区，一路不断被游客拦住合影。他走了一上午，迟迟没能抵达检票口，这件事在网上引发热议，大家纷纷向老兵表达敬意。",
+      "url": "https://www.baidu.com/s?wd=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/644e032ec473063e97a96917b5202295",
+      "summary": "十四届全国人大社会建设委员会副主任委员沈晓明涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
       "metrics": {
-        "heat": 7712548,
+        "heat": 7712785,
         "rank": 2
       },
       "comments": [],
@@ -166,20 +166,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 78.87
     },
     {
-      "id": "baidu:hot:中国人的三餐四季 正被世界看见",
+      "id": "baidu:hot:这四座城承载读懂中国的时间坐标",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "中国人的三餐四季 正被世界看见",
+      "title": "这四座城承载读懂中国的时间坐标",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3%20%E6%AD%A3%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/50ed88094b3d93640447e32097b39e48",
-      "summary": "中国人的每个重要时刻，中餐，从未缺席。柴米油盐，是踏实的相守；三餐四季，是温柔的归处。我们平凡的烟火日常，正在被世界看见。愿中餐的美好，代代相传、岁岁相伴。",
+      "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/ab87393c24247c5b3567d24079621d78",
+      "summary": "西安、北京、上海、深圳，这四座城，何以承载读懂中国的“时间坐标”？近日，本报记者采访了4名外籍人士，以他们的视角讲述这四座城的独特气质。",
       "metrics": {
-        "heat": 7619210,
+        "heat": 7619354,
         "rank": 3
       },
       "comments": [],
@@ -191,20 +191,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 78.82
     },
     {
-      "id": "douyin:hot:让世界见识到中餐的厉害",
+      "id": "douyin:hot:为这口中国味道打call",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "让世界见识到中餐的厉害",
+      "title": "为这口中国味道打call",
       "author": null,
-      "url": "https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3",
+      "url": "https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call",
       "cover": null,
       "summary": "抖音热榜第 4 位",
       "metrics": {
-        "heat": 10901930,
+        "heat": 10848243,
         "rank": 4,
         "videoCount": 4
       },
@@ -212,7 +212,7 @@
       "badges": [
         {
           "key": "hot",
-          "label": "🔥 热度 1090.2万",
+          "label": "🔥 热度 1084.8万",
           "tone": "error"
         },
         {
@@ -222,28 +222,28 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 76.38
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 76.35
     },
     {
-      "id": "douyin:hot:亚冠北京国安0:1拉查武里",
+      "id": "douyin:hot:王楚钦2:1费利克斯勒布伦",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "亚冠北京国安0:1拉查武里",
+      "title": "王楚钦2:1费利克斯勒布伦",
       "author": null,
-      "url": "https://www.douyin.com/search/%E4%BA%9A%E5%86%A0%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%890%3A1%E6%8B%89%E6%9F%A5%E6%AD%A6%E9%87%8C",
+      "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62%3A1%E8%B4%B9%E5%88%A9%E5%85%8B%E6%96%AF%E5%8B%92%E5%B8%83%E4%BC%A6",
       "cover": null,
       "summary": "抖音热榜第 5 位",
       "metrics": {
-        "heat": 10303916,
+        "heat": 10260366,
         "rank": 5,
-        "videoCount": 3
+        "videoCount": 7
       },
       "comments": [],
       "badges": [
         {
           "key": "hot",
-          "label": "🔥 热度 1030.4万",
+          "label": "🔥 热度 1026.0万",
           "tone": "error"
         },
         {
@@ -253,48 +253,53 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 76.13
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 76.11
     },
     {
-      "id": "douyin:hot:金正恩抵达北京",
+      "id": "douyin:hot:“股神”巴菲特去世",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "金正恩抵达北京",
+      "title": "“股神”巴菲特去世",
       "author": null,
-      "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC",
+      "url": "https://www.douyin.com/search/%E2%80%9C%E8%82%A1%E7%A5%9E%E2%80%9D%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96",
       "cover": null,
       "summary": "抖音热榜第 6 位",
       "metrics": {
-        "heat": 9940525,
+        "heat": 10247758,
         "rank": 6,
         "videoCount": 15
       },
       "comments": [],
       "badges": [
         {
+          "key": "hot",
+          "label": "🔥 热度 1024.8万",
+          "tone": "error"
+        },
+        {
           "key": "dark-horse",
           "label": "📈 前十",
           "tone": "primary"
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 75.97
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 76.11
     },
     {
-      "id": "douyin:hot:2026旅行最快乐瞬间",
+      "id": "douyin:hot:最好吃的抖音非遗嘉年华来了",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "2026旅行最快乐瞬间",
+      "title": "最好吃的抖音非遗嘉年华来了",
       "author": null,
-      "url": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4",
+      "url": "https://www.douyin.com/search/%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%98%89%E5%B9%B4%E5%8D%8E%E6%9D%A5%E4%BA%86",
       "cover": null,
       "summary": "抖音热榜第 7 位",
       "metrics": {
-        "heat": 8420100,
+        "heat": 9053843,
         "rank": 7,
-        "videoCount": 8
+        "videoCount": 3
       },
       "comments": [],
       "badges": [
@@ -305,22 +310,22 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 75.25
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 75.57
     },
     {
-      "id": "douyin:hot:被泉州提线木偶戏惊艳到了",
+      "id": "douyin:hot:小张科普视频成国考考题材料",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "被泉州提线木偶戏惊艳到了",
+      "title": "小张科普视频成国考考题材料",
       "author": null,
-      "url": "https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86",
+      "url": "https://www.douyin.com/search/%E5%B0%8F%E5%BC%A0%E7%A7%91%E6%99%AE%E8%A7%86%E9%A2%91%E6%88%90%E5%9B%BD%E8%80%83%E8%80%83%E9%A2%98%E6%9D%90%E6%96%99",
       "cover": null,
       "summary": "抖音热榜第 8 位",
       "metrics": {
-        "heat": 8363018,
+        "heat": 8975001,
         "rank": 8,
-        "videoCount": 2
+        "videoCount": 1
       },
       "comments": [],
       "badges": [
@@ -331,20 +336,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 75.22
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 75.53
     },
     {
-      "id": "douyin:hot:固体草莓奶茶挖着吃好上头",
+      "id": "douyin:hot:王莉霞一审被判无期",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "固体草莓奶茶挖着吃好上头",
+      "title": "王莉霞一审被判无期",
       "author": null,
-      "url": "https://www.douyin.com/search/%E5%9B%BA%E4%BD%93%E8%8D%89%E8%8E%93%E5%A5%B6%E8%8C%B6%E6%8C%96%E7%9D%80%E5%90%83%E5%A5%BD%E4%B8%8A%E5%A4%B4",
+      "url": "https://www.douyin.com/search/%E7%8E%8B%E8%8E%89%E9%9C%9E%E4%B8%80%E5%AE%A1%E8%A2%AB%E5%88%A4%E6%97%A0%E6%9C%9F",
       "cover": null,
       "summary": "抖音热榜第 9 位",
       "metrics": {
-        "heat": 8310607,
+        "heat": 8267836,
         "rank": 9,
         "videoCount": 3
       },
@@ -357,22 +362,22 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 75.2
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 75.17
     },
     {
-      "id": "douyin:hot:天赐杯子默队战胜TCG",
+      "id": "douyin:hot:秋冬高级感出片穿搭",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "天赐杯子默队战胜TCG",
+      "title": "秋冬高级感出片穿搭",
       "author": null,
-      "url": "https://www.douyin.com/search/%E5%A4%A9%E8%B5%90%E6%9D%AF%E5%AD%90%E9%BB%98%E9%98%9F%E6%88%98%E8%83%9CTCG",
+      "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%AB%98%E7%BA%A7%E6%84%9F%E5%87%BA%E7%89%87%E7%A9%BF%E6%90%AD",
       "cover": null,
       "summary": "抖音热榜第 10 位",
       "metrics": {
-        "heat": 8301164,
+        "heat": 8186191,
         "rank": 10,
-        "videoCount": 2
+        "videoCount": 3
       },
       "comments": [],
       "badges": [
@@ -383,20 +388,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 75.19
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 75.13
     },
     {
-      "id": "baidu:hot:首批去鹤岗买房的人现在如何了",
+      "id": "baidu:hot:杭州女子48元租到58平廉租房",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "首批去鹤岗买房的人现在如何了",
+      "title": "杭州女子48元租到58平廉租房",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=%E9%A6%96%E6%89%B9%E5%8E%BB%E9%B9%A4%E5%B2%97%E4%B9%B0%E6%88%BF%E7%9A%84%E4%BA%BA%E7%8E%B0%E5%9C%A8%E5%A6%82%E4%BD%95%E4%BA%86",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/32cecde7169acd991c8061a24cfd5335",
-      "summary": "2019年鹤岗低房价走红，首批购房者里的郑前留在当地做房产中介，见证流量由盛转衰。多数外地买家并未定居，靠本地就业的人大多离开。鹤岗房价分化，并非网上所说的躺平乌托邦。",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A5%B3%E5%AD%9048%E5%85%83%E7%A7%9F%E5%88%B058%E5%B9%B3%E5%BB%89%E7%A7%9F%E6%88%BF",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/5a19de811dbbb3b15e8be48518b4bb53",
+      "summary": "12月1日，杭州公开选房，身患疾病、独自带俩娃的杨女士凭最低生活保障边缘家庭证，选到一套58平方米两居室廉租房，月租仅48元，当场激动落泪。",
       "metrics": {
-        "heat": 7521404,
+        "heat": 7521517,
         "rank": 4
       },
       "comments": [],
@@ -408,20 +413,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 74.76
     },
     {
-      "id": "baidu:hot:为什么大家不爱发朋友圈了",
+      "id": "baidu:hot:50亿“诈骗”案宣判 金龙鱼：坚决不认",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "为什么大家不爱发朋友圈了",
+      "title": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%AE%B6%E4%B8%8D%E7%88%B1%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%E4%BA%86",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/a5372954fc8b6d4227d9abd8e19af6a2",
-      "summary": "11月30日，华中师范大学教授梅志罡就近日热议的“朋友圈集体没动静”话题表示，随着微信好友增多及工作生活交织，人们发布动态时更加谨慎，且缺乏有效互动也会降低分享意愿。他呼吁让分享回归自愿，互动多一些理解与支持。",
+      "url": "https://www.baidu.com/s?wd=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4%20%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/6559c8654a93c70a8ca8f98cd9298781",
+      "summary": "12月1日，金龙鱼发布声明称，不认可安徽省高院对50亿元棕榈油“诈骗”案的二审裁定，将依法申诉。此前，其子公司广州益海一审被判构成合同诈骗罪，金龙鱼坚称广州益海未参与诈骗且操作合规。",
       "metrics": {
-        "heat": 7429119,
+        "heat": 7425826,
         "rank": 5
       },
       "comments": [],
@@ -433,20 +438,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 74.71
     },
     {
-      "id": "baidu:hot:金正恩首次对中国国事访问",
+      "id": "baidu:hot:杨毅硬刚篮协",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "金正恩首次对中国国事访问",
+      "title": "杨毅硬刚篮协",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%9B%BD%E4%BA%8B%E8%AE%BF%E9%97%AE",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/6a387b928a8e1d214b75cddeb28fe30d",
-      "summary": "12月1日下午，中共中央总书记习近平在人民大会堂同来华进行国事访问的朝鲜劳动党总书记金正恩举行会谈仪式。此次访问系金正恩首次对中国进行国事访问。",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/d13380098060536a86a04035e167921b",
+      "summary": "12月2日，中国篮协发声明辟谣男篮队内不和等传言。评论员杨毅转发反讽称干部领导有方、教练员工作出色，打不过纯粹是菜，谁说有问题谁有罪。",
       "metrics": {
-        "heat": 7328631,
+        "heat": 7333099,
         "rank": 6
       },
       "comments": [],
@@ -458,20 +463,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 74.65
     },
     {
-      "id": "baidu:hot:苹果彻底告别刘海屏",
+      "id": "baidu:hot:中国“机器狼群”亮相珠海航展",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "苹果彻底告别刘海屏",
+      "title": "中国“机器狼群”亮相珠海航展",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%BD%BB%E5%BA%95%E5%91%8A%E5%88%AB%E5%88%98%E6%B5%B7%E5%B1%8F",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/4064189ff2ae4a9eb2625804e5e78bb6",
-      "summary": "12月1日，有数码博主晒出了iPhone 18e的机模照片，新机最明显的变化是告别沿用多年的刘海屏，采用与iPhone 17同款的灵动岛设计。随着iPhone 18e的到来，苹果新一代iPhone产品线将彻底告别刘海屏，实现全系“登岛”。",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E2%80%9C%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%BE%A4%E2%80%9D%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/a2d06fecc6f338c6a5d9ce1d8eefa126",
+      "summary": "抢先看！中国“机器狼群”亮相珠海航展，携带各类武器演示协同前进！",
       "metrics": {
-        "heat": 7236312,
+        "heat": 7234303,
         "rank": 7
       },
       "comments": [],
@@ -483,20 +488,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 74.6
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 74.59
     },
     {
-      "id": "baidu:hot:35岁保时捷女销冠再夺第一",
+      "id": "baidu:hot:国产取暖小家电在西班牙火了",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "35岁保时捷女销冠再夺第一",
+      "title": "国产取暖小家电在西班牙火了",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=35%E5%B2%81%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%A5%B3%E9%94%80%E5%86%A0%E5%86%8D%E5%A4%BA%E7%AC%AC%E4%B8%80",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/9f74c7f69fb59ef93ae8d191b083e091",
-      "summary": "12月1日，35岁青岛保时捷中心销售顾问牟倩文拿下11月销冠，跻身全球保时捷销售前100名。其透露收到邀请函，将赴芬兰参加冠军庆典。",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/74657e648db040ed0fc058e05d0c9e41",
+      "summary": "近期，中国制造的取暖小家电在西班牙黑色星期五促销季受到消费者青睐。因当地民众面临生活成本压力，消费趋于谨慎，中国取暖产品凭借好用、灵活、价格亲民及主打局部取暖的优势受到欢迎。",
       "metrics": {
-        "heat": 7143159,
+        "heat": 7139272,
         "rank": 8
       },
       "comments": [],
@@ -508,20 +513,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 74.54
     },
     {
-      "id": "baidu:hot:太飒了！三位歼-11BS女飞行员同框",
+      "id": "baidu:hot:“谢娜盗图”引热议 摄影师致歉",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "太飒了！三位歼-11BS女飞行员同框",
+      "title": "“谢娜盗图”引热议 摄影师致歉",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=%E5%A4%AA%E9%A3%92%E4%BA%86%EF%BC%81%E4%B8%89%E4%BD%8D%E6%AD%BC-11BS%E5%A5%B3%E9%A3%9E%E8%A1%8C%E5%91%98%E5%90%8C%E6%A1%86",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/c952e1de9e51541b39d19a3287f30863",
-      "summary": "12月1日，三位驾驶歼-11BS重型战机的女飞行员同框亮相，飒爽风采引发关注。她们将亮相第十六届珠海航展，驾驶战机进行飞行展示，向大众展现空军女飞行员的实力与风采。",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE%20%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/a4d0a21d105f9818ebe779d732686a3c",
+      "summary": "12月2日，“谢娜盗图”登上热搜。1日谢娜发布港风街拍后，摄影师王燃指其中一张未经授权用其作品做AI融图；拍摄方致歉称素材审核不严，已下架争议图片。",
       "metrics": {
-        "heat": 7040783,
+        "heat": 7039670,
         "rank": 9
       },
       "comments": [],
@@ -533,20 +538,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 74.48
     },
     {
-      "id": "baidu:hot:U17国足2比4不敌塞尔维亚 无缘16强",
+      "id": "baidu:hot:快手被曝新一轮大裁员 比例或达20%",
       "platform": "baidu",
       "category": "hot-search",
-      "title": "U17国足2比4不敌塞尔维亚 无缘16强",
+      "title": "快手被曝新一轮大裁员 比例或达20%",
       "author": null,
-      "url": "https://www.baidu.com/s?wd=U17%E5%9B%BD%E8%B6%B32%E6%AF%944%E4%B8%8D%E6%95%8C%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%20%E6%97%A0%E7%BC%9816%E5%BC%BA",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/a08e2714269cab5d613fe224e7c70a14",
-      "summary": "12月1日晚，2026国际足联U17世界杯1/16决赛，U17国足2比4不敌塞尔维亚，无缘16强。",
+      "url": "https://www.baidu.com/s?wd=%E5%BF%AB%E6%89%8B%E8%A2%AB%E6%9B%9D%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A3%81%E5%91%98%20%E6%AF%94%E4%BE%8B%E6%88%96%E8%BE%BE20%25",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/7d6952c3417f3b4186495358151b253f",
+      "summary": "11月以来，快手开启大范围裁员，涉及主站、海外、安全、商业化等多个部门，赔偿方案从N+1到N+3不等，有员工估算裁员比例或达20%。",
       "metrics": {
-        "heat": 6945993,
+        "heat": 6949060,
         "rank": 10
       },
       "comments": [],
@@ -558,188 +563,958 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 74.42
     },
     {
-      "id": "douyin:hot:上海地铁回应计次票无法激活",
+      "id": "douyin:hot:湖南省委原书记沈晓明被查",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "上海地铁回应计次票无法激活",
+      "title": "湖南省委原书记沈晓明被查",
       "author": null,
-      "url": "https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E5%9B%9E%E5%BA%94%E8%AE%A1%E6%AC%A1%E7%A5%A8%E6%97%A0%E6%B3%95%E6%BF%80%E6%B4%BB",
+      "url": "https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
       "cover": null,
       "summary": "抖音热榜第 11 位",
       "metrics": {
-        "heat": 8263022,
+        "heat": 7835135,
         "rank": 11,
-        "videoCount": 6
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 72.17
-    },
-    {
-      "id": "douyin:hot:XLG官宣ZmjjKK加入",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "XLG官宣ZmjjKK加入",
-      "author": null,
-      "url": "https://www.douyin.com/search/XLG%E5%AE%98%E5%AE%A3ZmjjKK%E5%8A%A0%E5%85%A5",
-      "cover": null,
-      "summary": "抖音热榜第 12 位",
-      "metrics": {
-        "heat": 8124239,
-        "rank": 12,
         "videoCount": 4
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 72.1
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.94
     },
     {
-      "id": "douyin:hot:12月必跳的丁程鑫舞蹈挑战",
+      "id": "douyin:hot:在新疆的每分每秒都超幸福",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "12月必跳的丁程鑫舞蹈挑战",
+      "title": "在新疆的每分每秒都超幸福",
       "author": null,
-      "url": "https://www.douyin.com/search/12%E6%9C%88%E5%BF%85%E8%B7%B3%E7%9A%84%E4%B8%81%E7%A8%8B%E9%91%AB%E8%88%9E%E8%B9%88%E6%8C%91%E6%88%98",
+      "url": "https://www.douyin.com/search/%E5%9C%A8%E6%96%B0%E7%96%86%E7%9A%84%E6%AF%8F%E5%88%86%E6%AF%8F%E7%A7%92%E9%83%BD%E8%B6%85%E5%B9%B8%E7%A6%8F",
       "cover": null,
-      "summary": "抖音热榜第 13 位",
+      "summary": "抖音热榜第 12 位",
       "metrics": {
-        "heat": 7812482,
-        "rank": 13,
-        "videoCount": 6
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.93
-    },
-    {
-      "id": "douyin:hot:丁俊晖击败卡特进16强",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "丁俊晖击败卡特进16强",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%87%BB%E8%B4%A5%E5%8D%A1%E7%89%B9%E8%BF%9B16%E5%BC%BA",
-      "cover": null,
-      "summary": "抖音热榜第 14 位",
-      "metrics": {
-        "heat": 7802446,
-        "rank": 14,
-        "videoCount": 13
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.92
-    },
-    {
-      "id": "douyin:hot:我做表情你配音挑战",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "我做表情你配音挑战",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E6%88%91%E5%81%9A%E8%A1%A8%E6%83%85%E4%BD%A0%E9%85%8D%E9%9F%B3%E6%8C%91%E6%88%98",
-      "cover": null,
-      "summary": "抖音热榜第 15 位",
-      "metrics": {
-        "heat": 7778463,
-        "rank": 15,
+        "heat": 7795249,
+        "rank": 12,
         "videoCount": 1
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.92
+    },
+    {
+      "id": "douyin:hot:蔡徐坤演唱会厚嗓含金量",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "蔡徐坤演唱会厚嗓含金量",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E8%94%A1%E5%BE%90%E5%9D%A4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8E%9A%E5%97%93%E5%90%AB%E9%87%91%E9%87%8F",
+      "cover": null,
+      "summary": "抖音热榜第 13 位",
+      "metrics": {
+        "heat": 7785609,
+        "rank": 13,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 71.91
     },
     {
-      "id": "douyin:hot:在日中国留学生将人推下站台致死",
+      "id": "douyin:hot:当你是最终反派但你状况百出",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "在日中国留学生将人推下站台致死",
+      "title": "当你是最终反派但你状况百出",
       "author": null,
-      "url": "https://www.douyin.com/search/%E5%9C%A8%E6%97%A5%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E5%B0%86%E4%BA%BA%E6%8E%A8%E4%B8%8B%E7%AB%99%E5%8F%B0%E8%87%B4%E6%AD%BB",
+      "url": "https://www.douyin.com/search/%E5%BD%93%E4%BD%A0%E6%98%AF%E6%9C%80%E7%BB%88%E5%8F%8D%E6%B4%BE%E4%BD%86%E4%BD%A0%E7%8A%B6%E5%86%B5%E7%99%BE%E5%87%BA",
+      "cover": null,
+      "summary": "抖音热榜第 14 位",
+      "metrics": {
+        "heat": 7755143,
+        "rank": 14,
+        "videoCount": 10
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.9
+    },
+    {
+      "id": "douyin:hot:我又懵懵懂懂过了一年",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "我又懵懵懂懂过了一年",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E6%88%91%E5%8F%88%E6%87%B5%E6%87%B5%E6%87%82%E6%87%82%E8%BF%87%E4%BA%86%E4%B8%80%E5%B9%B4",
+      "cover": null,
+      "summary": "抖音热榜第 15 位",
+      "metrics": {
+        "heat": 7750090,
+        "rank": 15,
+        "videoCount": 10
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.89
+    },
+    {
+      "id": "douyin:hot:峨眉山女弟子拿下峨眉刺大结果",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "峨眉山女弟子拿下峨眉刺大结果",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E5%B3%A8%E7%9C%89%E5%B1%B1%E5%A5%B3%E5%BC%9F%E5%AD%90%E6%8B%BF%E4%B8%8B%E5%B3%A8%E7%9C%89%E5%88%BA%E5%A4%A7%E7%BB%93%E6%9E%9C",
       "cover": null,
       "summary": "抖音热榜第 16 位",
       "metrics": {
-        "heat": 7753926,
+        "heat": 7737042,
         "rank": 16,
         "videoCount": 3
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.9
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.89
     },
     {
-      "id": "douyin:hot:这婚盲选出来还结不结",
+      "id": "douyin:hot:最强厄尔尼诺12月达最强水平",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "这婚盲选出来还结不结",
+      "title": "最强厄尔尼诺12月达最强水平",
       "author": null,
-      "url": "https://www.douyin.com/search/%E8%BF%99%E5%A9%9A%E7%9B%B2%E9%80%89%E5%87%BA%E6%9D%A5%E8%BF%98%E7%BB%93%E4%B8%8D%E7%BB%93",
+      "url": "https://www.douyin.com/search/%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA12%E6%9C%88%E8%BE%BE%E6%9C%80%E5%BC%BA%E6%B0%B4%E5%B9%B3",
       "cover": null,
       "summary": "抖音热榜第 17 位",
       "metrics": {
-        "heat": 7751518,
+        "heat": 7725003,
         "rank": 17,
-        "videoCount": 6
+        "videoCount": 5
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.89
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.88
     },
     {
-      "id": "douyin:hot:虞书欣云初令切换狠人主母人格",
+      "id": "douyin:hot:蓝战非的韩国旅行实话局",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "虞书欣云初令切换狠人主母人格",
+      "title": "蓝战非的韩国旅行实话局",
       "author": null,
-      "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%BA%91%E5%88%9D%E4%BB%A4%E5%88%87%E6%8D%A2%E7%8B%A0%E4%BA%BA%E4%B8%BB%E6%AF%8D%E4%BA%BA%E6%A0%BC",
+      "url": "https://www.douyin.com/search/%E8%93%9D%E6%88%98%E9%9D%9E%E7%9A%84%E9%9F%A9%E5%9B%BD%E6%97%85%E8%A1%8C%E5%AE%9E%E8%AF%9D%E5%B1%80",
       "cover": null,
       "summary": "抖音热榜第 18 位",
       "metrics": {
-        "heat": 7745530,
+        "heat": 7712169,
         "rank": 18,
         "videoCount": 1
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.89
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.87
     },
     {
-      "id": "douyin:hot:准备给现发团上点才艺",
+      "id": "douyin:hot:明日方舟莫菲丝新神已至",
       "platform": "douyin",
       "category": "hot-search",
-      "title": "准备给现发团上点才艺",
+      "title": "明日方舟莫菲丝新神已至",
       "author": null,
-      "url": "https://www.douyin.com/search/%E5%87%86%E5%A4%87%E7%BB%99%E7%8E%B0%E5%8F%91%E5%9B%A2%E4%B8%8A%E7%82%B9%E6%89%8D%E8%89%BA",
+      "url": "https://www.douyin.com/search/%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E8%8E%AB%E8%8F%B2%E4%B8%9D%E6%96%B0%E7%A5%9E%E5%B7%B2%E8%87%B3",
       "cover": null,
       "summary": "抖音热榜第 19 位",
       "metrics": {
-        "heat": 7734656,
+        "heat": 7710643,
         "rank": 19,
         "videoCount": 3
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.88
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.87
+    },
+    {
+      "id": "douyin:hot:此刻的生活白月光含金量",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "此刻的生活白月光含金量",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E7%99%BD%E6%9C%88%E5%85%89%E5%90%AB%E9%87%91%E9%87%8F",
+      "cover": null,
+      "summary": "抖音热榜第 20 位",
+      "metrics": {
+        "heat": 7707448,
+        "rank": 20,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.87
+    },
+    {
+      "id": "baidu:hot:“金沙江畔有人偷拆成昆铁路”不实",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "“金沙江畔有人偷拆成昆铁路”不实",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%87%91%E6%B2%99%E6%B1%9F%E7%95%94%E6%9C%89%E4%BA%BA%E5%81%B7%E6%8B%86%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E2%80%9D%E4%B8%8D%E5%AE%9E",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/5cfdb6d14ef030b42a9047389f971ba0",
+      "summary": "近日，网传有人偷拆成昆铁路为不实消息，实为隐患整治施工操作不当致桥墩局部受损，主体无碍，现已责令停工并限期修复。",
+      "metrics": {
+        "heat": 6851984,
+        "rank": 11
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.36
+    },
+    {
+      "id": "baidu:hot:巴菲特每天喝5罐可乐",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "巴菲特每天喝5罐可乐",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/a0301849829f19280b3259e837a58580",
+      "summary": "当地时间12月1日，伯克希尔-哈撒韦公司发布讣告称，名誉董事长巴菲特去世，享年96岁。这位积累约1600亿美元财富的“股神”生前以反差强烈的饮食方式闻名：他48年不喝白开水，每天喝5罐可乐，拒吃日料，早餐常吃麦当劳且从不饮酒。",
+      "metrics": {
+        "heat": 6761988,
+        "rank": 12
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.3
+    },
+    {
+      "id": "baidu:hot:杨洋陈都灵新剧被指“职场性骚扰”",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "杨洋陈都灵新剧被指“职场性骚扰”",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E6%9D%A8%E6%B4%8B%E9%99%88%E9%83%BD%E7%81%B5%E6%96%B0%E5%89%A7%E8%A2%AB%E6%8C%87%E2%80%9C%E8%81%8C%E5%9C%BA%E6%80%A7%E9%AA%9A%E6%89%B0%E2%80%9D",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/7b3fc5e5c7dcf983d7e6707924851c44",
+      "summary": "近期，由杨洋、陈都灵领衔主演的电视剧《等风热吻你》开机拍摄。网友曝现场亲密戏视频质疑“职场性骚扰”。12月2日，剧组声明称系有组织编造抹黑，已委托律师取证追责。",
+      "metrics": {
+        "heat": 6668093,
+        "rank": 13
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.24
+    },
+    {
+      "id": "baidu:hot:男子发“确诊艾滋15年”被健身房退卡",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "男子发“确诊艾滋15年”被健身房退卡",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%8F%91%E2%80%9C%E7%A1%AE%E8%AF%8A%E8%89%BE%E6%BB%8B15%E5%B9%B4%E2%80%9D%E8%A2%AB%E5%81%A5%E8%BA%AB%E6%88%BF%E9%80%80%E5%8D%A1",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/0c8f553b34798671f495c06bf39015ce",
+      "summary": "近日，张大花在青岛一健身房赤膊拍照并发动态“确诊艾滋15年”，次日被以“赤膊健身”违规退卡、禁入所有门店。他质疑真因是感染者身份；后品牌方致歉，退还年卡费613.99元并补偿1000元。",
+      "metrics": {
+        "heat": 6566377,
+        "rank": 14
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.17
+    },
+    {
+      "id": "baidu:hot:运-20旁神秘新型战车亮相",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "运-20旁神秘新型战车亮相",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E8%BF%90-20%E6%97%81%E7%A5%9E%E7%A7%98%E6%96%B0%E5%9E%8B%E6%88%98%E8%BD%A6%E4%BA%AE%E7%9B%B8",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/e3077a4c369584c4b807a76049ea2684",
+      "summary": "12月2日，空军多型战机在广东珠海开展首次适应性飞行训练，运油-20A、运-20B压轴登场。空降步战车、空降迫榴炮、空降运兵车……多款新型战车与运-20“同框”，意味着它们能由运-20投送。",
+      "metrics": {
+        "heat": 6475283,
+        "rank": 15
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.11
+    },
+    {
+      "id": "baidu:hot:癌症从“感染型”向“生活型”转变",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "癌症从“感染型”向“生活型”转变",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E7%99%8C%E7%97%87%E4%BB%8E%E2%80%9C%E6%84%9F%E6%9F%93%E5%9E%8B%E2%80%9D%E5%90%91%E2%80%9C%E7%94%9F%E6%B4%BB%E5%9E%8B%E2%80%9D%E8%BD%AC%E5%8F%98",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/d91e1c203f991a4d6f12dd8ef24a0aa8",
+      "summary": "国家癌症中心近日发布数据显示：我国癌症的发病格局正在发生结构性变化——从过去的“感染型癌症”为主，正向“生活型癌症”转变。 换句话说，在防癌的重点上，生活方式正变得越来越关键！",
+      "metrics": {
+        "heat": 6368330,
+        "rank": 16
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 71.04
+    },
+    {
+      "id": "baidu:hot:比亚迪国内首款皮卡来了",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "比亚迪国内首款皮卡来了",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%9B%BD%E5%86%85%E9%A6%96%E6%AC%BE%E7%9A%AE%E5%8D%A1%E6%9D%A5%E4%BA%86",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/24fe6a808c2e9bdca5da73cc4401faff",
+      "summary": "12月2日，比亚迪国内首款皮卡鲨鱼正式上市，放在方程豹品牌旗下，售价21.68万元。",
+      "metrics": {
+        "heat": 6277495,
+        "rank": 17
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 70.98
+    },
+    {
+      "id": "baidu:hot:DeepSeek交出国产芯片最需要的命脉",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "DeepSeek交出国产芯片最需要的命脉",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=DeepSeek%E4%BA%A4%E5%87%BA%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E6%9C%80%E9%9C%80%E8%A6%81%E7%9A%84%E5%91%BD%E8%84%89",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/9498c8b13bbcb8b2226e14bb997a9d0e",
+      "summary": "12月1日，DeepSeek宣布正式开源DeepInfer在华为昇腾平台上的生产级推理代码。这套推理框架已经在真实生产环境中承接DeepSeek V4.1 Flash的大规模用户流量。",
+      "metrics": {
+        "heat": 6181610,
+        "rank": 18
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 70.91
+    },
+    {
+      "id": "baidu:hot:王楚钦打得小勒布伦摔球拍",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "王楚钦打得小勒布伦摔球拍",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%89%93%E5%BE%97%E5%B0%8F%E5%8B%92%E5%B8%83%E4%BC%A6%E6%91%94%E7%90%83%E6%8B%8D",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/975411605dcc6da9810f46c8fd7dfbd5",
+      "summary": "12月2日，混团世界杯，王楚钦以2比1击败F-勒布伦，对手生气摔球拍。",
+      "metrics": {
+        "heat": 6085742,
+        "rank": 19
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 70.84
+    },
+    {
+      "id": "baidu:hot:官方通报风电项目影响兔狲调查结果",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "官方通报风电项目影响兔狲调查结果",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E5%BD%B1%E5%93%8D%E5%85%94%E7%8B%B2%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/8fc7123821635bcfb5d9fb5016534341",
+      "summary": "12月2日晚，甘肃省张掖市甘州区人民政府发布通报。此前，网上反映甘肃黑河润电平山湖风电项目影响兔狲栖息。官方邀请专家团队开展专项监测，初步调查分析表明，风机建成区和未建区域均有兔狲分布，能正常活动、觅食，未受风机影响。目前已采取搭建人工洞穴等措施，下一步将开展长期监测。",
+      "metrics": {
+        "heat": 5987453,
+        "rank": 20
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 70.77
+    },
+    {
+      "id": "douyin:hot:双12还想买买买的我belike",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "双12还想买买买的我belike",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E5%8F%8C12%E8%BF%98%E6%83%B3%E4%B9%B0%E4%B9%B0%E4%B9%B0%E7%9A%84%E6%88%91belike",
+      "cover": null,
+      "summary": "抖音热榜第 21 位",
+      "metrics": {
+        "heat": 7705639,
+        "rank": 21,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.87
+    },
+    {
+      "id": "douyin:hot:黄子韬徐艺洋双视角无间道",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "黄子韬徐艺洋双视角无间道",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E9%BB%84%E5%AD%90%E9%9F%AC%E5%BE%90%E8%89%BA%E6%B4%8B%E5%8F%8C%E8%A7%86%E8%A7%92%E6%97%A0%E9%97%B4%E9%81%93",
+      "cover": null,
+      "summary": "抖音热榜第 22 位",
+      "metrics": {
+        "heat": 7703132,
+        "rank": 22,
+        "videoCount": 2
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.87
+    },
+    {
+      "id": "douyin:hot:张安达6:3淘汰肖国栋会师赵心童",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "张安达6:3淘汰肖国栋会师赵心童",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E5%BC%A0%E5%AE%89%E8%BE%BE6%3A3%E6%B7%98%E6%B1%B0%E8%82%96%E5%9B%BD%E6%A0%8B%E4%BC%9A%E5%B8%88%E8%B5%B5%E5%BF%83%E7%AB%A5",
+      "cover": null,
+      "summary": "抖音热榜第 23 位",
+      "metrics": {
+        "heat": 7702028,
+        "rank": 23,
+        "videoCount": 2
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.87
+    },
+    {
+      "id": "douyin:hot:神厨小福贵庆祝中餐申遗成功",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "神厨小福贵庆祝中餐申遗成功",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E7%A5%9E%E5%8E%A8%E5%B0%8F%E7%A6%8F%E8%B4%B5%E5%BA%86%E7%A5%9D%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F",
+      "cover": null,
+      "summary": "抖音热榜第 24 位",
+      "metrics": {
+        "heat": 7699819,
+        "rank": 24,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.86
+    },
+    {
+      "id": "douyin:hot:火旺一口气官宣16首歌",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "火旺一口气官宣16首歌",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E7%81%AB%E6%97%BA%E4%B8%80%E5%8F%A3%E6%B0%94%E5%AE%98%E5%AE%A316%E9%A6%96%E6%AD%8C",
+      "cover": null,
+      "summary": "抖音热榜第 25 位",
+      "metrics": {
+        "heat": 7678759,
+        "rank": 25,
+        "videoCount": 4
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.85
+    },
+    {
+      "id": "douyin:hot:蛋仔联动干物妹小埋曝光",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "蛋仔联动干物妹小埋曝光",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E8%9B%8B%E4%BB%94%E8%81%94%E5%8A%A8%E5%B9%B2%E7%89%A9%E5%A6%B9%E5%B0%8F%E5%9F%8B%E6%9B%9D%E5%85%89",
+      "cover": null,
+      "summary": "抖音热榜第 26 位",
+      "metrics": {
+        "heat": 7674041,
+        "rank": 26,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.85
+    },
+    {
+      "id": "douyin:hot:众星现身潮汕体验民俗扛标旗",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "众星现身潮汕体验民俗扛标旗",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E4%BC%97%E6%98%9F%E7%8E%B0%E8%BA%AB%E6%BD%AE%E6%B1%95%E4%BD%93%E9%AA%8C%E6%B0%91%E4%BF%97%E6%89%9B%E6%A0%87%E6%97%97",
+      "cover": null,
+      "summary": "抖音热榜第 27 位",
+      "metrics": {
+        "heat": 7673348,
+        "rank": 27,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.85
+    },
+    {
+      "id": "douyin:hot:请选择你的入冬穿搭",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "请选择你的入冬穿搭",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E5%85%A5%E5%86%AC%E7%A9%BF%E6%90%AD",
+      "cover": null,
+      "summary": "抖音热榜第 28 位",
+      "metrics": {
+        "heat": 7672344,
+        "rank": 28,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.85
+    },
+    {
+      "id": "douyin:hot:孙颖莎3:0轻取帕瓦德",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "孙颖莎3:0轻取帕瓦德",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E5%AD%99%E9%A2%96%E8%8E%8E3%3A0%E8%BD%BB%E5%8F%96%E5%B8%95%E7%93%A6%E5%BE%B7",
+      "cover": null,
+      "summary": "抖音热榜第 29 位",
+      "metrics": {
+        "heat": 7671683,
+        "rank": 29,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.85
+    },
+    {
+      "id": "douyin:hot:新声代合唱我乘着风飞过来",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "新声代合唱我乘着风飞过来",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E6%96%B0%E5%A3%B0%E4%BB%A3%E5%90%88%E5%94%B1%E6%88%91%E4%B9%98%E7%9D%80%E9%A3%8E%E9%A3%9E%E8%BF%87%E6%9D%A5",
+      "cover": null,
+      "summary": "抖音热榜第 30 位",
+      "metrics": {
+        "heat": 7670847,
+        "rank": 30,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.85
+    },
+    {
+      "id": "douyin:hot:哈利伯顿复出首球",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "哈利伯顿复出首球",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E5%93%88%E5%88%A9%E4%BC%AF%E9%A1%BF%E5%A4%8D%E5%87%BA%E9%A6%96%E7%90%83",
+      "cover": null,
+      "summary": "抖音热榜第 31 位",
+      "metrics": {
+        "heat": 7668568,
+        "rank": 31,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.85
+    },
+    {
+      "id": "douyin:hot:内马尔：热苏斯就爱炒作博流量",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "内马尔：热苏斯就爱炒作博流量",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E5%86%85%E9%A9%AC%E5%B0%94%EF%BC%9A%E7%83%AD%E8%8B%8F%E6%96%AF%E5%B0%B1%E7%88%B1%E7%82%92%E4%BD%9C%E5%8D%9A%E6%B5%81%E9%87%8F",
+      "cover": null,
+      "summary": "抖音热榜第 32 位",
+      "metrics": {
+        "heat": 7663866,
+        "rank": 32,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:DRG来天赐杯当擂主了",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "DRG来天赐杯当擂主了",
+      "author": null,
+      "url": "https://www.douyin.com/search/DRG%E6%9D%A5%E5%A4%A9%E8%B5%90%E6%9D%AF%E5%BD%93%E6%93%82%E4%B8%BB%E4%BA%86",
+      "cover": null,
+      "summary": "抖音热榜第 33 位",
+      "metrics": {
+        "heat": 7662247,
+        "rank": 33,
+        "videoCount": 2
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:长大系列迎来最权威的黄景瑜",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "长大系列迎来最权威的黄景瑜",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E9%95%BF%E5%A4%A7%E7%B3%BB%E5%88%97%E8%BF%8E%E6%9D%A5%E6%9C%80%E6%9D%83%E5%A8%81%E7%9A%84%E9%BB%84%E6%99%AF%E7%91%9C",
+      "cover": null,
+      "summary": "抖音热榜第 34 位",
+      "metrics": {
+        "heat": 7655187,
+        "rank": 34,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:王者荣耀王维新皮肤翠染春山",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "王者荣耀王维新皮肤翠染春山",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E7%8E%8B%E7%BB%B4%E6%96%B0%E7%9A%AE%E8%82%A4%E7%BF%A0%E6%9F%93%E6%98%A5%E5%B1%B1",
+      "cover": null,
+      "summary": "抖音热榜第 35 位",
+      "metrics": {
+        "heat": 7654329,
+        "rank": 35,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:冬日马甲穿搭太时髦了",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "冬日马甲穿搭太时髦了",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E9%A9%AC%E7%94%B2%E7%A9%BF%E6%90%AD%E5%A4%AA%E6%97%B6%E9%AB%A6%E4%BA%86",
+      "cover": null,
+      "summary": "抖音热榜第 36 位",
+      "metrics": {
+        "heat": 7652234,
+        "rank": 36,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:王一博解锁汽水音乐新身份",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "王一博解锁汽水音乐新身份",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E7%8E%8B%E4%B8%80%E5%8D%9A%E8%A7%A3%E9%94%81%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90%E6%96%B0%E8%BA%AB%E4%BB%BD",
+      "cover": null,
+      "summary": "抖音热榜第 37 位",
+      "metrics": {
+        "heat": 7652164,
+        "rank": 37,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:祝贺“中餐”申遗成功",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "祝贺“中餐”申遗成功",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E7%A5%9D%E8%B4%BA%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F",
+      "cover": null,
+      "summary": "抖音热榜第 38 位",
+      "metrics": {
+        "heat": 7651886,
+        "rank": 38,
+        "videoCount": 9
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:挑战叠加磁悬浮妆特效",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "挑战叠加磁悬浮妆特效",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E6%8C%91%E6%88%98%E5%8F%A0%E5%8A%A0%E7%A3%81%E6%82%AC%E6%B5%AE%E5%A6%86%E7%89%B9%E6%95%88",
+      "cover": null,
+      "summary": "抖音热榜第 39 位",
+      "metrics": {
+        "heat": 7651127,
+        "rank": 39,
+        "videoCount": 7
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:巩俐首部剧集正式官宣",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "巩俐首部剧集正式官宣",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E5%B7%A9%E4%BF%90%E9%A6%96%E9%83%A8%E5%89%A7%E9%9B%86%E6%AD%A3%E5%BC%8F%E5%AE%98%E5%AE%A3",
+      "cover": null,
+      "summary": "抖音热榜第 40 位",
+      "metrics": {
+        "heat": 7650791,
+        "rank": 40,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:株洲文旅评论区已经乱成一锅粥",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "株洲文旅评论区已经乱成一锅粥",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E6%A0%AA%E6%B4%B2%E6%96%87%E6%97%85%E8%AF%84%E8%AE%BA%E5%8C%BA%E5%B7%B2%E7%BB%8F%E4%B9%B1%E6%88%90%E4%B8%80%E9%94%85%E7%B2%A5",
+      "cover": null,
+      "summary": "抖音热榜第 41 位",
+      "metrics": {
+        "heat": 7647820,
+        "rank": 41,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.84
+    },
+    {
+      "id": "douyin:hot:雷神最强形态即将登场复联5",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "雷神最强形态即将登场复联5",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E9%9B%B7%E7%A5%9E%E6%9C%80%E5%BC%BA%E5%BD%A2%E6%80%81%E5%8D%B3%E5%B0%86%E7%99%BB%E5%9C%BA%E5%A4%8D%E8%81%945",
+      "cover": null,
+      "summary": "抖音热榜第 42 位",
+      "metrics": {
+        "heat": 7645280,
+        "rank": 42,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.83
+    },
+    {
+      "id": "douyin:hot:云南车牌山歌越听越上头",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "云南车牌山歌越听越上头",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E4%BA%91%E5%8D%97%E8%BD%A6%E7%89%8C%E5%B1%B1%E6%AD%8C%E8%B6%8A%E5%90%AC%E8%B6%8A%E4%B8%8A%E5%A4%B4",
+      "cover": null,
+      "summary": "抖音热榜第 43 位",
+      "metrics": {
+        "heat": 7643179,
+        "rank": 43,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.83
+    },
+    {
+      "id": "douyin:hot:耐穿耐看的冬日穿搭",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "耐穿耐看的冬日穿搭",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E8%80%90%E7%A9%BF%E8%80%90%E7%9C%8B%E7%9A%84%E5%86%AC%E6%97%A5%E7%A9%BF%E6%90%AD",
+      "cover": null,
+      "summary": "抖音热榜第 44 位",
+      "metrics": {
+        "heat": 7642633,
+        "rank": 44,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.83
+    },
+    {
+      "id": "douyin:hot:三角洲纸壳子阴人指南",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "三角洲纸壳子阴人指南",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E7%BA%B8%E5%A3%B3%E5%AD%90%E9%98%B4%E4%BA%BA%E6%8C%87%E5%8D%97",
+      "cover": null,
+      "summary": "抖音热榜第 45 位",
+      "metrics": {
+        "heat": 7641517,
+        "rank": 45,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.83
+    },
+    {
+      "id": "douyin:hot:韩系知性风穿出清冷温柔",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "韩系知性风穿出清冷温柔",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E9%9F%A9%E7%B3%BB%E7%9F%A5%E6%80%A7%E9%A3%8E%E7%A9%BF%E5%87%BA%E6%B8%85%E5%86%B7%E6%B8%A9%E6%9F%94",
+      "cover": null,
+      "summary": "抖音热榜第 46 位",
+      "metrics": {
+        "heat": 7635731,
+        "rank": 46,
+        "videoCount": 3
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.83
+    },
+    {
+      "id": "douyin:hot:坐雪地摩托追长白山落日",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "坐雪地摩托追长白山落日",
+      "author": null,
+      "url": "https://www.douyin.com/search/%E5%9D%90%E9%9B%AA%E5%9C%B0%E6%91%A9%E6%89%98%E8%BF%BD%E9%95%BF%E7%99%BD%E5%B1%B1%E8%90%BD%E6%97%A5",
+      "cover": null,
+      "summary": "抖音热榜第 47 位",
+      "metrics": {
+        "heat": 7634174,
+        "rank": 47,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.83
+    },
+    {
+      "id": "douyin:hot:IVE五周年全员接力亮相",
+      "platform": "douyin",
+      "category": "hot-search",
+      "title": "IVE五周年全员接力亮相",
+      "author": null,
+      "url": "https://www.douyin.com/search/IVE%E4%BA%94%E5%91%A8%E5%B9%B4%E5%85%A8%E5%91%98%E6%8E%A5%E5%8A%9B%E4%BA%AE%E7%9B%B8",
+      "cover": null,
+      "summary": "抖音热榜第 48 位",
+      "metrics": {
+        "heat": 7632502,
+        "rank": 48,
+        "videoCount": 1
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 68.83
     },
     {
       "id": "douyin:hot:雪化作泪滴",
@@ -749,779 +1524,599 @@
       "author": null,
       "url": "https://www.douyin.com/search/%E9%9B%AA%E5%8C%96%E4%BD%9C%E6%B3%AA%E6%BB%B4",
       "cover": null,
-      "summary": "抖音热榜第 20 位",
+      "summary": "抖音热榜第 49 位",
       "metrics": {
-        "heat": 7720356,
-        "rank": 20,
+        "heat": 7629838,
+        "rank": 49,
         "videoCount": 10
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.88
-    },
-    {
-      "id": "baidu:hot:“石门桔子含致癌物”不实",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "“石门桔子含致癌物”不实",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%9F%B3%E9%97%A8%E6%A1%94%E5%AD%90%E5%90%AB%E8%87%B4%E7%99%8C%E7%89%A9%E2%80%9D%E4%B8%8D%E5%AE%9E",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/9960f8a241e84ddf329f5dbe13b571be",
-      "summary": "近日，网传石门桔子因土质问题含致癌物不能吃是谣言。当地柑橘、土壤抽检均达标，发帖人余某某虚构信息，已被公安机关依法处罚。",
-      "metrics": {
-        "heat": 6854346,
-        "rank": 11
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.36
-    },
-    {
-      "id": "baidu:hot:杭州一电车起火 193秒发生7次爆炸",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "杭州一电车起火 193秒发生7次爆炸",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E4%B8%80%E7%94%B5%E8%BD%A6%E8%B5%B7%E7%81%AB%20193%E7%A7%92%E5%8F%91%E7%94%9F7%E6%AC%A1%E7%88%86%E7%82%B8",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/ebf3dbfacc984f7a660d04169cc22856",
-      "summary": "11月30日凌晨，浙江临平花园路一辆电车起火，193秒内连发7次爆炸。车内逃出一男一女，女子头发烧焦、面部烧伤，已送医。监控显示00：20两人到超市求助报警，随后车辆多次爆炸。事故还波及周边两辆燃油车。",
-      "metrics": {
-        "heat": 6762211,
-        "rank": 12
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.3
-    },
-    {
-      "id": "baidu:hot:24岁女主播深夜遭人入室杀害",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "24岁女主播深夜遭人入室杀害",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=24%E5%B2%81%E5%A5%B3%E4%B8%BB%E6%92%AD%E6%B7%B1%E5%A4%9C%E9%81%AD%E4%BA%BA%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/d870b4bfd83be5995f388b1bbcdc6dec",
-      "summary": "11月29日媒体核实获悉，长沙一名24岁女主播深夜遭入室杀害，嫌疑人已被警方抓捕。此前，事发于22日晚，住在1楼的女主播被爬窗入室的嫌疑人杀害，两人互不认识。据悉，事发小区为开放性安置小区，嫌疑人非小区居民。目前警方已介入调查处理。",
-      "metrics": {
-        "heat": 6657028,
-        "rank": 13
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.23
-    },
-    {
-      "id": "baidu:hot:狂刷100多部AI短剧后脸盲了",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "狂刷100多部AI短剧后脸盲了",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E7%8B%82%E5%88%B7100%E5%A4%9A%E9%83%A8AI%E7%9F%AD%E5%89%A7%E5%90%8E%E8%84%B8%E7%9B%B2%E4%BA%86",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/94cd7c1ab9980d1547c6d779b60d6e52",
-      "summary": "狂刷百部AI短剧后出现“脸盲”？此现象系制作方为降低算力成本及规避肖像权侵权风险所致。此前，红果平台已于7月和10月发文治理同质化问题。目前，吴启华等演员已通过授权个人肖像拍AI影视开拓新收益。",
-      "metrics": {
-        "heat": 6573149,
-        "rank": 14
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.18
-    },
-    {
-      "id": "baidu:hot:人均60元的韩餐漂亮饭正在攻占县城",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "人均60元的韩餐漂亮饭正在攻占县城",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E5%9D%8760%E5%85%83%E7%9A%84%E9%9F%A9%E9%A4%90%E6%BC%82%E4%BA%AE%E9%A5%AD%E6%AD%A3%E5%9C%A8%E6%94%BB%E5%8D%A0%E5%8E%BF%E5%9F%8E",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/e69eae8150ce2805ba9a0252d0149ed1",
-      "summary": "近期，新派韩餐将人均60元的“漂亮饭”推向县城等下沉市场。“三姐弟”等品牌靠标准化降低大厨依赖跑通盈利，此举契合下沉市场重性价比需求，预计到2027年中国韩料市场规模有望突破800亿元。",
-      "metrics": {
-        "heat": 6469155,
-        "rank": 15
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.11
-    },
-    {
-      "id": "baidu:hot:香港突发劫案 约200只劳力士手表被抢",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "香港突发劫案 约200只劳力士手表被抢",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E7%AA%81%E5%8F%91%E5%8A%AB%E6%A1%88%20%E7%BA%A6200%E5%8F%AA%E5%8A%B3%E5%8A%9B%E5%A3%AB%E6%89%8B%E8%A1%A8%E8%A2%AB%E6%8A%A2",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/90895e817f9788c4886fc89a898c6ba9",
-      "summary": "12月1日，香港一名外籍男子走出大厦时遭两名黑衣劫匪拦截。当事人反抗但寡不敌众，两个装有名表的行李箱被抢走。受害者报案称损失约200只劳力士手表。目前，警方正全力追查疑犯及失物下落。",
-      "metrics": {
-        "heat": 6366885,
-        "rank": 16
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 71.04
-    },
-    {
-      "id": "baidu:hot:3700吨“水果贵族”上岸了",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "3700吨“水果贵族”上岸了",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=3700%E5%90%A8%E2%80%9C%E6%B0%B4%E6%9E%9C%E8%B4%B5%E6%97%8F%E2%80%9D%E4%B8%8A%E5%B2%B8%E4%BA%86",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/cd74665ba1bd63db0d2887d3ea78e350",
-      "summary": "12月1日晚，载着约3700吨智利车厘子的“托伦斯号”货轮靠泊广州南沙港。这是2026至2027智利车厘子产季以来，全国首船海运直航进口车厘子，正式拉开南半球车厘子大批量进口序幕。",
-      "metrics": {
-        "heat": 6282575,
-        "rank": 17
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 70.98
-    },
-    {
-      "id": "baidu:hot:国少门将心态崩了",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "国少门将心态崩了",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%B0%91%E9%97%A8%E5%B0%86%E5%BF%83%E6%80%81%E5%B4%A9%E4%BA%86",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/6a55779add4a5bfeadecfde975963400",
-      "summary": "12月1日，U17世界杯1/16决赛国少对阵塞尔维亚，中国队一度0-3落后。国少门将出现黄油手失误，他满脸自责，接连丢球也让队员心态受到冲击。",
-      "metrics": {
-        "heat": 6187092,
-        "rank": 18
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 70.91
-    },
-    {
-      "id": "baidu:hot:一艘前往欧洲的移民船倾覆上百人死亡",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "一艘前往欧洲的移民船倾覆上百人死亡",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E8%89%98%E5%89%8D%E5%BE%80%E6%AC%A7%E6%B4%B2%E7%9A%84%E7%A7%BB%E6%B0%91%E8%88%B9%E5%80%BE%E8%A6%86%E4%B8%8A%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/7079819e3a20186c6f9b93ec3e116965",
-      "summary": "当地时间12月1日，一艘从塞内加尔出发、前往欧洲的移民船在毛里塔尼亚海岸附近倾覆，造成100多人死亡。事发地点靠近毛里塔尼亚港口城市努瓦迪布，船上载有数百人，死亡人数可能进一步上升。",
-      "metrics": {
-        "heat": 6091226,
-        "rank": 19
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 70.85
-    },
-    {
-      "id": "baidu:hot:美国210万未成年人AI聊天记录将拍卖",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "美国210万未成年人AI聊天记录将拍卖",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD210%E4%B8%87%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BAAI%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%E5%B0%86%E6%8B%8D%E5%8D%96",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/47d66b79369c830e559a5378baf25d7b",
-      "summary": "美国AI平台Character.AI破产后计划拍卖资产，其中包含2100万份用户聊天记录，涉210万未成年人敏感信息。42名总检察长联合反对，质疑买家背景，相关数据出售能否获批，有待后续听证会裁决。",
-      "metrics": {
-        "heat": 5991789,
-        "rank": 20
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 70.78
-    },
-    {
-      "id": "douyin:hot:十万狂花入梦来大结局",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "十万狂花入梦来大结局",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%8D%81%E4%B8%87%E7%8B%82%E8%8A%B1%E5%85%A5%E6%A2%A6%E6%9D%A5%E5%A4%A7%E7%BB%93%E5%B1%80",
-      "cover": null,
-      "summary": "抖音热榜第 21 位",
-      "metrics": {
-        "heat": 7719182,
-        "rank": 21,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.88
-    },
-    {
-      "id": "douyin:hot:此刻的生活好多修罗场",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "此刻的生活好多修罗场",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A5%BD%E5%A4%9A%E4%BF%AE%E7%BD%97%E5%9C%BA",
-      "cover": null,
-      "summary": "抖音热榜第 22 位",
-      "metrics": {
-        "heat": 7718413,
-        "rank": 22,
-        "videoCount": 2
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.88
-    },
-    {
-      "id": "douyin:hot:云初令定档",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "云初令定档",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E5%AE%9A%E6%A1%A3",
-      "cover": null,
-      "summary": "抖音热榜第 23 位",
-      "metrics": {
-        "heat": 7709057,
-        "rank": 23,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.87
-    },
-    {
-      "id": "douyin:hot:谁能召唤雷神之锤",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "谁能召唤雷神之锤",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E8%B0%81%E8%83%BD%E5%8F%AC%E5%94%A4%E9%9B%B7%E7%A5%9E%E4%B9%8B%E9%94%A4",
-      "cover": null,
-      "summary": "抖音热榜第 24 位",
-      "metrics": {
-        "heat": 7705496,
-        "rank": 24,
-        "videoCount": 6
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.87
-    },
-    {
-      "id": "douyin:hot:2026星光大赏首批阵容名单",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "2026星光大赏首批阵容名单",
-      "author": null,
-      "url": "https://www.douyin.com/search/2026%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%A6%96%E6%89%B9%E9%98%B5%E5%AE%B9%E5%90%8D%E5%8D%95",
-      "cover": null,
-      "summary": "抖音热榜第 25 位",
-      "metrics": {
-        "heat": 7703097,
-        "rank": 25,
-        "videoCount": 1
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.87
-    },
-    {
-      "id": "douyin:hot:明星们就这样暴力长开",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "明星们就这样暴力长开",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E6%98%8E%E6%98%9F%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
-      "cover": null,
-      "summary": "抖音热榜第 26 位",
-      "metrics": {
-        "heat": 7699012,
-        "rank": 26,
-        "videoCount": 5
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.86
-    },
-    {
-      "id": "douyin:hot:小u郁达成首个女瓦千分亚服第一",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "小u郁达成首个女瓦千分亚服第一",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%B0%8Fu%E9%83%81%E8%BE%BE%E6%88%90%E9%A6%96%E4%B8%AA%E5%A5%B3%E7%93%A6%E5%8D%83%E5%88%86%E4%BA%9A%E6%9C%8D%E7%AC%AC%E4%B8%80",
-      "cover": null,
-      "summary": "抖音热榜第 27 位",
-      "metrics": {
-        "heat": 7695000,
-        "rank": 27,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.86
-    },
-    {
-      "id": "douyin:hot:EXO KASE小分队新歌上线",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "EXO KASE小分队新歌上线",
-      "author": null,
-      "url": "https://www.douyin.com/search/EXO%20KASE%E5%B0%8F%E5%88%86%E9%98%9F%E6%96%B0%E6%AD%8C%E4%B8%8A%E7%BA%BF",
-      "cover": null,
-      "summary": "抖音热榜第 28 位",
-      "metrics": {
-        "heat": 7690919,
-        "rank": 28,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.86
-    },
-    {
-      "id": "douyin:hot:现发团贾冰版冷面教程点赞超千万",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "现发团贾冰版冷面教程点赞超千万",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E7%8E%B0%E5%8F%91%E5%9B%A2%E8%B4%BE%E5%86%B0%E7%89%88%E5%86%B7%E9%9D%A2%E6%95%99%E7%A8%8B%E7%82%B9%E8%B5%9E%E8%B6%85%E5%8D%83%E4%B8%87",
-      "cover": null,
-      "summary": "抖音热榜第 29 位",
-      "metrics": {
-        "heat": 7680767,
-        "rank": 29,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.85
-    },
-    {
-      "id": "douyin:hot:等待紫金3.0的我belike",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "等待紫金3.0的我belike",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E7%AD%89%E5%BE%85%E7%B4%AB%E9%87%913.0%E7%9A%84%E6%88%91belike",
-      "cover": null,
-      "summary": "抖音热榜第 30 位",
-      "metrics": {
-        "heat": 7680158,
-        "rank": 30,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.85
-    },
-    {
-      "id": "douyin:hot:毛孩子版就这样暴力长开",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "毛孩子版就这样暴力长开",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E6%AF%9B%E5%AD%A9%E5%AD%90%E7%89%88%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
-      "cover": null,
-      "summary": "抖音热榜第 31 位",
-      "metrics": {
-        "heat": 7674846,
-        "rank": 31,
-        "videoCount": 10
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.85
-    },
-    {
-      "id": "douyin:hot:忧郁风冷都女穿搭的感觉至上",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "忧郁风冷都女穿搭的感觉至上",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%BF%A7%E9%83%81%E9%A3%8E%E5%86%B7%E9%83%BD%E5%A5%B3%E7%A9%BF%E6%90%AD%E7%9A%84%E6%84%9F%E8%A7%89%E8%87%B3%E4%B8%8A",
-      "cover": null,
-      "summary": "抖音热榜第 32 位",
-      "metrics": {
-        "heat": 7670299,
-        "rank": 32,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.85
-    },
-    {
-      "id": "douyin:hot:陀思妥耶夫斯基简直在写我",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "陀思妥耶夫斯基简直在写我",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E9%99%80%E6%80%9D%E5%A6%A5%E8%80%B6%E5%A4%AB%E6%96%AF%E5%9F%BA%E7%AE%80%E7%9B%B4%E5%9C%A8%E5%86%99%E6%88%91",
-      "cover": null,
-      "summary": "抖音热榜第 33 位",
-      "metrics": {
-        "heat": 7666171,
-        "rank": 33,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.85
-    },
-    {
-      "id": "douyin:hot:凭手气拆今日妆容盲盒",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "凭手气拆今日妆容盲盒",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%87%AD%E6%89%8B%E6%B0%94%E6%8B%86%E4%BB%8A%E6%97%A5%E5%A6%86%E5%AE%B9%E7%9B%B2%E7%9B%92",
-      "cover": null,
-      "summary": "抖音热榜第 34 位",
-      "metrics": {
-        "heat": 7663124,
-        "rank": 34,
-        "videoCount": 4
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:白小纯的嘉年华变成了公益基金",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "白小纯的嘉年华变成了公益基金",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9A%84%E5%98%89%E5%B9%B4%E5%8D%8E%E5%8F%98%E6%88%90%E4%BA%86%E5%85%AC%E7%9B%8A%E5%9F%BA%E9%87%91",
-      "cover": null,
-      "summary": "抖音热榜第 35 位",
-      "metrics": {
-        "heat": 7659521,
-        "rank": 35,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:崔秀彬CORTIS合拍AngelBite",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "崔秀彬CORTIS合拍AngelBite",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%B4%94%E7%A7%80%E5%BD%ACCORTIS%E5%90%88%E6%8B%8DAngelBite",
-      "cover": null,
-      "summary": "抖音热榜第 36 位",
-      "metrics": {
-        "heat": 7656144,
-        "rank": 36,
-        "videoCount": 1
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:冬季要把可可系大衣焊在身上",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "冬季要把可可系大衣焊在身上",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%86%AC%E5%AD%A3%E8%A6%81%E6%8A%8A%E5%8F%AF%E5%8F%AF%E7%B3%BB%E5%A4%A7%E8%A1%A3%E7%84%8A%E5%9C%A8%E8%BA%AB%E4%B8%8A",
-      "cover": null,
-      "summary": "抖音热榜第 37 位",
-      "metrics": {
-        "heat": 7653482,
-        "rank": 37,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:等一场十二月的奇迹",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "等一场十二月的奇迹",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9",
-      "cover": null,
-      "summary": "抖音热榜第 38 位",
-      "metrics": {
-        "heat": 7652762,
-        "rank": 38,
-        "videoCount": 6
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:味精填海脑洞笑到肚子疼",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "味精填海脑洞笑到肚子疼",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%91%B3%E7%B2%BE%E5%A1%AB%E6%B5%B7%E8%84%91%E6%B4%9E%E7%AC%91%E5%88%B0%E8%82%9A%E5%AD%90%E7%96%BC",
-      "cover": null,
-      "summary": "抖音热榜第 39 位",
-      "metrics": {
-        "heat": 7651978,
-        "rank": 39,
-        "videoCount": 1
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:开封大爷的炸萝卜丸子到底多好吃",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "开封大爷的炸萝卜丸子到底多好吃",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%BC%80%E5%B0%81%E5%A4%A7%E7%88%B7%E7%9A%84%E7%82%B8%E8%90%9D%E5%8D%9C%E4%B8%B8%E5%AD%90%E5%88%B0%E5%BA%95%E5%A4%9A%E5%A5%BD%E5%90%83",
-      "cover": null,
-      "summary": "抖音热榜第 40 位",
-      "metrics": {
-        "heat": 7650104,
-        "rank": 40,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:非洲菊花环好出片",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "非洲菊花环好出片",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E9%9D%9E%E6%B4%B2%E8%8F%8A%E8%8A%B1%E7%8E%AF%E5%A5%BD%E5%87%BA%E7%89%87",
-      "cover": null,
-      "summary": "抖音热榜第 41 位",
-      "metrics": {
-        "heat": 7649231,
-        "rank": 41,
-        "videoCount": 5
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:本萌宠神图有了",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "本萌宠神图有了",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E6%9C%AC%E8%90%8C%E5%AE%A0%E7%A5%9E%E5%9B%BE%E6%9C%89%E4%BA%86",
-      "cover": null,
-      "summary": "抖音热榜第 42 位",
-      "metrics": {
-        "heat": 7647829,
-        "rank": 42,
-        "videoCount": 10
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:即将迎来2026年盛大退场",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "即将迎来2026年盛大退场",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%8D%B3%E5%B0%86%E8%BF%8E%E6%9D%A52026%E5%B9%B4%E7%9B%9B%E5%A4%A7%E9%80%80%E5%9C%BA",
-      "cover": null,
-      "summary": "抖音热榜第 43 位",
-      "metrics": {
-        "heat": 7647370,
-        "rank": 43,
-        "videoCount": 5
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:于航点评新声代网友大合唱",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "于航点评新声代网友大合唱",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E4%BA%8E%E8%88%AA%E7%82%B9%E8%AF%84%E6%96%B0%E5%A3%B0%E4%BB%A3%E7%BD%91%E5%8F%8B%E5%A4%A7%E5%90%88%E5%94%B1",
-      "cover": null,
-      "summary": "抖音热榜第 44 位",
-      "metrics": {
-        "heat": 7647302,
-        "rank": 44,
-        "videoCount": 1
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.84
-    },
-    {
-      "id": "douyin:hot:冬天属于短外套还是长外套",
-      "platform": "douyin",
-      "category": "hot-search",
-      "title": "冬天属于短外套还是长外套",
-      "author": null,
-      "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%B1%9E%E4%BA%8E%E7%9F%AD%E5%A4%96%E5%A5%97%E8%BF%98%E6%98%AF%E9%95%BF%E5%A4%96%E5%A5%97",
-      "cover": null,
-      "summary": "抖音热榜第 45 位",
-      "metrics": {
-        "heat": 7646914,
-        "rank": 45,
-        "videoCount": 3
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
       "score": 68.83
     },
     {
-      "id": "douyin:hot:把繁荣主义带进冬天",
-      "platform": "douyin",
+      "id": "baidu:hot:中办、国办：中小学生每天一节体育课",
+      "platform": "baidu",
       "category": "hot-search",
-      "title": "把繁荣主义带进冬天",
+      "title": "中办、国办：中小学生每天一节体育课",
       "author": null,
-      "url": "https://www.douyin.com/search/%E6%8A%8A%E7%B9%81%E8%8D%A3%E4%B8%BB%E4%B9%89%E5%B8%A6%E8%BF%9B%E5%86%AC%E5%A4%A9",
-      "cover": null,
-      "summary": "抖音热榜第 46 位",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%8A%9E%E3%80%81%E5%9B%BD%E5%8A%9E%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%AF%8F%E5%A4%A9%E4%B8%80%E8%8A%82%E4%BD%93%E8%82%B2%E8%AF%BE",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/f490c15e752d8432f558a364ef84c3f7",
+      "summary": "12月2日，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》。意见明确，到2035年全面建成高质量基础教育体系；要求全面实行中小学生每天一节体育课，探索延长义务教育年限，并严禁以升学率评价奖励学校及师生。",
       "metrics": {
-        "heat": 7646705,
-        "rank": 46,
-        "videoCount": 3
+        "heat": 5902184,
+        "rank": 21
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.83
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.71
     },
     {
-      "id": "douyin:hot:孙亚洲没想到55岁有一劫",
-      "platform": "douyin",
+      "id": "baidu:hot:巴菲特晚年坚持的4个健康习惯",
+      "platform": "baidu",
       "category": "hot-search",
-      "title": "孙亚洲没想到55岁有一劫",
+      "title": "巴菲特晚年坚持的4个健康习惯",
       "author": null,
-      "url": "https://www.douyin.com/search/%E5%AD%99%E4%BA%9A%E6%B4%B2%E6%B2%A1%E6%83%B3%E5%88%B055%E5%B2%81%E6%9C%89%E4%B8%80%E5%8A%AB",
-      "cover": null,
-      "summary": "抖音热榜第 47 位",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%99%9A%E5%B9%B4%E5%9D%9A%E6%8C%81%E7%9A%844%E4%B8%AA%E5%81%A5%E5%BA%B7%E4%B9%A0%E6%83%AF",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/f8f69925b7ba05b7eac7d080efcc3e6c",
+      "summary": "当地时间12月1日，“股神”沃伦·巴菲特逝世，享年96岁。他晚年坚持4个健康习惯：每晚8小时规律睡眠、每周8小时脑力锻炼、保持快乐心态与高质量社交、坚持跑步或快走等运动。",
       "metrics": {
-        "heat": 7646491,
-        "rank": 47,
-        "videoCount": 3
+        "heat": 5797709,
+        "rank": 22
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.83
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.63
     },
     {
-      "id": "douyin:hot:偶然回来的一天定档",
-      "platform": "douyin",
+      "id": "baidu:hot:女子花368万买70余件“古董”均假货",
+      "platform": "baidu",
       "category": "hot-search",
-      "title": "偶然回来的一天定档",
+      "title": "女子花368万买70余件“古董”均假货",
       "author": null,
-      "url": "https://www.douyin.com/search/%E5%81%B6%E7%84%B6%E5%9B%9E%E6%9D%A5%E7%9A%84%E4%B8%80%E5%A4%A9%E5%AE%9A%E6%A1%A3",
-      "cover": null,
-      "summary": "抖音热榜第 48 位",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E8%8A%B1368%E4%B8%87%E4%B9%B070%E4%BD%99%E4%BB%B6%E2%80%9C%E5%8F%A4%E8%91%A3%E2%80%9D%E5%9D%87%E5%81%87%E8%B4%A7",
+      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+      "summary": "百度热搜第 23 位",
       "metrics": {
-        "heat": 7645388,
-        "rank": 48,
-        "videoCount": 1
+        "heat": 5697557,
+        "rank": 23
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.83
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.56
     },
     {
-      "id": "weibo:hot:杉杉来了赶上好时候了",
+      "id": "baidu:hot:俄方：不会向乌克兰进行任何“赔偿”",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "俄方：不会向乌克兰进行任何“赔偿”",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E6%96%B9%EF%BC%9A%E4%B8%8D%E4%BC%9A%E5%90%91%E4%B9%8C%E5%85%8B%E5%85%B0%E8%BF%9B%E8%A1%8C%E4%BB%BB%E4%BD%95%E2%80%9C%E8%B5%94%E5%81%BF%E2%80%9D",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/4a021ce6f8f09a2a9304875686d0085a",
+      "summary": "12月2日，俄罗斯外交部发言人扎哈罗娃表示，俄罗斯不打算向乌克兰支付任何赔偿。此前，欧盟正协调援乌新贷款，规定若基辅从俄方获“赔偿”或因存在腐败事实须偿还贷款。扎哈罗娃同时认为，欧盟不会承认基辅违反民主原则和存在腐败行为。",
+      "metrics": {
+        "heat": 5618287,
+        "rank": 24
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.5
+    },
+    {
+      "id": "baidu:hot:航母“三件套”将亮相中国航展",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "航母“三件套”将亮相中国航展",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E8%88%AA%E6%AF%8D%E2%80%9C%E4%B8%89%E4%BB%B6%E5%A5%97%E2%80%9D%E5%B0%86%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/d97fc1be6ee0d0c8b25c0631d1947ced",
+      "summary": "12月1日，参加中国航展飞行表演的海军歼-35舰载战斗机、歼-15T舰载战斗机和空警-600预警机飞抵预定机场。",
+      "metrics": {
+        "heat": 5510156,
+        "rank": 25
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.41
+    },
+    {
+      "id": "baidu:hot:上海地铁时隔21年再涨价",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "上海地铁时隔21年再涨价",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%97%B6%E9%9A%9421%E5%B9%B4%E5%86%8D%E6%B6%A8%E4%BB%B7",
+      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+      "summary": "百度热搜第 26 位",
+      "metrics": {
+        "heat": 5423818,
+        "rank": 26
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.34
+    },
+    {
+      "id": "baidu:hot:女装界泡泡玛特78元发夹被炒到459元",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "女装界泡泡玛特78元发夹被炒到459元",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E8%A3%85%E7%95%8C%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B978%E5%85%83%E5%8F%91%E5%A4%B9%E8%A2%AB%E7%82%92%E5%88%B0459%E5%85%83",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/6468581e51582d5050fe55a958f6c9f7",
+      "summary": "12月2日，女装品牌TWOI快闪店排队火爆，0.01元门票被炒至百元。此前，TWOI因仅在直播间发售且具明星效应，商品常上架即秒罄。其78元发夹在二手市场被炒至459元。分析认为，限量发售与供需失衡导致二手溢价，复刻了潮玩市场抢购流转链条。",
+      "metrics": {
+        "heat": 5310676,
+        "rank": 27
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.25
+    },
+    {
+      "id": "baidu:hot:76岁老爹买保健品花六七万",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "76岁老爹买保健品花六七万",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=76%E5%B2%81%E8%80%81%E7%88%B9%E4%B9%B0%E4%BF%9D%E5%81%A5%E5%93%81%E8%8A%B1%E5%85%AD%E4%B8%83%E4%B8%87",
+      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+      "summary": "百度热搜第 28 位",
+      "metrics": {
+        "heat": 5225824,
+        "rank": 28
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.18
+    },
+    {
+      "id": "baidu:hot:“高铁第一大省”又要易主了",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "“高铁第一大省”又要易主了",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%AB%98%E9%93%81%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E2%80%9D%E5%8F%88%E8%A6%81%E6%98%93%E4%B8%BB%E4%BA%86",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/8b6919daf72b6c9f164e8eda8c1b81fc",
+      "summary": "近日，济滨高铁正式进入试运行阶段，预计年底前开通。届时山东高铁里程将突破3500公里，由于广东今年无计划开通线路，山东或将再度成为“高铁第一大省”。",
+      "metrics": {
+        "heat": 5135745,
+        "rank": 29
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.11
+    },
+    {
+      "id": "baidu:hot:俄罗斯勇士飞行表演队抵达珠海",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "俄罗斯勇士飞行表演队抵达珠海",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%8B%87%E5%A3%AB%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94%E9%98%9F%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/ce059eb49d42ed9a2981d0989b20fb7b",
+      "summary": "12月2日，俄罗斯“勇士”飞行表演队将抵达珠海，参加12月7日至13日的第十六届中国航展。",
+      "metrics": {
+        "heat": 5034453,
+        "rank": 30
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 67.02
+    },
+    {
+      "id": "baidu:hot:野猪闯入小区四处乱撞 民警将其击毙",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "野猪闯入小区四处乱撞 民警将其击毙",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E9%87%8E%E7%8C%AA%E9%97%AF%E5%85%A5%E5%B0%8F%E5%8C%BA%E5%9B%9B%E5%A4%84%E4%B9%B1%E6%92%9E%20%E6%B0%91%E8%AD%A6%E5%B0%86%E5%85%B6%E5%87%BB%E6%AF%99",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/2741012116bdcfc3404eab27453801f9",
+      "summary": "12月1日，陕西西安一野猪闯入小区四处冲撞。民警果断出手将其击毙，经确认无遗留风险，相关部门正依法处理后续。",
+      "metrics": {
+        "heat": 4952713,
+        "rank": 31
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.95
+    },
+    {
+      "id": "baidu:hot:小学老师被聘为大学博导 校方回应",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "小学老师被聘为大学博导 校方回应",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%AD%A6%E8%80%81%E5%B8%88%E8%A2%AB%E8%81%98%E4%B8%BA%E5%A4%A7%E5%AD%A6%E5%8D%9A%E5%AF%BC%20%E6%A0%A1%E6%96%B9%E5%9B%9E%E5%BA%94",
+      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+      "summary": "百度热搜第 32 位",
+      "metrics": {
+        "heat": 4836562,
+        "rank": 32
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.85
+    },
+    {
+      "id": "baidu:hot:杭州一电车起火系人为 涉事男子被抓",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "杭州一电车起火系人为 涉事男子被抓",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E4%B8%80%E7%94%B5%E8%BD%A6%E8%B5%B7%E7%81%AB%E7%B3%BB%E4%BA%BA%E4%B8%BA%20%E6%B6%89%E4%BA%8B%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8A%93",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/0a2ae22e9d24ea4f27ab0e73956850ff",
+      "summary": "11月30日凌晨，杭州临平花园路一新能源汽车在路边泊位内起火，车内一男一女逃出求救；女子烧伤送医无生命危险。12月2日当地披露，初查系人为导致，涉事男子已被采取刑事强制措施。",
+      "metrics": {
+        "heat": 4759489,
+        "rank": 33
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.78
+    },
+    {
+      "id": "baidu:hot:运-20B展示“旱地拔葱”",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "运-20B展示“旱地拔葱”",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E8%BF%90-20B%E5%B1%95%E7%A4%BA%E2%80%9C%E6%97%B1%E5%9C%B0%E6%8B%94%E8%91%B1%E2%80%9D",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/7a6b4af6a4ba41000b60bc9ae8babd10",
+      "summary": "12月2日，运-20B运输机开展了适应性训练，现场展示“旱地拔葱”。",
+      "metrics": {
+        "heat": 4662283,
+        "rank": 34
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.69
+    },
+    {
+      "id": "baidu:hot:女儿在郑大门口和张雪峰同款手势拍照",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "女儿在郑大门口和张雪峰同款手势拍照",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%84%BF%E5%9C%A8%E9%83%91%E5%A4%A7%E9%97%A8%E5%8F%A3%E5%92%8C%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%90%8C%E6%AC%BE%E6%89%8B%E5%8A%BF%E6%8B%8D%E7%85%A7",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/cf9f34b6903cf233aea7b5439dd124ab",
+      "summary": "近日，张雪峰生前设立的助学金再次向郑州大学大一新生发放50万元。其女儿张姩菡在郑州大学门口，摆出和父亲同款手势拍照留念，配文称也许在平行时空里，彼此也算相遇了。",
+      "metrics": {
+        "heat": 4547013,
+        "rank": 35
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.58
+    },
+    {
+      "id": "baidu:hot:宝贝回家创始人回应商家卖寻亲车贴",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "宝贝回家创始人回应商家卖寻亲车贴",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%AE%9D%E8%B4%9D%E5%9B%9E%E5%AE%B6%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%9B%9E%E5%BA%94%E5%95%86%E5%AE%B6%E5%8D%96%E5%AF%BB%E4%BA%B2%E8%BD%A6%E8%B4%B4",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/0320d8391e39140c01d841bbe2395335",
+      "summary": "近日，“宝贝回家”创始人张宝艳回应寻亲信息被商家制成车贴售卖一事。此前，大量商家未经授权将平台寻亲信息制成车贴售卖。张宝艳表示，平台不干预且不追责，前提是商家不谋取暴利，并鼓励大家转发传播，因传播越广找到的机会越大。",
+      "metrics": {
+        "heat": 4447602,
+        "rank": 36
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.48
+    },
+    {
+      "id": "baidu:hot:混团世界杯国乒胜法国 收获六连胜",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "混团世界杯国乒胜法国 收获六连胜",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E4%B9%92%E8%83%9C%E6%B3%95%E5%9B%BD%20%E6%94%B6%E8%8E%B7%E5%85%AD%E8%BF%9E%E8%83%9C",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/5c46b14327e91f3c1587575937736ff2",
+      "summary": "百度热搜第 37 位",
+      "metrics": {
+        "heat": 4376594,
+        "rank": 37
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.41
+    },
+    {
+      "id": "baidu:hot:短剧“新政”发布",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "短剧“新政”发布",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E7%9F%AD%E5%89%A7%E2%80%9C%E6%96%B0%E6%94%BF%E2%80%9D%E5%8F%91%E5%B8%83",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/8ff6663d74e36687027c84267eb6d4d4",
+      "summary": "12月1日，国家广电总局召开推进会，要求大幅降低“重生”等套路内容占比，落实“凡播必审”。此前短剧行业靠量产“跑量”野蛮生长。受新政影响，多家公司已叫停大量剧本及后期项目，部分降薪裁员。",
+      "metrics": {
+        "heat": 4274177,
+        "rank": 38
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.31
+    },
+    {
+      "id": "baidu:hot:美股开盘：芯片股普跌 闪迪跌超5%",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "美股开盘：芯片股普跌 闪迪跌超5%",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%BC%80%E7%9B%98%EF%BC%9A%E8%8A%AF%E7%89%87%E8%82%A1%E6%99%AE%E8%B7%8C%20%E9%97%AA%E8%BF%AA%E8%B7%8C%E8%B6%855%25",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/4da0519c1e50ec1c3e1e4ac0b2d86534",
+      "summary": "12月2日，美股三大指数集体低开，道琼斯指数涨0.22%，标普500指数跌0.06%，纳斯达克综合指数跌0.37%。芯片股普跌， 闪迪跌超5%，ARM跌超3%。",
+      "metrics": {
+        "heat": 4157573,
+        "rank": 39
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.19
+    },
+    {
+      "id": "baidu:hot:何小鹏称人形机器人赚钱5年后超汽车",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "何小鹏称人形机器人赚钱5年后超汽车",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%A7%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%B5%9A%E9%92%B15%E5%B9%B4%E5%90%8E%E8%B6%85%E6%B1%BD%E8%BD%A6",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/ac227f858e55060fdafc56be37e0b624",
+      "summary": "12月1日，据报道，何小鹏称未来3至5年小鹏人形机器人所赚将‌超过汽车主业‌。IRON明年1月量产、2027年二季度上市，售价超30万元，利润率约‌50%‌、近卖车4倍，98%对外销售。",
+      "metrics": {
+        "heat": 4088980,
+        "rank": 40
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.12
+    },
+    {
+      "id": "baidu:hot:11月A股开户显现新特征",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "11月A股开户显现新特征",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=11%E6%9C%88A%E8%82%A1%E5%BC%80%E6%88%B7%E6%98%BE%E7%8E%B0%E6%96%B0%E7%89%B9%E5%BE%81",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/a5964a1ad6e32b56b7992c4aeff03646",
+      "summary": "数据显示，2026年11月A股新增开户201.28万户，结束此前四连降，环比回升34.13%但同比仍降。其中，机构新开户1.6020万户创年内新高。分析指出，受稳市政策落地、估值处底部区间及机构化加速影响，机构正抢先布局跨年行情。券商对12月市场整体偏积极，共识政策底已逐步明确。",
+      "metrics": {
+        "heat": 3988153,
+        "rank": 41
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 66.01
+    },
+    {
+      "id": "baidu:hot:国产倾转旋翼机正在珠海航展组装",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "国产倾转旋翼机正在珠海航展组装",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%80%BE%E8%BD%AC%E6%97%8B%E7%BF%BC%E6%9C%BA%E6%AD%A3%E5%9C%A8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E7%BB%84%E8%A3%85",
+      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+      "summary": "百度热搜第 42 位",
+      "metrics": {
+        "heat": 3883803,
+        "rank": 42
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 65.89
+    },
+    {
+      "id": "baidu:hot:广东推动延长婚假 多地宣布结婚有奖",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "广东推动延长婚假 多地宣布结婚有奖",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E6%8E%A8%E5%8A%A8%E5%BB%B6%E9%95%BF%E5%A9%9A%E5%81%87%20%E5%A4%9A%E5%9C%B0%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A%E6%9C%89%E5%A5%96",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/441afb9baa2055cfc651104fd347fec6",
+      "summary": "近日，广东“十五五”卫生健康规划提出推动依法延长婚假，广西今年9月新增婚假15天；新修订的《婚姻登记条例》已实现婚姻登记全国通办。山西吕梁、福建明溪及江苏如东、浙江杭州等多地奖励结婚。",
+      "metrics": {
+        "heat": 3803919,
+        "rank": 43
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 65.8
+    },
+    {
+      "id": "baidu:hot:唐钱婷打破女子100米蛙泳世界纪录",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "唐钱婷打破女子100米蛙泳世界纪录",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%94%90%E9%92%B1%E5%A9%B7%E6%89%93%E7%A0%B4%E5%A5%B3%E5%AD%90100%E7%B1%B3%E8%9B%99%E6%B3%B3%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/1f2a0eb612df5826e95ee4c889db2bbf",
+      "summary": "北京时间12月2日，2026年短池游泳世锦赛在北京继续进行。在女子100米蛙泳半决赛中，中国选手唐钱婷以1分02秒17的成绩打破尘封13年的世界纪录，成功晋级决赛。",
+      "metrics": {
+        "heat": 3698711,
+        "rank": 44
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 65.68
+    },
+    {
+      "id": "baidu:hot:双发双座的歼-11BS有啥不一样",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "双发双座的歼-11BS有啥不一样",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%8F%8C%E5%8F%91%E5%8F%8C%E5%BA%A7%E7%9A%84%E6%AD%BC-11BS%E6%9C%89%E5%95%A5%E4%B8%8D%E4%B8%80%E6%A0%B7",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/0aeeca3fda4e29e09794d7face3c85eb",
+      "summary": "2日上午，第十六届中国航展首次迎来现场飞行表演演练。我国自主研制的歼11BS战斗机亮相并进行飞行演练。该款双发双座重型战斗机在歼11B基础上研制，与单座战斗机最直观区别为采用前后串列式双座座舱设计。",
+      "metrics": {
+        "heat": 3609717,
+        "rank": 45
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 65.57
+    },
+    {
+      "id": "baidu:hot:世界短池游泳锦标赛中国队破亚洲纪录",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "世界短池游泳锦标赛中国队破亚洲纪录",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E7%9F%AD%E6%B1%A0%E6%B8%B8%E6%B3%B3%E9%94%A6%E6%A0%87%E8%B5%9B%E4%B8%AD%E5%9B%BD%E9%98%9F%E7%A0%B4%E4%BA%9A%E6%B4%B2%E7%BA%AA%E5%BD%95",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/afaa4649f5162521a8a8d8579b72c4a9",
+      "summary": "北京时间12月2日，2026年短池游泳世锦赛在北京继续进行。在混合4×50米混合泳接力决赛中，由徐嘉余、郑英昊、王一淳、张雨霏组成的中国队以1分36秒03打破亚洲纪录收获第五名。",
+      "metrics": {
+        "heat": 3488636,
+        "rank": 46
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 65.43
+    },
+    {
+      "id": "baidu:hot:余承东：鸿蒙破局要感谢国家战略引领",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "余承东：鸿蒙破局要感谢国家战略引领",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E4%BD%99%E6%89%BF%E4%B8%9C%EF%BC%9A%E9%B8%BF%E8%92%99%E7%A0%B4%E5%B1%80%E8%A6%81%E6%84%9F%E8%B0%A2%E5%9B%BD%E5%AE%B6%E6%88%98%E7%95%A5%E5%BC%95%E9%A2%86",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/c389d1ecfa4c21789116e1763e6a245f",
+      "summary": "12月2日，华为在东莞举办鸿蒙生态集体大功连表彰大会，余承东发表《山花烂漫，万紫千红》讲话，称鸿蒙破局要感谢国家战略引领、伙伴开发者与亿万用户。截至当日，搭载鸿蒙终端超1.03亿、物联网设备14.8亿。",
+      "metrics": {
+        "heat": 3408080,
+        "rank": 47
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 65.33
+    },
+    {
+      "id": "baidu:hot:广州南沙进入“全妆”时刻",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "广州南沙进入“全妆”时刻",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%B9%BF%E5%B7%9E%E5%8D%97%E6%B2%99%E8%BF%9B%E5%85%A5%E2%80%9C%E5%85%A8%E5%A6%86%E2%80%9D%E6%97%B6%E5%88%BB",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/1f2804019ab0270f1855c616d08e7f83",
+      "summary": "11月29日至30日，第二十一届中国经济论坛在广东省广州市南沙经济技术开发区举行。本届论坛邀请各界嘉宾，围绕经济运行态势、产业升级、对外开放等议题开展交流研讨，为推动中国经济持续向新向优向好发展建言献策。",
+      "metrics": {
+        "heat": 3326265,
+        "rank": 48
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 65.22
+    },
+    {
+      "id": "baidu:hot:王传福当面喝电解液引来巴菲特投资",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "王传福当面喝电解液引来巴菲特投资",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%BD%93%E9%9D%A2%E5%96%9D%E7%94%B5%E8%A7%A3%E6%B6%B2%E5%BC%95%E6%9D%A5%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%8A%95%E8%B5%84",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/cadf19232d91b6b0f8b5c6aa59b8b3ee",
+      "summary": "近日，据报道，2008年伯克希尔考察团走访比亚迪时，王传福为证明自制电解液无毒，当面喝下一杯并称“滋味不怎么样”，打动考察团，经芒格力荐促成伯克希尔以18亿港元入股。",
+      "metrics": {
+        "heat": 3199263,
+        "rank": 49
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 65.05
+    },
+    {
+      "id": "baidu:hot:国际刑警组织新增“银色通报”",
+      "platform": "baidu",
+      "category": "hot-search",
+      "title": "国际刑警组织新增“银色通报”",
+      "author": null,
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%99%85%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E6%96%B0%E5%A2%9E%E2%80%9C%E9%93%B6%E8%89%B2%E9%80%9A%E6%8A%A5%E2%80%9D",
+      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+      "summary": "12月1日，国际刑警组织将“银色通报”设为永久化警务警报，这是20多年来首次新增的颜色编码通报，用于跨境追踪识别犯罪资产，标志国际警务协作由追人延伸至追人加追赃。",
+      "metrics": {
+        "heat": 3101164,
+        "rank": 50
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 64.92
+    },
+    {
+      "id": "weibo:hot:张雪峰公司现状曝光",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "杉杉来了赶上好时候了",
+      "title": "张雪峰公司现状曝光",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E8%B5%B6%E4%B8%8A%E5%A5%BD%E6%97%B6%E5%80%99%E4%BA%86",
+      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89",
       "cover": null,
       "summary": "微博热搜第 1 位 · 热",
       "metrics": {
-        "heat": 744830,
+        "heat": 306204,
         "rank": 1
       },
       "comments": [],
@@ -1538,96 +2133,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 68.72
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 64.86
     },
     {
-      "id": "baidu:hot:“90后童年女神”舒畅过生日再扮傻妞",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "“90后童年女神”舒畅过生日再扮傻妞",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C90%E5%90%8E%E7%AB%A5%E5%B9%B4%E5%A5%B3%E7%A5%9E%E2%80%9D%E8%88%92%E7%95%85%E8%BF%87%E7%94%9F%E6%97%A5%E5%86%8D%E6%89%AE%E5%82%BB%E5%A6%9E",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/5fdfffcdf0602bb99ae9c0aced1dd045",
-      "summary": "近日，90后童年女神舒畅迎来39岁生日，再度扮上《魔幻手机》傻妞造型，和小猫同框出镜，状态惊艳。时隔十八年模样变化不大，引得网友感慨她容颜依旧。",
-      "metrics": {
-        "heat": 5894786,
-        "rank": 21
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.7
-    },
-    {
-      "id": "baidu:hot:医生：艾滋病人可接近正常人寿命",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "医生：艾滋病人可接近正常人寿命",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E7%94%9F%EF%BC%9A%E8%89%BE%E6%BB%8B%E7%97%85%E4%BA%BA%E5%8F%AF%E6%8E%A5%E8%BF%91%E6%AD%A3%E5%B8%B8%E4%BA%BA%E5%AF%BF%E5%91%BD",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/145d520c60de51d957f739ada26bb56f",
-      "summary": "医生表示，艾滋病毒控制得好，患者可以接近正常人的寿命。HIV是一种可防可控的慢性病毒感染性疾病，和乙肝、丙肝一样，日常接触不会传染。",
-      "metrics": {
-        "heat": 5805753,
-        "rank": 22
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.64
-    },
-    {
-      "id": "baidu:hot:加油站作弊获利超百万仅罚1900元",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "加油站作弊获利超百万仅罚1900元",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%B2%B9%E7%AB%99%E4%BD%9C%E5%BC%8A%E8%8E%B7%E5%88%A9%E8%B6%85%E7%99%BE%E4%B8%87%E4%BB%85%E7%BD%9A1900%E5%85%83",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/001b87a1016adf093694413b9492362a",
-      "summary": "江西修水一加油站加装作弊设备，通过加油机多计数少给油，违法获利超110万元，被罚没收违法所得并罚款1900元。该处罚引发热议，律师解释，依据1987年计量法实施细则，此罚款已接近法定上限。",
-      "metrics": {
-        "heat": 5711443,
-        "rank": 23
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.57
-    },
-    {
-      "id": "baidu:hot:五毛五的物业费也能管好小区",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "五毛五的物业费也能管好小区",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E4%BA%94%E6%AF%9B%E4%BA%94%E7%9A%84%E7%89%A9%E4%B8%9A%E8%B4%B9%E4%B9%9F%E8%83%BD%E7%AE%A1%E5%A5%BD%E5%B0%8F%E5%8C%BA",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/d061100841bf4c81e50d42d74ab09c22",
-      "summary": "近年来，昆明盘龙区探索多种模式治理老旧小区物业难题。金康园小区维持0.55元物业费，由业委会自管，小区面貌大幅改善；当地还推行信托制物业、街区共治，因地制宜化解小微小区管理痛点，实现“三升一降”。",
-      "metrics": {
-        "heat": 5614046,
-        "rank": 24
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.49
-    },
-    {
-      "id": "weibo:hot:青稚淘汰榜第一",
+      "id": "weibo:hot:华为6万员工工资升一等",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "青稚淘汰榜第一",
+      "title": "华为6万员工工资升一等",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E6%B7%98%E6%B1%B0%E6%A6%9C%E7%AC%AC%E4%B8%80",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89",
       "cover": null,
       "summary": "微博热搜第 2 位",
       "metrics": {
-        "heat": 555367,
+        "heat": 224888,
         "rank": 2
       },
       "comments": [],
@@ -1639,267 +2158,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.45
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 63.52
     },
     {
-      "id": "baidu:hot:吴彦祖称被夸帅困扰多年",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "吴彦祖称被夸帅困扰多年",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%BD%A6%E7%A5%96%E7%A7%B0%E8%A2%AB%E5%A4%B8%E5%B8%85%E5%9B%B0%E6%89%B0%E5%A4%9A%E5%B9%B4",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/9ca9c66c6c5ff142386183b730cc2e08",
-      "summary": "近日，吴彦祖受访坦言被夸帅困扰多年。他表示外界反复只谈外表让他无奈，该状态曾让他有过约20年的愤怒，感叹始终缺少一部代表自己的作品。",
-      "metrics": {
-        "heat": 5527307,
-        "rank": 25
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.43
-    },
-    {
-      "id": "baidu:hot:10万元的大额存单什么时候能买到",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "10万元的大额存单什么时候能买到",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=10%E4%B8%87%E5%85%83%E7%9A%84%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E8%83%BD%E4%B9%B0%E5%88%B0",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/b82de700dddda997d26bb5115ca0550b",
-      "summary": "近日，中国人民银行正式对外发布《大额存单管理办法》，将个人投资人认购大额存单起点由20万元降至10万元。该《办法》自2027年3月21日起施行。",
-      "metrics": {
-        "heat": 5421906,
-        "rank": 26
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.34
-    },
-    {
-      "id": "baidu:hot:曝腾讯为买芯片将砍掉亏损业务",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "曝腾讯为买芯片将砍掉亏损业务",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E6%9B%9D%E8%85%BE%E8%AE%AF%E4%B8%BA%E4%B9%B0%E8%8A%AF%E7%89%87%E5%B0%86%E7%A0%8D%E6%8E%89%E4%BA%8F%E6%8D%9F%E4%B8%9A%E5%8A%A1",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/85909ef2512c18b2c376960c56087d37",
-      "summary": "知情人士称，腾讯计划削减部分亏损业务，为明年采购芯片及扩充算力腾出资源。腾讯目前尚未公开回应这一说法。",
-      "metrics": {
-        "heat": 5313821,
-        "rank": 27
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.25
-    },
-    {
-      "id": "baidu:hot:男子自测HIV阳性隐瞒7年致脑部重症",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "男子自测HIV阳性隐瞒7年致脑部重症",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%87%AA%E6%B5%8BHIV%E9%98%B3%E6%80%A7%E9%9A%90%E7%9E%927%E5%B9%B4%E8%87%B4%E8%84%91%E9%83%A8%E9%87%8D%E7%97%87",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/044b53931d19c8c3a87b6739187eb92a",
-      "summary": "今年7月，山东一31岁男子因言语含糊、走路不稳被送入山东省公卫临床中心，确诊为进行性多灶性脑白质病。他在7年前自测HIV阳性，因心理逃避拒绝治疗并隐瞒父母。医生表示，其免疫系统已被摧毁，若不规范干预大多在6-12个月内死亡，若尽早抗病毒治疗本可接近常人寿命。",
-      "metrics": {
-        "heat": 5229684,
-        "rank": 28
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.18
-    },
-    {
-      "id": "baidu:hot:“头茬”车厘子价格跳水",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "“头茬”车厘子价格跳水",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%A4%B4%E8%8C%AC%E2%80%9D%E8%BD%A6%E5%8E%98%E5%AD%90%E4%BB%B7%E6%A0%BC%E8%B7%B3%E6%B0%B4",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/cd29af1dee3f2d72a198ab842fd2353a",
-      "summary": "进入冬季，又是一年“头茬”智利车厘子上市，但价格门槛较往年明显降低，市场最低价较往年下跌40元/公斤，跌去近三成。专家分析，降价核心是供给端集中放量叠加流通成本下降所致。随着后续海运集中到货，车厘子有望迎来再度降价。",
-      "metrics": {
-        "heat": 5124883,
-        "rank": 29
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.1
-    },
-    {
-      "id": "baidu:hot:别再只盯步数 走路“步速”才是关键",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "别再只盯步数 走路“步速”才是关键",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E5%88%AB%E5%86%8D%E5%8F%AA%E7%9B%AF%E6%AD%A5%E6%95%B0%20%E8%B5%B0%E8%B7%AF%E2%80%9C%E6%AD%A5%E9%80%9F%E2%80%9D%E6%89%8D%E6%98%AF%E5%85%B3%E9%94%AE",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/d0494c61e0c0beb594d5280aa109738d",
-      "summary": "2025年多项研究指出，相比日常盲目追求步数，走路“步速”才是防癌、延寿的关键。超33万人随访研究显示，快步走可使肝癌、肠癌等5种癌症风险大幅降低，整体患癌风险明显下降。专家建议快走每分钟约120至135步，微微气喘即可。",
-      "metrics": {
-        "heat": 5050028,
-        "rank": 30
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 67.03
-    },
-    {
-      "id": "baidu:hot:超市服装区正在被年轻人占领",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "超市服装区正在被年轻人占领",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E8%B6%85%E5%B8%82%E6%9C%8D%E8%A3%85%E5%8C%BA%E6%AD%A3%E5%9C%A8%E8%A2%AB%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%8D%A0%E9%A2%86",
-      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
-      "summary": "百度热搜第 31 位",
-      "metrics": {
-        "heat": 4937610,
-        "rank": 31
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.94
-    },
-    {
-      "id": "baidu:hot:金正恩车队驶过长安街",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "金正恩车队驶过长安街",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E8%BD%A6%E9%98%9F%E9%A9%B6%E8%BF%87%E9%95%BF%E5%AE%89%E8%A1%97",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/65af9701beffea5c2720886b6507c6ac",
-      "summary": "现场画面！12月1日，朝鲜劳动党总书记金正恩抵达中国进行国事访问，金正恩车队驶过长安街。",
-      "metrics": {
-        "heat": 4841159,
-        "rank": 32
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.85
-    },
-    {
-      "id": "baidu:hot:小学教师获聘大学博导",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "小学教师获聘大学博导",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E8%8E%B7%E8%81%98%E5%A4%A7%E5%AD%A6%E5%8D%9A%E5%AF%BC",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/8242ab006aa101b668ba190c23026122",
-      "summary": "近日，南阳市第十七小学教师李付晓被河南大学聘为教育专业博士生导师，反差引发网友热议。河南大学回应称，看中其30多年一线教科研经验，今年共聘14位此类行业导师。李付晓系享受国务院特殊津贴的特级教师，曾指出专业能力是尊严的基石。",
-      "metrics": {
-        "heat": 4751547,
-        "rank": 33
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.77
-    },
-    {
-      "id": "baidu:hot:配料表仅有“蜂蜜”的才是真蜂蜜",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "配料表仅有“蜂蜜”的才是真蜂蜜",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E9%85%8D%E6%96%99%E8%A1%A8%E4%BB%85%E6%9C%89%E2%80%9C%E8%9C%82%E8%9C%9C%E2%80%9D%E7%9A%84%E6%89%8D%E6%98%AF%E7%9C%9F%E8%9C%82%E8%9C%9C",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/cd3a463c1ba8a153b68536a23017e7f8",
-      "summary": "12月1日起，《蜂蜜质量通则》正式实施。标准起草组专家解读称，配料表仅有“蜂蜜”的才是真蜂蜜；不要迷信“土蜂蜜一定更好”；结晶是正常物理现象，并非结晶的才是好蜂蜜；此外，蜂蜜不适合1岁以下婴儿食用。",
-      "metrics": {
-        "heat": 4657429,
-        "rank": 34
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.68
-    },
-    {
-      "id": "baidu:hot:为啥在家吃火锅不够香",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "为啥在家吃火锅不够香",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E5%95%A5%E5%9C%A8%E5%AE%B6%E5%90%83%E7%81%AB%E9%94%85%E4%B8%8D%E5%A4%9F%E9%A6%99",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/96273ec31669563d26ada532f59558e6",
-      "summary": "为啥在家吃火锅不够香？原来我们火锅底料做法错了！推荐新做法：在锅中放入底料及鸡精、花椒等辅料后，务必加开水，高温能瞬间激发牛油香味，使汤色清亮不易起浮沫。煮开后放几颗冰糖，即可做出与火锅店一样香浓的汤料。",
-      "metrics": {
-        "heat": 4569329,
-        "rank": 35
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.6
-    },
-    {
-      "id": "baidu:hot:丁肇中希望AMS探测器进驻中国空间站",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "丁肇中希望AMS探测器进驻中国空间站",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E4%B8%81%E8%82%87%E4%B8%AD%E5%B8%8C%E6%9C%9BAMS%E6%8E%A2%E6%B5%8B%E5%99%A8%E8%BF%9B%E9%A9%BB%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99",
-      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
-      "summary": "百度热搜第 36 位",
-      "metrics": {
-        "heat": 4446290,
-        "rank": 36
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.48
-    },
-    {
-      "id": "baidu:hot:国少3分钟连丢2球",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "国少3分钟连丢2球",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%B0%913%E5%88%86%E9%92%9F%E8%BF%9E%E4%B8%A22%E7%90%83",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/21dea7f1dd4e9e46283657447b50a769",
-      "summary": "北京时间12月1日晚，世少赛1/16决赛中国对阵塞尔维亚。中国U17在3分钟内连丢2球，全队陷入沮丧，塞尔维亚疯狂庆祝。",
-      "metrics": {
-        "heat": 4379758,
-        "rank": 37
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.41
-    },
-    {
-      "id": "weibo:hot:神23载人飞行任务全回顾",
+      "id": "weibo:hot:探访海南热带雨林国家公园",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "神23载人飞行任务全回顾",
+      "title": "探访海南热带雨林国家公园",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E7%A5%9E23%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%85%A8%E5%9B%9E%E9%A1%BE",
+      "url": "https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
       "cover": null,
       "summary": "微博热搜第 3 位",
       "metrics": {
-        "heat": 429719,
+        "heat": 178070,
         "rank": 3
       },
       "comments": [],
@@ -1911,267 +2183,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.33
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 62.51
     },
     {
-      "id": "baidu:hot:U17国足半场1-3",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "U17国足半场1-3",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=U17%E5%9B%BD%E8%B6%B3%E5%8D%8A%E5%9C%BA1-3",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/39a68576ee0aaaeab6983f139dc31509",
-      "summary": "12月1日晚进行的U17国足与塞尔维亚队比赛中，U17国足上半场连丢3球。随后，邝兆雷爆射破门为中国队扳回一球，半场中国队1-3落后。",
-      "metrics": {
-        "heat": 4277260,
-        "rank": 38
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.31
-    },
-    {
-      "id": "baidu:hot:比亚迪11月新能源汽车销量50.02万辆",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "比亚迪11月新能源汽车销量50.02万辆",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA11%E6%9C%88%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E9%94%80%E9%87%8F50.02%E4%B8%87%E8%BE%86",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/53c6b94ccddd7f6c8aab111af244853f",
-      "summary": "12月1日，比亚迪发布2026年11月产销快报，11月新能源汽车产量50.02万辆，销量50.02万辆，其中纯电动销量32.25万辆，插电式混合动力销量17.06万辆。本年累计新能源汽车销量412.19万辆，同比下降1.44%。11月出口新能源汽车17.28万辆。",
-      "metrics": {
-        "heat": 4176671,
-        "rank": 39
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.21
-    },
-    {
-      "id": "baidu:hot:战士服役14年后荣归故里",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "战士服役14年后荣归故里",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E6%88%98%E5%A3%AB%E6%9C%8D%E5%BD%B914%E5%B9%B4%E5%90%8E%E8%8D%A3%E5%BD%92%E6%95%85%E9%87%8C",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/3669322653432405ec7c94cb2fd67c15",
-      "summary": "12月1日，一名服役14年的战士退出现役转业回家。他于2012年入伍，服役期间曾获2次个人三等功和5次四有优秀士兵。该战士表示，未来将回报家庭，担起丈夫、爸爸和儿子的责任，并称“退伍不褪色，若有战召必回”。",
-      "metrics": {
-        "heat": 4078261,
-        "rank": 40
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 66.1
-    },
-    {
-      "id": "baidu:hot:苹果回应iPhone Duo内屏开裂不换机",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "苹果回应iPhone Duo内屏开裂不换机",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%9B%9E%E5%BA%94iPhone%20Duo%E5%86%85%E5%B1%8F%E5%BC%80%E8%A3%82%E4%B8%8D%E6%8D%A2%E6%9C%BA",
-      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
-      "summary": "百度热搜第 41 位",
-      "metrics": {
-        "heat": 3974894,
-        "rank": 41
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 65.99
-    },
-    {
-      "id": "baidu:hot:广州车展上最忙的人可能是她",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "广州车展上最忙的人可能是她",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E5%B9%BF%E5%B7%9E%E8%BD%A6%E5%B1%95%E4%B8%8A%E6%9C%80%E5%BF%99%E7%9A%84%E4%BA%BA%E5%8F%AF%E8%83%BD%E6%98%AF%E5%A5%B9",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/6499aaf115bc2353b0c4c7cddfcc6d0a",
-      "summary": "近日，在广州车展上，各展台英文对接人员忙到“脚不沾地”。世界各地客户络绎不绝，了解技术并咨询出口合作。这背后是海外客商对中国汽车的认可，如今中国汽车凭借硬核产品实力与领先技术，正持续吸引全球客商主动奔赴、上门洽谈。",
-      "metrics": {
-        "heat": 3904322,
-        "rank": 42
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 65.92
-    },
-    {
-      "id": "baidu:hot:王兴兴：某种意义上人打不过机器人",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "王兴兴：某种意义上人打不过机器人",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%85%B4%E5%85%B4%EF%BC%9A%E6%9F%90%E7%A7%8D%E6%84%8F%E4%B9%89%E4%B8%8A%E4%BA%BA%E6%89%93%E4%B8%8D%E8%BF%87%E6%9C%BA%E5%99%A8%E4%BA%BA",
-      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
-      "summary": "百度热搜第 43 位",
-      "metrics": {
-        "heat": 3792906,
-        "rank": 43
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 65.79
-    },
-    {
-      "id": "baidu:hot:胖东来回应多款产品取消自营标志",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "胖东来回应多款产品取消自营标志",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E8%83%96%E4%B8%9C%E6%9D%A5%E5%9B%9E%E5%BA%94%E5%A4%9A%E6%AC%BE%E4%BA%A7%E5%93%81%E5%8F%96%E6%B6%88%E8%87%AA%E8%90%A5%E6%A0%87%E5%BF%97",
-      "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
-      "summary": "百度热搜第 44 位",
-      "metrics": {
-        "heat": 3696191,
-        "rank": 44
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 65.68
-    },
-    {
-      "id": "baidu:hot:欢迎仪式后少年儿童演唱《北京欢迎你》",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "欢迎仪式后少年儿童演唱《北京欢迎你》",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E6%AC%A2%E8%BF%8E%E4%BB%AA%E5%BC%8F%E5%90%8E%E5%B0%91%E5%B9%B4%E5%84%BF%E7%AB%A5%E6%BC%94%E5%94%B1%E3%80%8A%E5%8C%97%E4%BA%AC%E6%AC%A2%E8%BF%8E%E4%BD%A0%E3%80%8B",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/93eba212a63d5e316eb026f124f029be",
-      "summary": "12月1日下午，习近平主席在北京人民大会堂北大厅举行仪式，欢迎朝鲜领导人金正恩访华。欢迎仪式之后，少年儿童现场演唱歌曲《北京欢迎你》和《朝中友谊万古长青》。",
-      "metrics": {
-        "heat": 3594103,
-        "rank": 45
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 65.56
-    },
-    {
-      "id": "baidu:hot:槟榔制品或迎来最严监管",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "槟榔制品或迎来最严监管",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E6%A7%9F%E6%A6%94%E5%88%B6%E5%93%81%E6%88%96%E8%BF%8E%E6%9D%A5%E6%9C%80%E4%B8%A5%E7%9B%91%E7%AE%A1",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/0cb9ff55647fee22bde13baa6d905adb",
-      "summary": "饱受争议的槟榔制品或迎来最严监管。12月1日，安徽、湖南等地市监部门证实，已要求校园周边一公里等未成年人活动场所禁售槟榔。受政策不确定性影响，口味王等头部企业暂停收购槟榔果。",
-      "metrics": {
-        "heat": 3527116,
-        "rank": 46
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 65.47
-    },
-    {
-      "id": "baidu:hot:15岁小孩哥博物馆讲解火出圈",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "15岁小孩哥博物馆讲解火出圈",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=15%E5%B2%81%E5%B0%8F%E5%AD%A9%E5%93%A5%E5%8D%9A%E7%89%A9%E9%A6%86%E8%AE%B2%E8%A7%A3%E7%81%AB%E5%87%BA%E5%9C%88",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/b9557da74b87ab673584528ad8603a8d",
-      "summary": "近日，一名15岁小孩哥谢昭雨橦在博物院讲解走红。其语文老师介绍，他外表成熟稳重，课前总会大方表达热爱，满满感染力带动全班氛围，在课堂上十分可爱。",
-      "metrics": {
-        "heat": 3415579,
-        "rank": 47
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 65.33
-    },
-    {
-      "id": "baidu:hot:1050万元大奖得主找到了",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "1050万元大奖得主找到了",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=1050%E4%B8%87%E5%85%83%E5%A4%A7%E5%A5%96%E5%BE%97%E4%B8%BB%E6%89%BE%E5%88%B0%E4%BA%86",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/4a37195a0dbd88d3f11e6ec3754dbc43",
-      "summary": "目前，济南1050万元大奖得主已找到，工作人员回应称已完成兑奖。该购彩者共花费18元购买。此前，该项大奖公布后曾一个多月无人认领。",
-      "metrics": {
-        "heat": 3337028,
-        "rank": 48
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 65.23
-    },
-    {
-      "id": "baidu:hot:转转就5090显卡回收道歉",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "转转就5090显卡回收道歉",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E8%BD%AC%E8%BD%AC%E5%B0%B15090%E6%98%BE%E5%8D%A1%E5%9B%9E%E6%94%B6%E9%81%93%E6%AD%89",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/474265e1449c3a4e4337b72d3d3b682d",
-      "summary": "12月1日，转转官方发文，就“低价回收RTX 5090显卡”及B站广告打扰用户致歉，并宣布自11月初已暂停B站中插广告投放。",
-      "metrics": {
-        "heat": 3215545,
-        "rank": 49
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 65.07
-    },
-    {
-      "id": "baidu:hot:东方甄选被指擅自盗用博主带货视频",
-      "platform": "baidu",
-      "category": "hot-search",
-      "title": "东方甄选被指擅自盗用博主带货视频",
-      "author": null,
-      "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E6%96%B9%E7%94%84%E9%80%89%E8%A2%AB%E6%8C%87%E6%93%85%E8%87%AA%E7%9B%97%E7%94%A8%E5%8D%9A%E4%B8%BB%E5%B8%A6%E8%B4%A7%E8%A7%86%E9%A2%91",
-      "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/ccc0e963c53d85668422a69d6930c19f",
-      "summary": "近日，博主“许一回Echo”发布视频公开维权，称东方甄选未经本人许可，擅自使用其带货视频，并将相关内容用于直播专场投流，引发关注。",
-      "metrics": {
-        "heat": 3133027,
-        "rank": 50
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 64.96
-    },
-    {
-      "id": "weibo:hot:黄仁勋穿西装打领带抵达美国国会",
+      "id": "weibo:hot:巩俐张艺谋被指忘了初心",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "黄仁勋穿西装打领带抵达美国国会",
+      "title": "巩俐张艺谋被指忘了初心",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E7%A9%BF%E8%A5%BF%E8%A3%85%E6%89%93%E9%A2%86%E5%B8%A6%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A",
+      "url": "https://s.weibo.com/weibo?q=%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83",
       "cover": null,
-      "summary": "微博热搜第 4 位 · 新",
+      "summary": "微博热搜第 4 位 · 热",
       "metrics": {
-        "heat": 251007,
+        "heat": 177672,
         "rank": 4
       },
       "comments": [],
@@ -2183,20 +2208,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 60
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 58.5
     },
     {
-      "id": "weibo:hot:转转就5090显卡回收道歉",
+      "id": "weibo:hot:任正非 特朗普",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "转转就5090显卡回收道歉",
+      "title": "任正非 特朗普",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E8%BD%AC%E8%BD%AC%E5%B0%B15090%E6%98%BE%E5%8D%A1%E5%9B%9E%E6%94%B6%E9%81%93%E6%AD%89",
+      "url": "https://s.weibo.com/weibo?q=%E4%BB%BB%E6%AD%A3%E9%9D%9E%20%E7%89%B9%E6%9C%97%E6%99%AE",
       "cover": null,
-      "summary": "微博热搜第 5 位",
+      "summary": "微博热搜第 5 位 · 热",
       "metrics": {
-        "heat": 236397,
+        "heat": 173431,
         "rank": 5
       },
       "comments": [],
@@ -2208,20 +2233,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 59.74
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 58.39
     },
     {
-      "id": "weibo:hot:星光大赏",
+      "id": "weibo:hot:沈晓明被查",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "星光大赏",
+      "title": "沈晓明被查",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F",
+      "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
       "cover": null,
-      "summary": "微博热搜第 6 位 · 沸",
+      "summary": "微博热搜第 6 位",
       "metrics": {
-        "heat": 219984,
+        "heat": 172970,
         "rank": 6
       },
       "comments": [],
@@ -2233,20 +2258,45 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 59.42
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 58.38
     },
     {
-      "id": "weibo:hot:中国46项非遗位居世界第一",
+      "id": "weibo:hot:杨超越和斯凯奇的羊年奇遇",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "中国46项非遗位居世界第一",
+      "title": "杨超越和斯凯奇的羊年奇遇",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD46%E9%A1%B9%E9%9D%9E%E9%81%97%E4%BD%8D%E5%B1%85%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E5%92%8C%E6%96%AF%E5%87%AF%E5%A5%87%E7%9A%84%E7%BE%8A%E5%B9%B4%E5%A5%87%E9%81%87",
       "cover": null,
-      "summary": "微博热搜第 7 位",
+      "summary": "微博热搜第 5 位 · 火热",
       "metrics": {
-        "heat": 208760,
+        "heat": 172815,
+        "rank": 5
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "dark-horse",
+          "label": "📈 前十",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 58.38
+    },
+    {
+      "id": "weibo:hot:谢娜全平台删除争议AI图",
+      "platform": "weibo",
+      "category": "hot-search",
+      "title": "谢娜全平台删除争议AI图",
+      "author": null,
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE",
+      "cover": null,
+      "summary": "微博热搜第 7 位 · 热",
+      "metrics": {
+        "heat": 172763,
         "rank": 7
       },
       "comments": [],
@@ -2258,20 +2308,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 59.2
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 58.37
     },
     {
-      "id": "weibo:hot:长相思曾连夜开会救杨紫梅林戏",
+      "id": "weibo:hot:杨超越直播唱歌掉在线人数",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "长相思曾连夜开会救杨紫梅林戏",
+      "title": "杨超越直播唱歌掉在线人数",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E9%95%BF%E7%9B%B8%E6%80%9D%E6%9B%BE%E8%BF%9E%E5%A4%9C%E5%BC%80%E4%BC%9A%E6%95%91%E6%9D%A8%E7%B4%AB%E6%A2%85%E6%9E%97%E6%88%8F",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E7%9B%B4%E6%92%AD%E5%94%B1%E6%AD%8C%E6%8E%89%E5%9C%A8%E7%BA%BF%E4%BA%BA%E6%95%B0",
       "cover": null,
       "summary": "微博热搜第 8 位",
       "metrics": {
-        "heat": 201034,
+        "heat": 76252,
         "rank": 8
       },
       "comments": [],
@@ -2283,20 +2333,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 59.03
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 54.82
     },
     {
-      "id": "weibo:hot:万项世界波破门",
+      "id": "weibo:hot:无痕",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "万项世界波破门",
+      "title": "无痕",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%87%E9%A1%B9%E4%B8%96%E7%95%8C%E6%B3%A2%E7%A0%B4%E9%97%A8",
+      "url": "https://s.weibo.com/weibo?q=%E6%97%A0%E7%97%95",
       "cover": null,
-      "summary": "微博热搜第 9 位 · 新",
+      "summary": "微博热搜第 9 位",
       "metrics": {
-        "heat": 175278,
+        "heat": 63572,
         "rank": 9
       },
       "comments": [],
@@ -2308,20 +2358,20 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 58.44
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 54.03
     },
     {
-      "id": "weibo:hot:24岁女主播遭入室杀害知情人发声",
+      "id": "weibo:hot:男子日本推人事件更多细节披露",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "24岁女主播遭入室杀害知情人发声",
+      "title": "男子日本推人事件更多细节披露",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=24%E5%B2%81%E5%A5%B3%E4%B8%BB%E6%92%AD%E9%81%AD%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E7%9F%A5%E6%83%85%E4%BA%BA%E5%8F%91%E5%A3%B0",
+      "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E6%9B%B4%E5%A4%9A%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2",
       "cover": null,
       "summary": "微博热搜第 10 位 · 新",
       "metrics": {
-        "heat": 167196,
+        "heat": 59516,
         "rank": 10
       },
       "comments": [],
@@ -2333,768 +2383,768 @@
         }
       ],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 58.23
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 53.75
     },
     {
-      "id": "weibo:hot:红果",
+      "id": "weibo:hot:孙颖莎发球挑战30.28度失败",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "红果",
+      "title": "孙颖莎发球挑战30.28度失败",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C",
+      "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%8F%91%E7%90%83%E6%8C%91%E6%88%9830.28%E5%BA%A6%E5%A4%B1%E8%B4%A5",
       "cover": null,
-      "summary": "微博热搜第 11 位 · 沸",
+      "summary": "微博热搜第 11 位",
       "metrics": {
-        "heat": 166949,
+        "heat": 59167,
         "rank": 11
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 55.23
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 50.72
     },
     {
-      "id": "weibo:hot:傅如乔退圈",
+      "id": "weibo:hot:郑渊洁为许飞发声",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "傅如乔退圈",
+      "title": "郑渊洁为许飞发声",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%82%85%E5%A6%82%E4%B9%94%E9%80%80%E5%9C%88",
+      "url": "https://s.weibo.com/weibo?q=%E9%83%91%E6%B8%8A%E6%B4%81%E4%B8%BA%E8%AE%B8%E9%A3%9E%E5%8F%91%E5%A3%B0",
       "cover": null,
-      "summary": "微博热搜第 12 位 · 新",
+      "summary": "微博热搜第 12 位",
       "metrics": {
-        "heat": 165644,
+        "heat": 57983,
         "rank": 12
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 55.19
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 50.63
     },
     {
-      "id": "weibo:hot:厉娜广告文案被指内涵许飞",
+      "id": "weibo:hot:李靓蕾每月21万花哪了",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "厉娜广告文案被指内涵许飞",
+      "title": "李靓蕾每月21万花哪了",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%B9%BF%E5%91%8A%E6%96%87%E6%A1%88%E8%A2%AB%E6%8C%87%E5%86%85%E6%B6%B5%E8%AE%B8%E9%A3%9E",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%9D%93%E8%95%BE%E6%AF%8F%E6%9C%8821%E4%B8%87%E8%8A%B1%E5%93%AA%E4%BA%86",
       "cover": null,
-      "summary": "微博热搜第 13 位 · 热",
+      "summary": "微博热搜第 13 位",
       "metrics": {
-        "heat": 164785,
+        "heat": 49163,
         "rank": 13
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 55.17
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 49.92
     },
     {
-      "id": "weibo:hot:男子突发脑梗自救捡回一命",
+      "id": "weibo:hot:谁选郭士强当男篮主帅",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "男子突发脑梗自救捡回一命",
+      "title": "谁选郭士强当男篮主帅",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E7%AA%81%E5%8F%91%E8%84%91%E6%A2%97%E8%87%AA%E6%95%91%E6%8D%A1%E5%9B%9E%E4%B8%80%E5%91%BD",
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%81%E9%80%89%E9%83%AD%E5%A3%AB%E5%BC%BA%E5%BD%93%E7%94%B7%E7%AF%AE%E4%B8%BB%E5%B8%85",
       "cover": null,
       "summary": "微博热搜第 14 位",
       "metrics": {
-        "heat": 164484,
+        "heat": 45328,
         "rank": 14
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 55.16
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 49.56
     },
     {
-      "id": "weibo:hot:湖南首例艾滋病感染者现状",
+      "id": "weibo:hot:谢娜摄影师道歉",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "湖南首例艾滋病感染者现状",
+      "title": "谢娜摄影师道歉",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E9%A6%96%E4%BE%8B%E8%89%BE%E6%BB%8B%E7%97%85%E6%84%9F%E6%9F%93%E8%80%85%E7%8E%B0%E7%8A%B6",
+      "url": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E6%91%84%E5%BD%B1%E5%B8%88%E9%81%93%E6%AD%89",
       "cover": null,
-      "summary": "微博热搜第 15 位 · 新",
+      "summary": "微博热搜第 15 位",
       "metrics": {
-        "heat": 163144,
+        "heat": 44817,
         "rank": 15
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 55.13
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 49.51
     },
     {
-      "id": "weibo:hot:张家齐伞兵连麦差点保密协议出走",
+      "id": "weibo:hot:吃席遇到的帅哥不是正缘",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "张家齐伞兵连麦差点保密协议出走",
+      "title": "吃席遇到的帅哥不是正缘",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%AE%B6%E9%BD%90%E4%BC%9E%E5%85%B5%E8%BF%9E%E9%BA%A6%E5%B7%AE%E7%82%B9%E4%BF%9D%E5%AF%86%E5%8D%8F%E8%AE%AE%E5%87%BA%E8%B5%B0",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%83%E5%B8%AD%E9%81%87%E5%88%B0%E7%9A%84%E5%B8%85%E5%93%A5%E4%B8%8D%E6%98%AF%E6%AD%A3%E7%BC%98",
       "cover": null,
-      "summary": "微博热搜第 16 位 · 新",
+      "summary": "微博热搜第 16 位",
       "metrics": {
-        "heat": 162254,
+        "heat": 42623,
         "rank": 16
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 55.1
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 49.3
     },
     {
-      "id": "weibo:hot:欧阳娜娜 我爱我的肉肉",
+      "id": "weibo:hot:马斯克称人类或活在模拟中",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "欧阳娜娜 我爱我的肉肉",
+      "title": "马斯克称人类或活在模拟中",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E6%AC%A7%E9%98%B3%E5%A8%9C%E5%A8%9C%20%E6%88%91%E7%88%B1%E6%88%91%E7%9A%84%E8%82%89%E8%82%89",
+      "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E4%BA%BA%E7%B1%BB%E6%88%96%E6%B4%BB%E5%9C%A8%E6%A8%A1%E6%8B%9F%E4%B8%AD",
       "cover": null,
-      "summary": "微博热搜第 17 位",
+      "summary": "微博热搜第 17 位 · 新",
       "metrics": {
-        "heat": 161852,
+        "heat": 38795,
         "rank": 17
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 55.09
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 48.89
     },
     {
-      "id": "weibo:hot:天霸青训",
+      "id": "weibo:hot:王曼昱单打发球回抛四次被罚",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "天霸青训",
+      "title": "王曼昱单打发球回抛四次被罚",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8%E9%9D%92%E8%AE%AD",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%9B%BC%E6%98%B1%E5%8D%95%E6%89%93%E5%8F%91%E7%90%83%E5%9B%9E%E6%8A%9B%E5%9B%9B%E6%AC%A1%E8%A2%AB%E7%BD%9A",
       "cover": null,
       "summary": "微博热搜第 18 位",
       "metrics": {
-        "heat": 161427,
+        "heat": 33896,
         "rank": 18
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 55.08
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 48.3
     },
     {
-      "id": "weibo:hot:中日国家队救市对比",
+      "id": "weibo:hot:飞学",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "中日国家队救市对比",
+      "title": "飞学",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E6%97%A5%E5%9B%BD%E5%AE%B6%E9%98%9F%E6%95%91%E5%B8%82%E5%AF%B9%E6%AF%94",
+      "url": "https://s.weibo.com/weibo?q=%E9%A3%9E%E5%AD%A6",
       "cover": null,
-      "summary": "微博热搜第 19 位 · 新",
+      "summary": "微博热搜第 19 位",
       "metrics": {
-        "heat": 158579,
+        "heat": 33752,
         "rank": 19
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 55
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 48.28
     },
     {
-      "id": "weibo:hot:U17国足 门将",
+      "id": "weibo:hot:黄仁勋被质询超10小时",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "U17国足 门将",
+      "title": "黄仁勋被质询超10小时",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%20%E9%97%A8%E5%B0%86",
+      "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E8%A2%AB%E8%B4%A8%E8%AF%A2%E8%B6%8510%E5%B0%8F%E6%97%B6",
       "cover": null,
       "summary": "微博热搜第 20 位",
       "metrics": {
-        "heat": 157604,
+        "heat": 32730,
         "rank": 20
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 54.98
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 48.15
     },
     {
-      "id": "weibo:hot:原来皮肤好是可以养出来的",
+      "id": "weibo:hot:22岁和27岁差距真的很大",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "原来皮肤好是可以养出来的",
+      "title": "22岁和27岁差距真的很大",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%8E%9F%E6%9D%A5%E7%9A%AE%E8%82%A4%E5%A5%BD%E6%98%AF%E5%8F%AF%E4%BB%A5%E5%85%BB%E5%87%BA%E6%9D%A5%E7%9A%84",
+      "url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E5%92%8C27%E5%B2%81%E5%B7%AE%E8%B7%9D%E7%9C%9F%E7%9A%84%E5%BE%88%E5%A4%A7",
       "cover": null,
       "summary": "微博热搜第 21 位",
       "metrics": {
-        "heat": 157582,
+        "heat": 32724,
         "rank": 21
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.98
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 45.15
     },
     {
-      "id": "weibo:hot:U17国足vs塞尔维亚U17",
+      "id": "weibo:hot:郭晶晶名牌冠夫姓",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "U17国足vs塞尔维亚U17",
+      "title": "郭晶晶名牌冠夫姓",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AU17",
+      "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E6%99%B6%E6%99%B6%E5%90%8D%E7%89%8C%E5%86%A0%E5%A4%AB%E5%A7%93",
       "cover": null,
-      "summary": "微博热搜第 22 位",
+      "summary": "微博热搜第 22 位 · 热",
       "metrics": {
-        "heat": 157261,
+        "heat": 32647,
         "rank": 22
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.97
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 45.14
     },
     {
-      "id": "weibo:hot:DeepSeek国产算力换挡提速",
+      "id": "weibo:hot:父母未必真心希望你好",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "DeepSeek国产算力换挡提速",
+      "title": "父母未必真心希望你好",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%9B%BD%E4%BA%A7%E7%AE%97%E5%8A%9B%E6%8D%A2%E6%8C%A1%E6%8F%90%E9%80%9F",
+      "url": "https://s.weibo.com/weibo?q=%E7%88%B6%E6%AF%8D%E6%9C%AA%E5%BF%85%E7%9C%9F%E5%BF%83%E5%B8%8C%E6%9C%9B%E4%BD%A0%E5%A5%BD",
       "cover": null,
       "summary": "微博热搜第 23 位",
       "metrics": {
-        "heat": 157160,
+        "heat": 32632,
         "rank": 23
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.96
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 45.14
     },
     {
-      "id": "weibo:hot:槟榔割脸人俱乐部",
+      "id": "weibo:hot:一天4个鸡蛋多不多",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "槟榔割脸人俱乐部",
+      "title": "一天4个鸡蛋多不多",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E6%A7%9F%E6%A6%94%E5%89%B2%E8%84%B8%E4%BA%BA%E4%BF%B1%E4%B9%90%E9%83%A8",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%A94%E4%B8%AA%E9%B8%A1%E8%9B%8B%E5%A4%9A%E4%B8%8D%E5%A4%9A",
       "cover": null,
-      "summary": "微博热搜第 24 位 · 新",
+      "summary": "微博热搜第 24 位",
       "metrics": {
-        "heat": 155068,
+        "heat": 32563,
         "rank": 24
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.91
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 45.13
     },
     {
-      "id": "weibo:hot:婚礼前一天发现93年新娘是86年的",
+      "id": "weibo:hot:餐后血糖飙升可能是缺了它",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "婚礼前一天发现93年新娘是86年的",
+      "title": "餐后血糖飙升可能是缺了它",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%A9%9A%E7%A4%BC%E5%89%8D%E4%B8%80%E5%A4%A9%E5%8F%91%E7%8E%B093%E5%B9%B4%E6%96%B0%E5%A8%98%E6%98%AF86%E5%B9%B4%E7%9A%84",
+      "url": "https://s.weibo.com/weibo?q=%E9%A4%90%E5%90%8E%E8%A1%80%E7%B3%96%E9%A3%99%E5%8D%87%E5%8F%AF%E8%83%BD%E6%98%AF%E7%BC%BA%E4%BA%86%E5%AE%83",
       "cover": null,
-      "summary": "微博热搜第 25 位",
+      "summary": "微博热搜第 25 位 · 新",
       "metrics": {
-        "heat": 153344,
+        "heat": 32544,
         "rank": 25
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.86
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 45.12
     },
     {
-      "id": "weibo:hot:优衣库婴幼儿衣服拆包不退",
+      "id": "weibo:hot:智力1岁长相甜美女孩母亲担心以后",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "优衣库婴幼儿衣服拆包不退",
+      "title": "智力1岁长相甜美女孩母亲担心以后",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%BC%98%E8%A1%A3%E5%BA%93%E5%A9%B4%E5%B9%BC%E5%84%BF%E8%A1%A3%E6%9C%8D%E6%8B%86%E5%8C%85%E4%B8%8D%E9%80%80",
+      "url": "https://s.weibo.com/weibo?q=%E6%99%BA%E5%8A%9B1%E5%B2%81%E9%95%BF%E7%9B%B8%E7%94%9C%E7%BE%8E%E5%A5%B3%E5%AD%A9%E6%AF%8D%E4%BA%B2%E6%8B%85%E5%BF%83%E4%BB%A5%E5%90%8E",
       "cover": null,
       "summary": "微博热搜第 26 位",
       "metrics": {
-        "heat": 150351,
+        "heat": 32506,
         "rank": 26
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 45.12
     },
     {
-      "id": "weibo:hot:两京十五日打分",
+      "id": "weibo:hot:王一博新歌歌词是否越界",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "两京十五日打分",
+      "title": "王一博新歌歌词是否越界",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E6%89%93%E5%88%86",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E6%AD%8C%E8%AF%8D%E6%98%AF%E5%90%A6%E8%B6%8A%E7%95%8C",
       "cover": null,
       "summary": "微博热搜第 27 位",
       "metrics": {
-        "heat": 150304,
+        "heat": 31366,
         "rank": 27
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.96
     },
     {
-      "id": "weibo:hot:顾客上个厕所回来老板把剩菜吃了",
+      "id": "weibo:hot:巴菲特去世给我们留下了什么",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "顾客上个厕所回来老板把剩菜吃了",
+      "title": "巴菲特去世给我们留下了什么",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E9%A1%BE%E5%AE%A2%E4%B8%8A%E4%B8%AA%E5%8E%95%E6%89%80%E5%9B%9E%E6%9D%A5%E8%80%81%E6%9D%BF%E6%8A%8A%E5%89%A9%E8%8F%9C%E5%90%83%E4%BA%86",
+      "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96%E7%BB%99%E6%88%91%E4%BB%AC%E7%95%99%E4%B8%8B%E4%BA%86%E4%BB%80%E4%B9%88",
       "cover": null,
       "summary": "微博热搜第 28 位",
       "metrics": {
-        "heat": 150291,
+        "heat": 28989,
         "rank": 28
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.62
     },
     {
-      "id": "weibo:hot:不会护肤的人天亮了",
+      "id": "weibo:hot:赵本山潘长江打视频张嘴就是段子",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "不会护肤的人天亮了",
+      "title": "赵本山潘长江打视频张嘴就是段子",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%8D%E4%BC%9A%E6%8A%A4%E8%82%A4%E7%9A%84%E4%BA%BA%E5%A4%A9%E4%BA%AE%E4%BA%86",
+      "url": "https://s.weibo.com/weibo?q=%E8%B5%B5%E6%9C%AC%E5%B1%B1%E6%BD%98%E9%95%BF%E6%B1%9F%E6%89%93%E8%A7%86%E9%A2%91%E5%BC%A0%E5%98%B4%E5%B0%B1%E6%98%AF%E6%AE%B5%E5%AD%90",
       "cover": null,
       "summary": "微博热搜第 29 位",
       "metrics": {
-        "heat": 150283,
+        "heat": 28341,
         "rank": 29
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.52
     },
     {
-      "id": "weibo:hot:商家回应狗试穿婴儿衣服后退货",
+      "id": "weibo:hot:Faker回应退役影响",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "商家回应狗试穿婴儿衣服后退货",
+      "title": "Faker回应退役影响",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%95%86%E5%AE%B6%E5%9B%9E%E5%BA%94%E7%8B%97%E8%AF%95%E7%A9%BF%E5%A9%B4%E5%84%BF%E8%A1%A3%E6%9C%8D%E5%90%8E%E9%80%80%E8%B4%A7",
+      "url": "https://s.weibo.com/weibo?q=Faker%E5%9B%9E%E5%BA%94%E9%80%80%E5%BD%B9%E5%BD%B1%E5%93%8D",
       "cover": null,
       "summary": "微博热搜第 30 位",
       "metrics": {
-        "heat": 150255,
+        "heat": 28328,
         "rank": 30
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.52
     },
     {
-      "id": "weibo:hot:这竟然是赵本山家晚饭吃的菜",
+      "id": "weibo:hot:芒格帮巴菲特完成投资理念转变",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "这竟然是赵本山家晚饭吃的菜",
+      "title": "芒格帮巴菲特完成投资理念转变",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E8%BF%99%E7%AB%9F%E7%84%B6%E6%98%AF%E8%B5%B5%E6%9C%AC%E5%B1%B1%E5%AE%B6%E6%99%9A%E9%A5%AD%E5%90%83%E7%9A%84%E8%8F%9C",
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%92%E6%A0%BC%E5%B8%AE%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%AE%8C%E6%88%90%E6%8A%95%E8%B5%84%E7%90%86%E5%BF%B5%E8%BD%AC%E5%8F%98",
       "cover": null,
       "summary": "微博热搜第 31 位 · 新",
       "metrics": {
-        "heat": 150235,
+        "heat": 28188,
         "rank": 31
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.5
     },
     {
-      "id": "weibo:hot:沙溢字体一股老人味",
+      "id": "weibo:hot:亲密戏一般会吃掉对手演员的粉底",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "沙溢字体一股老人味",
+      "title": "亲密戏一般会吃掉对手演员的粉底",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E6%B2%99%E6%BA%A2%E5%AD%97%E4%BD%93%E4%B8%80%E8%82%A1%E8%80%81%E4%BA%BA%E5%91%B3",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%B2%E5%AF%86%E6%88%8F%E4%B8%80%E8%88%AC%E4%BC%9A%E5%90%83%E6%8E%89%E5%AF%B9%E6%89%8B%E6%BC%94%E5%91%98%E7%9A%84%E7%B2%89%E5%BA%95",
       "cover": null,
       "summary": "微博热搜第 32 位",
       "metrics": {
-        "heat": 150210,
+        "heat": 28124,
         "rank": 32
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.49
     },
     {
-      "id": "weibo:hot:青稚猫耳",
+      "id": "weibo:hot:王一博新歌在暗示什么",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "青稚猫耳",
+      "title": "王一博新歌在暗示什么",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%8C%AB%E8%80%B3",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E5%9C%A8%E6%9A%97%E7%A4%BA%E4%BB%80%E4%B9%88",
       "cover": null,
-      "summary": "微博热搜第 33 位 · 新",
+      "summary": "微博热搜第 33 位",
       "metrics": {
-        "heat": 150205,
+        "heat": 28049,
         "rank": 33
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.48
     },
     {
-      "id": "weibo:hot:印度宇航员称印度正在建空间站",
+      "id": "weibo:hot:10元买猫收到超大三月猫",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "印度宇航员称印度正在建空间站",
+      "title": "10元买猫收到超大三月猫",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E5%AE%87%E8%88%AA%E5%91%98%E7%A7%B0%E5%8D%B0%E5%BA%A6%E6%AD%A3%E5%9C%A8%E5%BB%BA%E7%A9%BA%E9%97%B4%E7%AB%99",
+      "url": "https://s.weibo.com/weibo?q=10%E5%85%83%E4%B9%B0%E7%8C%AB%E6%94%B6%E5%88%B0%E8%B6%85%E5%A4%A7%E4%B8%89%E6%9C%88%E7%8C%AB",
       "cover": null,
       "summary": "微博热搜第 34 位",
       "metrics": {
-        "heat": 150185,
+        "heat": 27986,
         "rank": 34
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.47
     },
     {
-      "id": "weibo:hot:久酷 DYG",
+      "id": "weibo:hot:段永平拍下巴菲特午餐时带上了黄峥",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "久酷 DYG",
+      "title": "段永平拍下巴菲特午餐时带上了黄峥",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%B9%85%E9%85%B7%20DYG",
+      "url": "https://s.weibo.com/weibo?q=%E6%AE%B5%E6%B0%B8%E5%B9%B3%E6%8B%8D%E4%B8%8B%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8D%88%E9%A4%90%E6%97%B6%E5%B8%A6%E4%B8%8A%E4%BA%86%E9%BB%84%E5%B3%A5",
       "cover": null,
-      "summary": "微博热搜第 35 位 · 新",
+      "summary": "微博热搜第 35 位",
       "metrics": {
-        "heat": 150157,
+        "heat": 26143,
         "rank": 35
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.77
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.17
     },
     {
-      "id": "weibo:hot:日本推人事件致3.8万人受影响",
+      "id": "weibo:hot:青稚念完QZZ的刀锋下颌线就下播",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "日本推人事件致3.8万人受影响",
+      "title": "青稚念完QZZ的刀锋下颌线就下播",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E8%87%B43.8%E4%B8%87%E4%BA%BA%E5%8F%97%E5%BD%B1%E5%93%8D",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E5%BF%B5%E5%AE%8CQZZ%E7%9A%84%E5%88%80%E9%94%8B%E4%B8%8B%E9%A2%8C%E7%BA%BF%E5%B0%B1%E4%B8%8B%E6%92%AD",
       "cover": null,
-      "summary": "微博热搜第 36 位 · 新",
+      "summary": "微博热搜第 36 位",
       "metrics": {
-        "heat": 150133,
+        "heat": 26035,
         "rank": 36
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.76
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.16
     },
     {
-      "id": "weibo:hot:詹俊谈U17男足2比4塞尔维亚",
+      "id": "weibo:hot:伊能静不知道如何介绍庾澄庆的侄女",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "詹俊谈U17男足2比4塞尔维亚",
+      "title": "伊能静不知道如何介绍庾澄庆的侄女",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E8%A9%B9%E4%BF%8A%E8%B0%88U17%E7%94%B7%E8%B6%B32%E6%AF%944%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
+      "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99%E4%B8%8D%E7%9F%A5%E9%81%93%E5%A6%82%E4%BD%95%E4%BB%8B%E7%BB%8D%E5%BA%BE%E6%BE%84%E5%BA%86%E7%9A%84%E4%BE%84%E5%A5%B3",
       "cover": null,
-      "summary": "微博热搜第 37 位 · 新",
+      "summary": "微博热搜第 37 位",
       "metrics": {
-        "heat": 150121,
+        "heat": 26013,
         "rank": 37
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.76
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.15
     },
     {
-      "id": "weibo:hot:吴宇恒周柯宇十年没见",
+      "id": "weibo:hot:新疆鹅毛大雪原来是写实派",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "吴宇恒周柯宇十年没见",
+      "title": "新疆鹅毛大雪原来是写实派",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%AE%87%E6%81%92%E5%91%A8%E6%9F%AF%E5%AE%87%E5%8D%81%E5%B9%B4%E6%B2%A1%E8%A7%81",
+      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E7%96%86%E9%B9%85%E6%AF%9B%E5%A4%A7%E9%9B%AA%E5%8E%9F%E6%9D%A5%E6%98%AF%E5%86%99%E5%AE%9E%E6%B4%BE",
       "cover": null,
-      "summary": "微博热搜第 38 位",
+      "summary": "微博热搜第 38 位 · 新",
       "metrics": {
-        "heat": 150109,
+        "heat": 25559,
         "rank": 38
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.76
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.08
     },
     {
-      "id": "weibo:hot:被拒聘师范生赔偿金最高提至10万",
+      "id": "weibo:hot:iPhone20Pro外观再曝",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "被拒聘师范生赔偿金最高提至10万",
+      "title": "iPhone20Pro外观再曝",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E8%A2%AB%E6%8B%92%E8%81%98%E5%B8%88%E8%8C%83%E7%94%9F%E8%B5%94%E5%81%BF%E9%87%91%E6%9C%80%E9%AB%98%E6%8F%90%E8%87%B310%E4%B8%87",
+      "url": "https://s.weibo.com/weibo?q=iPhone20Pro%E5%A4%96%E8%A7%82%E5%86%8D%E6%9B%9D",
       "cover": null,
-      "summary": "微博热搜第 39 位 · 新",
+      "summary": "微博热搜第 39 位",
       "metrics": {
-        "heat": 144485,
+        "heat": 25204,
         "rank": 39
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.6
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.01
     },
     {
-      "id": "weibo:hot:U17世界杯亚洲仅日本进16强",
+      "id": "weibo:hot:杨毅说咱们确实就这水平",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "U17世界杯亚洲仅日本进16强",
+      "title": "杨毅说咱们确实就这水平",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=U17%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BA%9A%E6%B4%B2%E4%BB%85%E6%97%A5%E6%9C%AC%E8%BF%9B16%E5%BC%BA",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E6%AF%85%E8%AF%B4%E5%92%B1%E4%BB%AC%E7%A1%AE%E5%AE%9E%E5%B0%B1%E8%BF%99%E6%B0%B4%E5%B9%B3",
       "cover": null,
-      "summary": "微博热搜第 40 位 · 新",
+      "summary": "微博热搜第 40 位",
       "metrics": {
-        "heat": 142848,
+        "heat": 25203,
         "rank": 40
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.55
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.01
     },
     {
-      "id": "weibo:hot:于正破防",
+      "id": "weibo:hot:青稚知道自己叫肥波了",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "于正破防",
+      "title": "青稚知道自己叫肥波了",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%BA%8E%E6%AD%A3%E7%A0%B4%E9%98%B2",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E5%8F%AB%E8%82%A5%E6%B3%A2%E4%BA%86",
       "cover": null,
       "summary": "微博热搜第 41 位",
       "metrics": {
-        "heat": 141284,
+        "heat": 25185,
         "rank": 41
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.5
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.01
     },
     {
-      "id": "weibo:hot:方琼说电视台不录新节目了",
+      "id": "weibo:hot:熊猫哥 2000万全给小落就放走",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "方琼说电视台不录新节目了",
+      "title": "熊猫哥 2000万全给小落就放走",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E6%96%B9%E7%90%BC%E8%AF%B4%E7%94%B5%E8%A7%86%E5%8F%B0%E4%B8%8D%E5%BD%95%E6%96%B0%E8%8A%82%E7%9B%AE%E4%BA%86",
+      "url": "https://s.weibo.com/weibo?q=%E7%86%8A%E7%8C%AB%E5%93%A5%202000%E4%B8%87%E5%85%A8%E7%BB%99%E5%B0%8F%E8%90%BD%E5%B0%B1%E6%94%BE%E8%B5%B0",
       "cover": null,
       "summary": "微博热搜第 42 位",
       "metrics": {
-        "heat": 129814,
+        "heat": 25171,
         "rank": 42
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.13
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.01
     },
     {
-      "id": "weibo:hot:于东来余承东聚餐发言曝光",
+      "id": "weibo:hot:巴菲特 A股",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "于东来余承东聚餐发言曝光",
+      "title": "巴菲特 A股",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E4%BD%99%E6%89%BF%E4%B8%9C%E8%81%9A%E9%A4%90%E5%8F%91%E8%A8%80%E6%9B%9D%E5%85%89",
+      "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%20A%E8%82%A1",
       "cover": null,
       "summary": "微博热搜第 43 位",
       "metrics": {
-        "heat": 126943,
+        "heat": 25164,
         "rank": 43
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51.04
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.01
     },
     {
-      "id": "weibo:hot:腾讯被曝砍亏损业务买芯片",
+      "id": "weibo:hot:徐直军称昇腾中国份额超英伟达",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "腾讯被曝砍亏损业务买芯片",
+      "title": "徐直军称昇腾中国份额超英伟达",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E8%85%BE%E8%AE%AF%E8%A2%AB%E6%9B%9D%E7%A0%8D%E4%BA%8F%E6%8D%9F%E4%B8%9A%E5%8A%A1%E4%B9%B0%E8%8A%AF%E7%89%87",
+      "url": "https://s.weibo.com/weibo?q=%E5%BE%90%E7%9B%B4%E5%86%9B%E7%A7%B0%E6%98%87%E8%85%BE%E4%B8%AD%E5%9B%BD%E4%BB%BD%E9%A2%9D%E8%B6%85%E8%8B%B1%E4%BC%9F%E8%BE%BE",
       "cover": null,
       "summary": "微博热搜第 44 位",
       "metrics": {
-        "heat": 125934,
+        "heat": 25148,
         "rank": 44
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 51
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44.01
     },
     {
-      "id": "weibo:hot:许飞厉娜做了完全相反的选择",
+      "id": "weibo:hot:北电老师对杨幂的评价",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "许飞厉娜做了完全相反的选择",
+      "title": "北电老师对杨幂的评价",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%81%9A%E4%BA%86%E5%AE%8C%E5%85%A8%E7%9B%B8%E5%8F%8D%E7%9A%84%E9%80%89%E6%8B%A9",
+      "url": "https://s.weibo.com/weibo?q=%E5%8C%97%E7%94%B5%E8%80%81%E5%B8%88%E5%AF%B9%E6%9D%A8%E5%B9%82%E7%9A%84%E8%AF%84%E4%BB%B7",
       "cover": null,
       "summary": "微博热搜第 45 位",
       "metrics": {
-        "heat": 125177,
+        "heat": 25139,
         "rank": 45
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 50.98
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44
     },
     {
-      "id": "weibo:hot:一人一句推荐中餐美食",
+      "id": "weibo:hot:曝腾讯阿里字节转国产芯片",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "一人一句推荐中餐美食",
+      "title": "曝腾讯阿里字节转国产芯片",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E4%BA%BA%E4%B8%80%E5%8F%A5%E6%8E%A8%E8%8D%90%E4%B8%AD%E9%A4%90%E7%BE%8E%E9%A3%9F",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%85%BE%E8%AE%AF%E9%98%BF%E9%87%8C%E5%AD%97%E8%8A%82%E8%BD%AC%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87",
       "cover": null,
       "summary": "微博热搜第 46 位",
       "metrics": {
-        "heat": 120562,
+        "heat": 25135,
         "rank": 46
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 50.81
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44
     },
     {
-      "id": "weibo:hot:后会友期数据断崖式下跌",
+      "id": "weibo:hot:Knight调侃BLG一天换一个AD",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "后会友期数据断崖式下跌",
+      "title": "Knight调侃BLG一天换一个AD",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%95%B0%E6%8D%AE%E6%96%AD%E5%B4%96%E5%BC%8F%E4%B8%8B%E8%B7%8C",
+      "url": "https://s.weibo.com/weibo?q=Knight%E8%B0%83%E4%BE%83BLG%E4%B8%80%E5%A4%A9%E6%8D%A2%E4%B8%80%E4%B8%AAAD",
       "cover": null,
       "summary": "微博热搜第 47 位",
       "metrics": {
-        "heat": 116199,
+        "heat": 25112,
         "rank": 47
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 50.65
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44
     },
     {
-      "id": "weibo:hot:哈尔滨一初中2026级新生仅3人",
+      "id": "weibo:hot:苏醒自曝录前给许飞厉娜发微信",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "哈尔滨一初中2026级新生仅3人",
+      "title": "苏醒自曝录前给许飞厉娜发微信",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E5%93%88%E5%B0%94%E6%BB%A8%E4%B8%80%E5%88%9D%E4%B8%AD2026%E7%BA%A7%E6%96%B0%E7%94%9F%E4%BB%853%E4%BA%BA",
+      "url": "https://s.weibo.com/weibo?q=%E8%8B%8F%E9%86%92%E8%87%AA%E6%9B%9D%E5%BD%95%E5%89%8D%E7%BB%99%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%8F%91%E5%BE%AE%E4%BF%A1",
       "cover": null,
-      "summary": "微博热搜第 48 位 · 新",
+      "summary": "微博热搜第 48 位",
       "metrics": {
-        "heat": 105345,
+        "heat": 25103,
         "rank": 48
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 50.23
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44
     },
     {
-      "id": "weibo:hot:曝田曦薇谈过恋爱",
+      "id": "weibo:hot:白小纯勤俭持家这一块",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "曝田曦薇谈过恋爱",
+      "title": "白小纯勤俭持家这一块",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E7%94%B0%E6%9B%A6%E8%96%87%E8%B0%88%E8%BF%87%E6%81%8B%E7%88%B1",
+      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8B%A4%E4%BF%AD%E6%8C%81%E5%AE%B6%E8%BF%99%E4%B8%80%E5%9D%97",
       "cover": null,
       "summary": "微博热搜第 49 位",
       "metrics": {
-        "heat": 104023,
+        "heat": 25093,
         "rank": 49
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 50.17
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 44
     },
     {
-      "id": "weibo:hot:王一博成龙这该死的默契",
+      "id": "weibo:hot:两办发文将探索延长义务教育年限",
       "platform": "weibo",
       "category": "hot-search",
-      "title": "王一博成龙这该死的默契",
+      "title": "两办发文将探索延长义务教育年限",
       "author": null,
-      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%88%90%E9%BE%99%E8%BF%99%E8%AF%A5%E6%AD%BB%E7%9A%84%E9%BB%98%E5%A5%91",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%8A%9E%E5%8F%91%E6%96%87%E5%B0%86%E6%8E%A2%E7%B4%A2%E5%BB%B6%E9%95%BF%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%B9%B4%E9%99%90",
       "cover": null,
-      "summary": "微博热搜第 50 位",
+      "summary": "微博热搜第 50 位 · 新",
       "metrics": {
-        "heat": 97488,
+        "heat": 25086,
         "rank": 50
       },
       "comments": [],
       "badges": [],
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T16:47:24.672Z",
-      "score": 49.89
+      "fetchedAt": "2026-12-02T22:11:21.230Z",
+      "score": 43.99
     }
   ]
 }
