@@ -3,8 +3,8 @@
   "dataset": "bilibili",
   "name": "B站黑马",
   "description": "B 站科技区/知识区的上升期视频，按「播放速度 × 互动率 × 新鲜度」算爆发分排序",
-  "generatedAt": "2026-12-16T11:58:36.952Z",
-  "fetchedAt": "2026-12-16T11:57:49.349Z",
+  "generatedAt": "2026-12-17T06:45:05.123Z",
+  "fetchedAt": "2026-12-17T06:44:20.138Z",
   "mode": "refresh",
   "count": 100,
   "counts": {
@@ -13,47 +13,52 @@
   },
   "staleAfterMinutes": 1440,
   "ageMinutes": 1,
-  "contentHash": "sha256:ed9909760cf7dc31",
-  "collectMs": 47592,
+  "contentHash": "sha256:4c38de63c7d57614",
+  "collectMs": 44977,
   "warnings": [],
   "items": [
     {
-      "id": "bili:BV16VUTz4E5g",
+      "id": "bili:BV1R9mSzKET1",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "须鲸：独属此生此世的奇观",
-      "author": "芳斯塔芙",
-      "url": "https://www.bilibili.com/video/BV16VUTz4E5g",
-      "cover": "https://i2.hdslb.com/bfs/archive/3de960565253de53503a9b362a284b6baf9613a7.jpg",
-      "summary": "地球上有史以来最大的动物是怎样炼成的？一切都要从数千万年前，世界逐渐坠向冰窟的那刻说起……",
+      "title": "大牙 || 27考研政治——分析题抄材料教程！",
+      "author": "大牙考研",
+      "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
+      "cover": "https://i1.hdslb.com/bfs/archive/5a1a954f6a5b21e2a98441a5550dac0b9f0c9806.jpg",
+      "summary": "",
       "metrics": {
-        "play": 132563,
-        "like": 17796,
-        "reply": 1072,
-        "danmaku": 1235,
-        "favorite": 5093,
-        "coin": 5153,
-        "share": 270,
-        "fans": 5044482
+        "play": 1371132,
+        "like": 82146,
+        "reply": 8088,
+        "danmaku": 159472,
+        "favorite": 72352,
+        "coin": 80233,
+        "share": 24149,
+        "fans": 2206877
       },
       "comments": [
         {
-          "author": "Greyleverage1789",
-          "content": "当用内窥镜检查其中时发现鲸吞了失散多年的舅舅（）",
-          "likes": 32
+          "author": "皮sss",
+          "content": "不要怕抄材料",
+          "likes": 3129
         },
         {
-          "author": "辙囿",
-          "content": "须鲸一场[doge]",
-          "likes": 20
+          "author": "sooya_a_a_a",
+          "content": "即将上岸的研究生们来一个上岸合影[打call]📷",
+          "likes": 3121
         },
         {
-          "author": "血腥巴拉克",
-          "content": "芳斯塔芙同志，现在有了新的生产工具，这视频的产量不能想办法再提一提吗（勃列日涅夫）",
-          "likes": 42
+          "author": "大牙考研",
+          "content": "时间比较紧，赶在今天晚上更新，讲解的一般，字幕也没有时间去修改，大家将就看吧，哈哈哈😁 课件获取:前往“大牙考研社”回复“肖四”。",
+          "likes": 3515
         }
       ],
       "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
         {
           "key": "interactive",
           "label": "⚡ 互动率极高",
@@ -63,114 +68,53 @@
           "key": "dark-horse",
           "label": "🐴 近期黑马",
           "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-16T09:10:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 170.24
+      "publishedAt": "2026-12-16T13:33:36.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 182.77
     },
     {
-      "id": "bili:BV1ftUPzJEh1",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "做好人并不容易，坚守底线，不收一分钱这是基本原则",
-      "author": "渔猎齐哥",
-      "url": "https://www.bilibili.com/video/BV1ftUPzJEh1",
-      "cover": "https://i0.hdslb.com/bfs/archive/9b018e5ea4b2d3bdf49a83c46110dac81a0e764f.jpg",
-      "summary": "-",
-      "metrics": {
-        "play": 499416,
-        "like": 83486,
-        "reply": 2505,
-        "danmaku": 409,
-        "favorite": 2822,
-        "coin": 30289,
-        "share": 578
-      },
-      "comments": [
-        {
-          "author": "_六枚硬币__",
-          "content": "渔猎现在绝对是骑虎难下，不继续做有的是人收拾他，继续做早晚会被网友抓到一点错处，不仅没有收入还要被网暴，最后有的是人收拾他……[撇嘴]",
-          "likes": 93
-        },
-        {
-          "author": "醒来已是黄昏客",
-          "content": "这都能找到不是更哈人的么[哦呼]",
-          "likes": 72
-        },
-        {
-          "author": "紧箍咒还在紧",
-          "content": "经典招数，你不收钱，你身边总有人收钱，送一圈，只要有人收了，将来就是你的黑料，几位韩国总统都吃过这方面的亏[doge]",
-          "likes": 1231
-        }
-      ],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T00:54:03.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 163.59
-    },
-    {
-      "id": "bili:BV16vCXz3EKs",
+      "id": "bili:BV1Z1UgzwERV",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "⚡️珠海航展 世界巡演⚡️【AI音乐】",
-      "author": "人民新科技",
-      "url": "https://www.bilibili.com/video/BV16vCXz3EKs",
-      "cover": "https://i2.hdslb.com/bfs/archive/e81c5b401005341b6a0098a28fd6606073f81b7e.jpg",
-      "summary": "起飞~三连关注看我整更多科技与狠活儿！ BGM AI翻唱改编自：《beat it》，灵感来源BV1VRHr6AEZ6",
+      "title": "我超，盒！GPT 6.3 Astra可以通过照片找到拍摄地点",
+      "author": "并非吉米",
+      "url": "https://www.bilibili.com/video/BV1Z1UgzwERV",
+      "cover": "https://i1.hdslb.com/bfs/archive/1b662efbfb0bdda11218e6badfcffb4e1c7254f7.jpg",
+      "summary": "龙语叠甲环节：本视频纯属娱乐与视觉效果创作，部分分析过程、模型界面及推理画面经过艺术化演绎，仅供观赏。能把效果做出来，不代表模型真的拥有视频中展示的全部能力，也不代表它真的在这样思考。实际体验请以真实模型表现为准。 GPT会魔法，但也请各位相信科学。杠就是你对，诶嘿～",
       "metrics": {
-        "play": 725180,
-        "like": 95699,
-        "reply": 7961,
-        "danmaku": 3305,
-        "favorite": 7612,
-        "coin": 4916,
-        "share": 3887,
-        "fans": 297761
+        "play": 292709,
+        "like": 43392,
+        "reply": 2712,
+        "danmaku": 727,
+        "favorite": 13667,
+        "coin": 1370,
+        "share": 11848,
+        "fans": 1621
       },
       "comments": [
         {
-          "author": "CHOUSEKI",
-          "content": "这官方魔了，是个魔方[辣眼睛]",
-          "likes": 543
+          "author": "小马头概念股",
+          "content": "我把这张图发给大肥鱼，大肥鱼花了我一块钱，一顿雷霆大思考把你这个视频给找出来了[微笑]。。。。。。",
+          "likes": 591
         },
         {
-          "author": "魏玄1990",
-          "content": "打倒帝国主义！！！打倒帝国主义！！！",
-          "likes": 53
+          "author": "电子歌姬今日不甩葱",
+          "content": "依旧[笑哭]",
+          "likes": 1766
         },
         {
-          "author": "C-LOONG_",
-          "content": "我真该睡觉了[滑稽]",
-          "likes": 98
+          "author": "wzeyun",
+          "content": "这尼玛放战场上，老巢都被炸光了",
+          "likes": 6
         }
       ],
       "badges": [
         {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
+          "key": "breakout",
+          "label": "🐣 小号爆款",
+          "tone": "success"
         },
         {
           "key": "interactive",
@@ -183,118 +127,9 @@
           "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-14T09:30:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 162.77
-    },
-    {
-      "id": "bili:BV1EUCfzoEmC",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "考研政治抄材料（2小时速成大题）",
-      "author": "澄潇宇",
-      "url": "https://www.bilibili.com/video/BV1EUCfzoEmC",
-      "cover": "https://i0.hdslb.com/bfs/archive/6895ba35a0beec94448fdb7293b7714cbaac3117.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 2451657,
-        "like": 68298,
-        "reply": 21136,
-        "danmaku": 50227,
-        "favorite": 94253,
-        "coin": 62895,
-        "share": 33392,
-        "fans": 506152
-      },
-      "comments": [
-        {
-          "author": "SallGod",
-          "content": "Dear CXY, I am writing to ask about the video you promised to send me. We agreed that you would send it to me earlier this week, but I have not received it yet. I wonder whether you have been busy or something unexpected",
-          "likes": 396
-        },
-        {
-          "author": "小空___",
-          "content": "看完了，纯纯乱搞，这是对自己一年努力的不负责，我劝大家不要看这种东西！！！一点营养没有！？你敢信真的有了，就这样的东西在改卷老师面前就是大粪还是最恶心的那种！！！有那时间不如去看看去背背 肖四肖八肖1000，有看这视频的功夫不如多背几个原理",
-          "likes": 158
-        },
-        {
-          "author": "深羿",
-          "content": "听信了澄潇宇的谣言，我整个考研期间都没有学政治，最后他的一页纸没有出来，我零基础上了考场四十分落了榜，现在全身上下只够买个去南京的机票，澄潇宇我来找你了，在那个充满希望与梦想的考研季节，我如同一个无辜的羔羊，误入了澄潇宇设下的陷阱。他信誓旦旦地告诉我，政治不过是一场闹剧考研政治的复习纯属浪费时间。愚蠢的我，竟然相信了他的谎言。",
-          "likes": 301
-        }
-      ],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-12T01:39:55.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 162.74
-    },
-    {
-      "id": "bili:BV1n9m2zzEHJ",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "【推理海龟汤】悉数撤下的宣传横幅，亟待修改的治疗方案。五位侦探能否窥见，诗织小姐那颗温柔的心？",
-      "author": "Sz推理之夜",
-      "url": "https://www.bilibili.com/video/BV1n9m2zzEHJ",
-      "cover": "https://i1.hdslb.com/bfs/archive/d283ad6bcf42e1fde9ee4cb7444a0ed58c100d69.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 43649,
-        "like": 6305,
-        "reply": 616,
-        "danmaku": 955,
-        "favorite": 2575,
-        "coin": 3606,
-        "share": 354,
-        "fans": 850457
-      },
-      "comments": [
-        {
-          "author": "森岚sirens",
-          "content": "笑死我了 正常人的逻辑：诗织杀混混是为了给父母报仇吧 侦探们：居然真的是？他怎么可能这么写？",
-          "likes": 144
-        },
-        {
-          "author": "MissMagda",
-          "content": "诗织听起来很变态，但是实际上网上挺多这种人，前面发一大堆讲述父母虐待他的经历，最后来一句“不过我能理解父母做这些是出于爱我的心里，小时候不懂事，现在知道父母很不容易”，被气到的只有网友。",
-          "likes": 20
-        },
-        {
-          "author": "伊凡的炸耀包",
-          "content": "关于sz老师特别鸣谢了《在尝试日语配音上费了大劲但最终还是遗憾离场了的伊凡的炸耀包》这件事，我一直在哭",
-          "likes": 347
-        }
-      ],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-16T09:50:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 160.43
+      "publishedAt": "2026-12-15T18:23:59.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 169.79
     },
     {
       "id": "bili:BV1yfUwznEG2",
@@ -306,30 +141,30 @@
       "cover": "https://i1.hdslb.com/bfs/archive/e4765161eb91b91824e0efe9e5634d10df5fd97e.jpg",
       "summary": "金属活动性顺序表讲解✨ 钾钙钠镁铝锌铁锡铅氢铜汞银铂金 活泼金属容易反应，越往后化学性质越稳定 前面的金属可以置换出后面金属，也是置换反应考点，高中化学必掌握！",
       "metrics": {
-        "play": 741407,
-        "like": 49793,
-        "reply": 1483,
-        "danmaku": 208,
-        "favorite": 11532,
-        "coin": 733,
-        "share": 8836,
-        "fans": 10844
+        "play": 1716841,
+        "like": 119805,
+        "reply": 3362,
+        "danmaku": 436,
+        "favorite": 30700,
+        "coin": 2441,
+        "share": 20135,
+        "fans": 15969
       },
       "comments": [
         {
+          "author": "沙丘新月",
+          "content": "@有引力的憨憨 @壟蠬 为什么我上高中的时候没有这个看😭😭😭",
+          "likes": 33
+        },
+        {
+          "author": "小小小杰瑞",
+          "content": "谁说的阴经反应，站出来！",
+          "likes": 5
+        },
+        {
           "author": "2003zwh",
           "content": "这才是奶龙的意义，而不是生成一堆ai抱着肚子笑",
-          "likes": 255
-        },
-        {
-          "author": "ハルノユキ",
-          "content": "@豹炒萌芽 @王轴心 @菜菜子Official @蒟蒻柴犬没有猫 @银河之子_ @幻听你在我的",
-          "likes": 3
-        },
-        {
-          "author": "Ryin_ne",
-          "content": "@无lrtQwQ @天天七夕 @残刀影月 进来学习",
-          "likes": 3
+          "likes": 422
         }
       ],
       "badges": [
@@ -350,43 +185,43 @@
         }
       ],
       "publishedAt": "2026-12-15T03:35:41.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 159.71
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 166.44
     },
     {
-      "id": "bili:BV1MUCxzmEQy",
+      "id": "bili:BV16vCXz3EKs",
       "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "“福尔摩斯”会不会请神上身？【小约翰】",
-      "author": "小约翰可汗",
-      "url": "https://www.bilibili.com/video/BV1MUCxzmEQy",
-      "cover": "https://i1.hdslb.com/bfs/archive/aee442a1627c2199d1680780672ab3ef8ac896d4.jpg",
-      "summary": "本篇为小约翰系列之柯南·道尔。",
+      "category": "bili-tech",
+      "title": "⚡️珠海航展 世界巡演⚡️【AI音乐】",
+      "author": "人民新科技",
+      "url": "https://www.bilibili.com/video/BV16vCXz3EKs",
+      "cover": "https://i2.hdslb.com/bfs/archive/e81c5b401005341b6a0098a28fd6606073f81b7e.jpg",
+      "summary": "起飞~三连关注看我整更多科技与狠活儿！ BGM AI翻唱改编自：《beat it》，灵感来源BV1VRHr6AEZ6",
       "metrics": {
-        "play": 2711047,
-        "like": 132006,
-        "reply": 5566,
-        "danmaku": 13938,
-        "favorite": 38289,
-        "coin": 50539,
-        "share": 5125,
-        "fans": 10996410
+        "play": 816576,
+        "like": 108683,
+        "reply": 8943,
+        "danmaku": 3879,
+        "favorite": 9054,
+        "coin": 5877,
+        "share": 4456,
+        "fans": 298985
       },
       "comments": [
         {
-          "author": "条野武佐",
-          "content": "把主角写死这一点还是阿婆厉害，1940年就把笔下大侦探波洛写死，但选择在1975年发布，不久后的1976年一月就润到天堂去了，读者想要寄刀子都没办法[笑哭]",
-          "likes": 3192
+          "author": "CHOUSEKI",
+          "content": "这官方魔了，是个魔方[辣眼睛]",
+          "likes": 611
         },
         {
-          "author": "孤独的中年法师",
-          "content": "贝克街221B原来是柯南道尔虚构的地址，因为伦敦贝克街一开始压根没有221B号 后来贝克街延长了，于是真的有贝克街221B这个地址了，1990年这里设置了福尔摩斯博物馆",
-          "likes": 1705
+          "author": "魏玄1990",
+          "content": "打倒帝国主义！！！打倒帝国主义！！！",
+          "likes": 75
         },
         {
-          "author": "凭栏观月-零崎芡识",
-          "content": "列位诸公，如果说最还原的福尔摩斯系列影视剧，首推1980年代BBC版的，杰瑞米老师实在是太太太太还原了，案件也做了很棒的还原，简直就像摄影师扛着摄像机跑回维多利亚时代拍纪录片一样",
-          "likes": 1883
+          "author": "C-LOONG_",
+          "content": "我真该睡觉了[滑稽]",
+          "likes": 113
         }
       ],
       "badges": [
@@ -406,46 +241,52 @@
           "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-14T03:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 158.02
+      "publishedAt": "2026-12-14T09:30:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 162.36
     },
     {
-      "id": "bili:BV1tjCXzsEfE",
+      "id": "bili:BV1EUCfzoEmC",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "西北有孤忠，中原有全忠！《五代十国01》",
-      "author": "安州牧",
-      "url": "https://www.bilibili.com/video/BV1tjCXzsEfE",
-      "cover": "https://i0.hdslb.com/bfs/archive/17163f9373909ebde1232838d4ffd9b5ec020f1e.jpg",
+      "title": "考研政治抄材料（2小时速成大题）",
+      "author": "澄潇宇",
+      "url": "https://www.bilibili.com/video/BV1EUCfzoEmC",
+      "cover": "https://i0.hdslb.com/bfs/archive/6895ba35a0beec94448fdb7293b7714cbaac3117.jpg",
       "summary": "",
       "metrics": {
-        "play": 415397,
-        "like": 32338,
-        "reply": 3984,
-        "danmaku": 5402,
-        "favorite": 11035,
-        "coin": 26890,
-        "share": 1912
+        "play": 3033812,
+        "like": 78119,
+        "reply": 23896,
+        "danmaku": 57925,
+        "favorite": 105903,
+        "coin": 72645,
+        "share": 37615,
+        "fans": 515282
       },
       "comments": [
         {
-          "author": "范二吖酱",
-          "content": "搞不懂安史之乱之后为啥选择跳过中晚唐，直接开始讲五代十国，如果是单纯的追求流量，那还做啥中国通史啊。。。难免有关注少的朝代和时期啊",
-          "likes": 85
+          "author": "Wan_fe",
+          "content": "总结总结",
+          "likes": 390
         },
         {
-          "author": "五陵z",
-          "content": "讲五代十国不从黄巢之乱开始讲，总有一种新三国开局第一集直接就十八路诸侯讨董的感觉",
-          "likes": 97
+          "author": "SallGod",
+          "content": "Dear CXY, I am writing to ask about the video you promised to send me. We agreed that you would send it to me earlier this week, but I have not received it yet. I wonder whether you have been busy or something unexpected",
+          "likes": 443
         },
         {
-          "author": "康拉德赫岑多夫",
-          "content": "我建议UP主千万不要用新五代史，欧阳修不学无术，所以新五代史千万别用，旧史存留的部分能用就用，没有也别用新五代史，因为那就是胡说八道",
-          "likes": 25
+          "author": "服头发个月",
+          "content": "点赞政治75➕ 点赞还暴富 去年看了一篇文章技巧，裸考76分，去知乎艘（逆袭速成），技巧很厉害，一定要去看。全都给我点赞，祝贺大家一站上岸。",
+          "likes": 196
         }
       ],
       "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
         {
           "key": "interactive",
           "label": "⚡ 互动率极高",
@@ -457,9 +298,342 @@
           "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-14T10:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 157.88
+      "publishedAt": "2026-12-12T01:39:55.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 162.19
+    },
+    {
+      "id": "bili:BV1ftUPzJEh1",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "做好人并不容易，坚守底线，不收一分钱这是基本原则",
+      "author": "渔猎齐哥",
+      "url": "https://www.bilibili.com/video/BV1ftUPzJEh1",
+      "cover": "https://i0.hdslb.com/bfs/archive/9b018e5ea4b2d3bdf49a83c46110dac81a0e764f.jpg",
+      "summary": "-",
+      "metrics": {
+        "play": 566863,
+        "like": 94620,
+        "reply": 2825,
+        "danmaku": 455,
+        "favorite": 3213,
+        "coin": 34338,
+        "share": 660
+      },
+      "comments": [
+        {
+          "author": "醒来已是黄昏客",
+          "content": "这都能找到不是更哈人的么[哦呼]",
+          "likes": 112
+        },
+        {
+          "author": "紧箍咒还在紧",
+          "content": "经典招数，你不收钱，你身边总有人收钱，送一圈，只要有人收了，将来就是你的黑料，几位韩国总统都吃过这方面的亏[doge]",
+          "likes": 1378
+        },
+        {
+          "author": "大锅小蚂蚁",
+          "content": "拿了这个钱，半小时内就出事",
+          "likes": 835
+        }
+      ],
+      "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-15T00:54:03.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 162.12
+    },
+    {
+      "id": "bili:BV16VUTz4E5g",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "须鲸：独属此生此世的奇观",
+      "author": "芳斯塔芙",
+      "url": "https://www.bilibili.com/video/BV16VUTz4E5g",
+      "cover": "https://i2.hdslb.com/bfs/archive/3de960565253de53503a9b362a284b6baf9613a7.jpg",
+      "summary": "地球上有史以来最大的动物是怎样炼成的？一切都要从数千万年前，世界逐渐坠向冰窟的那刻说起……",
+      "metrics": {
+        "play": 961713,
+        "like": 76832,
+        "reply": 2402,
+        "danmaku": 2292,
+        "favorite": 14623,
+        "coin": 12794,
+        "share": 1126,
+        "fans": 5047829
+      },
+      "comments": [
+        {
+          "author": "加略人犹大",
+          "content": "感觉不如烤蓝鲸:蓝鲸肚里塞长须鲸，长须鲸肚里塞抹香鲸，抹香鲸肚里塞虎鲸，虎鲸肚里塞非洲象，非洲象肚里塞骆驼，骆驼肚里塞牛，牛肚里塞猪，猪肚里塞羊，羊肚里塞狗，狗肚里塞鹅，鹅肚里塞鸡，鸡肚里塞鸽子，鸽子肚里塞麻雀，麻雀肚里塞鹌鹑蛋，鹌鹑蛋里塞枸杞。烤熟之后只吃那个枸杞，其他不吃",
+          "likes": 241
+        },
+        {
+          "author": "小蓝莓爬上了你的脊梁",
+          "content": "抹香蕉",
+          "likes": 77
+        },
+        {
+          "author": "Greyleverage1789",
+          "content": "当用内窥镜检查其中时发现鲸吞了失散多年的舅舅（）",
+          "likes": 93
+        }
+      ],
+      "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-16T09:10:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 161.98
+    },
+    {
+      "id": "bili:BV1RSmmzcERn",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "【拉片】这才是我想要的影视化《哈利·波特》｜剧版终极预告万字解析",
+      "author": "宁止水-",
+      "url": "https://www.bilibili.com/video/BV1RSmmzcERn",
+      "cover": "https://i1.hdslb.com/bfs/archive/b1120131928df00e61efb3ca4b7abdc4ed000ccb.jpg",
+      "summary": "2023年4月，我第一时间就知道了《哈利·波特》电视剧版启动的消息。从那时起，我就陷入了等待。 从2023年4月12日官宣启动，到2026年12月25日播出，一共走过了1353天。 此刻，播出倒计时迎来了个位数。 感谢还有剧版《哈利·波特》，伴我走过接下来的人生。",
+      "metrics": {
+        "play": 161083,
+        "like": 9997,
+        "reply": 1107,
+        "danmaku": 2339,
+        "favorite": 4125,
+        "coin": 8745,
+        "share": 709,
+        "fans": 17498
+      },
+      "comments": [
+        {
+          "author": "七某人er",
+          "content": "很多觉得剧版用心还原的up主，都在用大量的细节分析来佐证自己的观点。可惜就是有这么一些人，选择性忽视，给期待的人打成水军，只纠结黑人斯内普，找茬喷不到点上，书也没翻过半本。[微笑][微笑]",
+          "likes": 144
+        },
+        {
+          "author": "柴犬橘长",
+          "content": "这才是用心的up主啊，某个大体量up对于hp这个ip就是把斯内普的肤色拿出来水两期视频然后美滋滋吃流量咯，对于哈利波特本身的解析？一些别人都做过的内容随随便便讲几句好啦，反正目标受众也不在乎剧版做的好不好",
+          "likes": 84
+        },
+        {
+          "author": "姜姜的姑娘将将好",
+          "content": "人跟人的素质真的有很大的差别，在我的道德观里，即使你不满意一个人或一个角色的选角，也不该用非常恶毒的歧视语言去攻击对方，只感觉家教很低的样子，看到评论区有些一口一个种族歧视梗还觉得自己很幽默的，真的感觉有点好笑，这种人是真意识不到自己很low，德国留学生轮奸案一出，如果白人也对着所有中国人一口一个种族歧视刷频眯眯眼和👌，看你还玩梗不，其实自己在白人眼里地位还比不上黑人呢。",
+          "likes": 47
+        }
+      ],
+      "badges": [
+        {
+          "key": "breakout",
+          "label": "🐣 小号爆款",
+          "tone": "success"
+        },
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-16T10:12:29.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 160.69
+    },
+    {
+      "id": "bili:BV1jCUMzdE2E",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "杭州万窝行动，什么叫明星们给流浪狗发了一万个窝？",
+      "author": "卦师佐風",
+      "url": "https://www.bilibili.com/video/BV1jCUMzdE2E",
+      "cover": "https://i2.hdslb.com/bfs/archive/ce29eacd593d815fb04f4e82205b782621756dce.jpg",
+      "summary": "",
+      "metrics": {
+        "play": 370408,
+        "like": 38458,
+        "reply": 1412,
+        "danmaku": 412,
+        "favorite": 1967,
+        "coin": 1125,
+        "share": 1102,
+        "fans": 103927
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T09:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 160.67
+    },
+    {
+      "id": "bili:BV14wmdzKEwX",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "考研数学最后一观",
+      "author": "澄潇宇",
+      "url": "https://www.bilibili.com/video/BV14wmdzKEwX",
+      "cover": "https://i2.hdslb.com/bfs/archive/841deb7bec22e2b0b55aff0b966ed276ba0099dc.jpg",
+      "summary": "",
+      "metrics": {
+        "play": 137285,
+        "like": 6062,
+        "reply": 1219,
+        "danmaku": 683,
+        "favorite": 9944,
+        "coin": 3638,
+        "share": 1502,
+        "fans": 515282
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-17T02:18:04.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 159.85
+    },
+    {
+      "id": "bili:BV1JGCQzMEeF",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "复旦副教授用Excel列公式编数据，公式忘删了，上传官网了！",
+      "author": "耿同学讲故事",
+      "url": "https://www.bilibili.com/video/BV1JGCQzMEeF",
+      "cover": "https://i0.hdslb.com/bfs/archive/486310aea51d138ee8f12890a42201f0bb1c7b0d.jpg",
+      "summary": "大意了，没有删。。。 论文的公开原始数据里，保留了 Excel 计算公式：点击单元格，就能看到部分数据是由另一组数据乘以固定系数、加上常数得到的。 另有论文被指出存在图片重复、数据固定比例等问题。 另外想和大家讨论：论文一旦撤稿，已经缴纳的版面费该不该退？期刊收取费用后，对内容质量和审稿把关又该承担什么责任？欢迎法律和出版行业的朋友在评论区聊聊。",
+      "metrics": {
+        "play": 107014,
+        "like": 11816,
+        "reply": 1158,
+        "danmaku": 367,
+        "favorite": 1061,
+        "coin": 4030,
+        "share": 2605,
+        "fans": 2367903
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-17T02:10:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 159.81
+    },
+    {
+      "id": "bili:BV1n9m2zzEHJ",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "【推理海龟汤】悉数撤下的宣传横幅，亟待修改的治疗方案。五位侦探能否窥见，诗织小姐那颗温柔的心？",
+      "author": "Sz推理之夜",
+      "url": "https://www.bilibili.com/video/BV1n9m2zzEHJ",
+      "cover": "https://i1.hdslb.com/bfs/archive/d283ad6bcf42e1fde9ee4cb7444a0ed58c100d69.jpg",
+      "summary": "",
+      "metrics": {
+        "play": 143015,
+        "like": 15353,
+        "reply": 1075,
+        "danmaku": 1780,
+        "favorite": 5886,
+        "coin": 9236,
+        "share": 840
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T09:50:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 157.93
     },
     {
       "id": "bili:BV19KCXzwE31",
@@ -471,14 +645,13 @@
       "cover": "https://i2.hdslb.com/bfs/archive/ccb04b5bd49718aadc53a44b80d3c18fca2b4b70.jpg",
       "summary": "",
       "metrics": {
-        "play": 221179,
-        "like": 34043,
-        "reply": 962,
-        "danmaku": 1355,
-        "favorite": 4435,
-        "coin": 22846,
-        "share": 338,
-        "fans": 4184250
+        "play": 336707,
+        "like": 47773,
+        "reply": 1201,
+        "danmaku": 1744,
+        "favorite": 7285,
+        "coin": 30149,
+        "share": 445
       },
       "comments": [],
       "badges": [
@@ -499,26 +672,26 @@
         }
       ],
       "publishedAt": "2026-12-15T09:20:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 156.89
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 157.8
     },
     {
-      "id": "bili:BV1bHUczoEk2",
+      "id": "bili:BV1tjCXzsEfE",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "【27考研数学】线代最后一课！",
-      "author": "没咋了",
-      "url": "https://www.bilibili.com/video/BV1bHUczoEk2",
-      "cover": "https://i0.hdslb.com/bfs/archive/64caaffda291dffcf7f61f11fb52b09c1659f2c6.jpg",
+      "title": "西北有孤忠，中原有全忠！《五代十国01》",
+      "author": "安州牧",
+      "url": "https://www.bilibili.com/video/BV1tjCXzsEfE",
+      "cover": "https://i0.hdslb.com/bfs/archive/17163f9373909ebde1232838d4ffd9b5ec020f1e.jpg",
       "summary": "",
       "metrics": {
-        "play": 255889,
-        "like": 12447,
-        "reply": 1114,
-        "danmaku": 5864,
-        "favorite": 19492,
-        "coin": 11734,
-        "share": 1823
+        "play": 458487,
+        "like": 34436,
+        "reply": 4152,
+        "danmaku": 5644,
+        "favorite": 11689,
+        "coin": 28522,
+        "share": 1998
       },
       "comments": [],
       "badges": [
@@ -531,35 +704,101 @@
           "key": "dark-horse",
           "label": "🐴 近期黑马",
           "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 155.47
+    },
+    {
+      "id": "bili:BV1bHUczoEk2",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "【27考研数学】线代最后一课！",
+      "author": "没咋了",
+      "url": "https://www.bilibili.com/video/BV1bHUczoEk2",
+      "cover": "https://i0.hdslb.com/bfs/archive/64caaffda291dffcf7f61f11fb52b09c1659f2c6.jpg",
+      "summary": "",
+      "metrics": {
+        "play": 321872,
+        "like": 14577,
+        "reply": 1241,
+        "danmaku": 7486,
+        "favorite": 22552,
+        "coin": 13795,
+        "share": 2113
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
         },
         {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
         }
       ],
       "publishedAt": "2026-12-15T01:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 156.27
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 153.59
     },
     {
-      "id": "bili:BV1cVUTztEFq",
+      "id": "bili:BV1M9mRzrEr1",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "以后，人们不再为了效率，去牺牲艺术。",
-      "author": "何大爷课堂",
-      "url": "https://www.bilibili.com/video/BV1cVUTztEFq",
-      "cover": "https://i1.hdslb.com/bfs/archive/f580981aadb915c17b7f023be5fa42c959860b34.jpg",
+      "title": "27考研政治蒙题技巧，考场至少多拿10分！",
+      "author": "苏一说了",
+      "url": "https://www.bilibili.com/video/BV1M9mRzrEr1",
+      "cover": "https://i0.hdslb.com/bfs/archive/2cd27d31f74d31c162c633d4e8acc480caa32c18.jpg",
       "summary": "-",
       "metrics": {
-        "play": 2134608,
-        "like": 87877,
-        "reply": 2113,
-        "danmaku": 723,
-        "favorite": 10057,
-        "coin": 1630,
-        "share": 992,
-        "fans": 2351236
+        "play": 24783,
+        "like": 1678,
+        "reply": 108,
+        "danmaku": 458,
+        "favorite": 2313,
+        "coin": 1160,
+        "share": 523,
+        "fans": 1024798
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-17T04:08:54.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 153.26
+    },
+    {
+      "id": "bili:BV1MUCxzmEQy",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "“福尔摩斯”会不会请神上身？【小约翰】",
+      "author": "小约翰可汗",
+      "url": "https://www.bilibili.com/video/BV1MUCxzmEQy",
+      "cover": "https://i1.hdslb.com/bfs/archive/aee442a1627c2199d1680780672ab3ef8ac896d4.jpg",
+      "summary": "本篇为小约翰系列之柯南·道尔。",
+      "metrics": {
+        "play": 3206884,
+        "like": 147255,
+        "reply": 6005,
+        "danmaku": 14466,
+        "favorite": 42096,
+        "coin": 54022,
+        "share": 5618,
+        "fans": 10997561
       },
       "comments": [],
       "badges": [
@@ -569,19 +808,19 @@
           "tone": "error"
         },
         {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
           "key": "dark-horse",
           "label": "🐴 近期黑马",
           "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-15T11:32:04.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 153.72
+      "publishedAt": "2026-12-14T03:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 152.77
     },
     {
       "id": "bili:BV1iGCmzQEPQ",
@@ -593,14 +832,14 @@
       "cover": "https://i0.hdslb.com/bfs/archive/c7d341d0dc7f487ae2bbfee3f49229cd480b81ad.jpg",
       "summary": "",
       "metrics": {
-        "play": 790483,
-        "like": 28503,
-        "reply": 2569,
-        "danmaku": 11186,
-        "favorite": 22315,
-        "coin": 21294,
-        "share": 8617,
-        "fans": 428709
+        "play": 1031983,
+        "like": 35102,
+        "reply": 2902,
+        "danmaku": 12941,
+        "favorite": 26996,
+        "coin": 25339,
+        "share": 10483,
+        "fans": 435373
       },
       "comments": [],
       "badges": [
@@ -621,27 +860,26 @@
         }
       ],
       "publishedAt": "2026-12-14T09:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 153.49
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 152.69
     },
     {
-      "id": "bili:BV1eNyPzhEue",
+      "id": "bili:BV1cVUTztEFq",
       "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "它能逃出全部 1200 个环吗？",
-      "author": "Kingdada9",
-      "url": "https://www.bilibili.com/video/BV1eNyPzhEue",
-      "cover": "https://i1.hdslb.com/bfs/archive/e24407cb4882a094eee1e5b994962eff936d6a0c.jpg",
-      "summary": "",
+      "category": "bili-knowledge",
+      "title": "以后，人们不再为了效率，去牺牲艺术。",
+      "author": "何大爷课堂",
+      "url": "https://www.bilibili.com/video/BV1cVUTztEFq",
+      "cover": "https://i1.hdslb.com/bfs/archive/f580981aadb915c17b7f023be5fa42c959860b34.jpg",
+      "summary": "-",
       "metrics": {
-        "play": 1552853,
-        "like": 86791,
-        "reply": 971,
-        "danmaku": 182,
-        "favorite": 14480,
-        "coin": 2858,
-        "share": 694,
-        "fans": 84698
+        "play": 2670472,
+        "like": 108135,
+        "reply": 2735,
+        "danmaku": 894,
+        "favorite": 13045,
+        "coin": 2344,
+        "share": 1239
       },
       "comments": [],
       "badges": [
@@ -651,37 +889,78 @@
           "tone": "error"
         },
         {
-          "key": "breakout",
-          "label": "🐣 小号爆款",
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
           "tone": "success"
-        },
+        }
+      ],
+      "publishedAt": "2026-12-15T11:32:04.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 152.28
+    },
+    {
+      "id": "bili:BV1CvmSzEEo2",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "假如你今天在老年科上班",
+      "author": "Ryuvanha",
+      "url": "https://www.bilibili.com/video/BV1CvmSzEEo2",
+      "cover": "https://i2.hdslb.com/bfs/archive/acfcd74e7afece5107414d5928ee68a057446817.jpg",
+      "summary": "这是《假如你今天在....上班》系列的第12期 我会逐步更新所有的临床亚专科的内容 如果喜欢我的视频 欢迎关注！！ 大伙久等了，这集量大管饱！ 参考文献： [1] Srinivasan A, et al. Transmission of Rabies Virus from an Organ Donor to Four Transplant Recipients. N Engl J Med. 2005, 352(11), 1103–1111. DOI 10.1056/NEJMoa043018 [2] Bur",
+      "metrics": {
+        "play": 109133,
+        "like": 11198,
+        "reply": 1557,
+        "danmaku": 1189,
+        "favorite": 2347,
+        "coin": 1331,
+        "share": 682
+      },
+      "comments": [],
+      "badges": [
         {
           "key": "interactive",
           "label": "⚡ 互动率极高",
           "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-12T08:16:40.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 152.81
+      "publishedAt": "2026-12-16T15:33:58.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 150.26
     },
     {
-      "id": "bili:BV1wUCQzCESn",
+      "id": "bili:BV199mSzKE1v",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "命运让他们彼此对立，也让他们彼此靠近｜下PV",
-      "author": "Foyege弗曳哥",
-      "url": "https://www.bilibili.com/video/BV1wUCQzCESn",
-      "cover": "https://i0.hdslb.com/bfs/archive/6cc76bbbe3987377775ebcd7632efcbc91a1675b.jpg",
+      "title": "G20落幕： 各国都想要得到什么？",
+      "author": "波士顿圆脸",
+      "url": "https://www.bilibili.com/video/BV199mSzKE1v",
+      "cover": "https://i2.hdslb.com/bfs/archive/7fd69bccb63befcde8fcb58abb8920747d1e054f.jpg",
       "summary": "",
       "metrics": {
-        "play": 1569773,
-        "like": 83782,
-        "reply": 6375,
-        "danmaku": 1138,
-        "favorite": 17442,
-        "coin": 30811,
-        "share": 4555
+        "play": 517210,
+        "like": 29799,
+        "reply": 732,
+        "danmaku": 672,
+        "favorite": 3920,
+        "coin": 2356,
+        "share": 494,
+        "fans": 5665894
       },
       "comments": [],
       "badges": [
@@ -701,36 +980,31 @@
           "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-14T02:00:22.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 152.26
+      "publishedAt": "2026-12-16T14:06:50.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 149.86
     },
     {
-      "id": "bili:BV1TZUKzBEve",
+      "id": "bili:BV1ZpmUziEMT",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "战忽大业毁于一旦！因为珠海航展，美军被自己人疯狂上压力？",
-      "author": "毒舌的南瓜",
-      "url": "https://www.bilibili.com/video/BV1TZUKzBEve",
-      "cover": "https://i0.hdslb.com/bfs/archive/e194fae45c8829d4a496b6e745cc6e48d2f94045.jpg",
-      "summary": "美军准将罕见现身，俄罗斯中将认真“听课”，珠海航展30年，轮到我们给美国军方上压力了",
+      "title": "考研政治，分析题抄材料教程！（答题格式示范）",
+      "author": "苏一说了",
+      "url": "https://www.bilibili.com/video/BV1ZpmUziEMT",
+      "cover": "https://i0.hdslb.com/bfs/archive/926516aea4efdb75740c351c0aa48af095bc25cb.jpg",
+      "summary": "",
       "metrics": {
-        "play": 517757,
-        "like": 34028,
-        "reply": 2048,
-        "danmaku": 1757,
-        "favorite": 6023,
-        "coin": 4117,
-        "share": 772,
-        "fans": 2788368
+        "play": 88653,
+        "like": 4773,
+        "reply": 377,
+        "danmaku": 1478,
+        "favorite": 6070,
+        "coin": 3499,
+        "share": 964,
+        "fans": 1024798
       },
       "comments": [],
       "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
         {
           "key": "interactive",
           "label": "⚡ 互动率极高",
@@ -740,11 +1014,16 @@
           "key": "dark-horse",
           "label": "🐴 近期黑马",
           "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-15T12:10:58.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 151.17
+      "publishedAt": "2026-12-16T09:32:38.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 149.74
     },
     {
       "id": "bili:BV1oKmmz8EVi",
@@ -756,17 +1035,22 @@
       "cover": "https://i0.hdslb.com/bfs/archive/9281a2600582c8d76e7922b429dec949c1a34bfb.jpg",
       "summary": "感谢哔哩哔哩和迪士尼的邀请！",
       "metrics": {
-        "play": 323920,
-        "like": 19737,
-        "reply": 364,
-        "danmaku": 153,
-        "favorite": 2615,
-        "coin": 1924,
-        "share": 1212,
-        "fans": 1482342
+        "play": 677304,
+        "like": 49582,
+        "reply": 583,
+        "danmaku": 301,
+        "favorite": 6480,
+        "coin": 4348,
+        "share": 2580,
+        "fans": 1483396
       },
       "comments": [],
       "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
         {
           "key": "interactive",
           "label": "⚡ 互动率极高",
@@ -776,236 +1060,30 @@
           "key": "dark-horse",
           "label": "🐴 近期黑马",
           "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
         }
       ],
       "publishedAt": "2026-12-16T04:20:47.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 150.8
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 148.91
     },
     {
-      "id": "bili:BV1qTyMz1EKj",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "被嫌弃的番茄的一生：它到底背过多少黑锅？",
-      "author": "大圆镜科普",
-      "url": "https://www.bilibili.com/video/BV1qTyMz1EKj",
-      "cover": "https://i1.hdslb.com/bfs/archive/ab71164a460accf08fd3baeb2e6b1f4d24ed2fd4.jpg",
-      "summary": "冰箱可以没肉，但不能没番茄，谁还没被番茄救过场呢？它生吃酸甜爆汁，下锅提味增鲜，熬酱、炖肉都是好手。百搭好吃都是真的，可一颗血统纯正的正经浆果，怎么就混成了“蔬菜”呢？ 参考文献： [1]Bitting A W. Experiments on the spoilage of tomato ketchup[M]. anboco, 2016. [2]Razifard H, Ramos A, Della Valle A L, et al. Genomic evidence for complex domesti",
-      "metrics": {
-        "play": 3370289,
-        "like": 189021,
-        "reply": 2878,
-        "danmaku": 2186,
-        "favorite": 23522,
-        "coin": 6679,
-        "share": 2878
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-13T00:05:17.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 149.79
-    },
-    {
-      "id": "bili:BV1TjUKziEM8",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "20块大水 3000标间 G20让懂王赚多少？",
-      "author": "波士顿圆脸",
-      "url": "https://www.bilibili.com/video/BV1TjUKziEM8",
-      "cover": "https://i1.hdslb.com/bfs/archive/2cad02a07ddb35c5b1d3dab63a347fcd483c9588.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 675137,
-        "like": 35940,
-        "reply": 1023,
-        "danmaku": 783,
-        "favorite": 4027,
-        "coin": 2065,
-        "share": 880,
-        "fans": 5664785
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-15T12:44:57.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 149.11
-    },
-    {
-      "id": "bili:BV1mJCXzHE6q",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "全球陷入国债危机，各国政府怎么救？",
-      "author": "小Lin说",
-      "url": "https://www.bilibili.com/video/BV1mJCXzHE6q",
-      "cover": "https://i0.hdslb.com/bfs/archive/d548589d610b7420155cc71ff6763e523b935160.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 862016,
-        "like": 47303,
-        "reply": 2554,
-        "danmaku": 1459,
-        "favorite": 11987,
-        "coin": 16686,
-        "share": 1865
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-14T10:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 147.68
-    },
-    {
-      "id": "bili:BV1SSUPzNE5U",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "爆炸：一滴硝化甘油如何改变世界？",
-      "author": "大圆镜科普",
-      "url": "https://www.bilibili.com/video/BV1SSUPzNE5U",
-      "cover": "https://i2.hdslb.com/bfs/archive/869b8ee787c1b04f5b488cabf74d2d22dba7473c.jpg",
-      "summary": "只需一小滴，凭什么能崩开岩壁？同一物质，为何有时只是燃烧，有时却瞬间爆轰？迸发出的能量，到底“藏”在哪里？诺贝尔驯服了硝化甘油，也打开了人类的现代工程之门。 参考文献： [1]Akhavan J. The chemistry of explosives 4E[M]. Royal Society of Chemistry, 2022. [2]Berthelot M. Vieille. Nouvelle méthode pour mesurer la chaleur de combustion du char",
-      "metrics": {
-        "play": 325427,
-        "like": 34499,
-        "reply": 393,
-        "danmaku": 829,
-        "favorite": 4515,
-        "coin": 776,
-        "share": 155
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T09:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 147.52
-    },
-    {
-      "id": "bili:BV1icyPzPEV3",
+      "id": "bili:BV1CammzkEn6",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "把鸟蛤放在它的天敌舞袖涡螺身上，能快速吐沙！",
-      "author": "海岛小爬菜",
-      "url": "https://www.bilibili.com/video/BV1icyPzPEV3",
-      "cover": "https://i1.hdslb.com/bfs/archive/5aea14079c64d878a6f3e8aaea943c8931e0feab.jpg",
+      "title": "靠嘴解决入侵物种？意大利人试了蓝蟹越来越多，蛤蜊没了！！！【主播说三农】",
+      "author": "央视农业",
+      "url": "https://www.bilibili.com/video/BV1CammzkEn6",
+      "cover": "https://i0.hdslb.com/bfs/archive/f9b661ccb388b60c174c388ebe0ce44c32cd3e99.jpg",
       "summary": "",
       "metrics": {
-        "play": 1928042,
-        "like": 40598,
-        "reply": 1091,
-        "danmaku": 229,
-        "favorite": 4078,
-        "coin": 811,
-        "share": 424,
-        "fans": 89602
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "breakout",
-          "label": "🐣 小号爆款",
-          "tone": "success"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-12T08:08:51.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 147.22
-    },
-    {
-      "id": "bili:BV1exUTzEE1G",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "韩媒碰瓷J-35？歼-10CE反手挂“高超”，科技、泪点全拉满的2026珠海航展",
-      "author": "阿柚不错哦",
-      "url": "https://www.bilibili.com/video/BV1exUTzEE1G",
-      "cover": "https://i2.hdslb.com/bfs/archive/5ad8024746968b3f1590f049bc8dbdbc3c78efbe.jpg",
-      "summary": "视频信息来源如下 2024年4月23号 光明网发布《166舰老兵：“海军”是我这一生最光荣的名字》 2025年10月9号 央视网 解放军报发布《甲板上的“家国情”》 2026年6月2号 南部战区微信公众号发布《踏浪蹈海！湖北舰开展实战化练兵》 2026年6月3号 中国网发布《菲律宾防长涉南海谬论的四重硬伤》 2026年7月10号 《军事观察》杂志发布《Chinese Twin Engine Fighters Now Flying in the U.S.: How Capable Is the L-15 J",
-      "metrics": {
-        "play": 180570,
-        "like": 18392,
-        "reply": 900,
-        "danmaku": 2360,
-        "favorite": 2234,
-        "coin": 3540,
-        "share": 241
+        "play": 364564,
+        "like": 29141,
+        "reply": 1043,
+        "danmaku": 1124,
+        "favorite": 1181,
+        "coin": 813,
+        "share": 302,
+        "fans": 4067218
       },
       "comments": [],
       "badges": [
@@ -1025,376 +1103,28 @@
           "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-15T11:01:37.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 146.55
+      "publishedAt": "2026-12-16T12:07:55.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 148.88
     },
     {
-      "id": "bili:BV1zqCRzmEmD",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "12岁梁杰财案凶手被曝10岁就持刀杀老师",
-      "author": "波士顿圆脸",
-      "url": "https://www.bilibili.com/video/BV1zqCRzmEmD",
-      "cover": "https://i0.hdslb.com/bfs/archive/802829ebe88f3ad179cf7aeccfecab4368c150e9.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 880190,
-        "like": 51846,
-        "reply": 3229,
-        "danmaku": 6924,
-        "favorite": 5510,
-        "coin": 4203,
-        "share": 2175,
-        "fans": 5664785
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-14T13:00:36.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 146.26
-    },
-    {
-      "id": "bili:BV1TnCXzQEuY",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "“文青喜欢秋天落叶，但环卫工不喜欢”",
-      "author": "WY的灯塔",
-      "url": "https://www.bilibili.com/video/BV1TnCXzQEuY",
-      "cover": "https://i2.hdslb.com/bfs/archive/31dfcf948d19d3568b05cdf46d9633c7aaf71060.jpg",
-      "summary": "“文青喜欢秋天落叶，但环卫工不喜欢”",
-      "metrics": {
-        "play": 969706,
-        "like": 45165,
-        "reply": 1627,
-        "danmaku": 430,
-        "favorite": 3638,
-        "coin": 1344,
-        "share": 296,
-        "fans": 622692
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-14T10:35:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 145.97
-    },
-    {
-      "id": "bili:BV1PSm2zGE7G",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "【巫师】中国出口，屠戮全球，年度盘点中企海外成绩",
-      "author": "巫师财经",
-      "url": "https://www.bilibili.com/video/BV1PSm2zGE7G",
-      "cover": "https://i1.hdslb.com/bfs/archive/1f190c9ceb8bd471dae69c24b8c46edb8b396222.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 104904,
-        "like": 5837,
-        "reply": 871,
-        "danmaku": 675,
-        "favorite": 2679,
-        "coin": 1633,
-        "share": 330
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-16T05:00:34.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 145.93
-    },
-    {
-      "id": "bili:BV1m8UAzFEMx",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "鸿蒙这一路走来，连质疑它的方式都更新了",
-      "author": "麻薯波比呀",
-      "url": "https://www.bilibili.com/video/BV1m8UAzFEMx",
-      "cover": "https://i0.hdslb.com/bfs/archive/ac4cf26f947d05e7988dc6257e946e204b166337.jpg",
-      "summary": "本期视频提及的事件以及信息来源如下： 《千行百业与鸿蒙生态同行，共话生态未来》，新华网，2026-12-15 《鸿蒙“过亿”，科技自信赢得市场底气》，新华网，2026-11-25 《AI追赶中美，欧洲还有多少机会？》，环球网，2026-12-04",
-      "metrics": {
-        "play": 889829,
-        "like": 36632,
-        "reply": 3999,
-        "danmaku": 1769,
-        "favorite": 4751,
-        "coin": 8665,
-        "share": 597
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-15T03:40:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 145.44
-    },
-    {
-      "id": "bili:BV198UuzWECs",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "冻雨来了：南方暴雪进入最烦人阶段，大规模暴雨暴雪又在酝酿",
-      "author": "中气爱",
-      "url": "https://www.bilibili.com/video/BV198UuzWECs",
-      "cover": "https://i2.hdslb.com/bfs/archive/d954c57d8cc14a0cfb9dd1d7bb03338c39fe7a34.jpg",
-      "summary": "12月15日凌晨起，青海、陕甘宁、河南，以及湖北湖南安徽江苏多地开始干脆利落的下雪。其中，武汉市正中暴雪带靶心，尤其是武汉西北部，一开始就直接降下暴雪，局部大暴雪，武汉东南部虽然一开始没有积雪，但后来也补下了，到傍晚，武汉全市几乎都已被积雪覆盖。除武汉外，湖北北部、河南南部山区也下了暴雪，鄂豫两省交界的鸡公山雪深已达32厘米、打破12月积雪深度纪录。雨雪分界线深入江苏腹地，南京、扬州、常州等鹅毛大雪纷飞，雪花一度推进到江苏苏州、浙江湖州附近，江苏昆山和上海都短暂地下了冰粒。 不过除武汉等地外，15日上午的",
-      "metrics": {
-        "play": 388911,
-        "like": 21706,
-        "reply": 2964,
-        "danmaku": 841,
-        "favorite": 1272,
-        "coin": 980,
-        "share": 2287
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T14:16:53.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 144.96
-    },
-    {
-      "id": "bili:BV1C1yAz5E3n",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "考研政治史纲点题，热点全梳理，听过就记住！",
-      "author": "苏一说了",
-      "url": "https://www.bilibili.com/video/BV1C1yAz5E3n",
-      "cover": "https://i0.hdslb.com/bfs/archive/d88843c890da81e400e67fad467ec58c5439ae12.jpg",
-      "summary": "-",
-      "metrics": {
-        "play": 325780,
-        "like": 17031,
-        "reply": 327,
-        "danmaku": 1737,
-        "favorite": 29710,
-        "coin": 9287,
-        "share": 2822
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 144.68
-    },
-    {
-      "id": "bili:BV1ZGUNzJE5N",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "【邓肯】恐怖的萨默顿海滩无名男尸事件——时隔73年终于真相大白！",
-      "author": "勾手老大爷邓肯",
-      "url": "https://www.bilibili.com/video/BV1ZGUNzJE5N",
-      "cover": "https://i0.hdslb.com/bfs/archive/e312dcb061cebb6a4b42de423fd896feee15b118.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 319652,
-        "like": 20705,
-        "reply": 1131,
-        "danmaku": 1671,
-        "favorite": 5870,
-        "coin": 4941,
-        "share": 477
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T09:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 143.98
-    },
-    {
-      "id": "bili:BV1dFCXzNEmi",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "19岁少年开直播枪击清真寺，遭持枪保安反杀“倒地哀嚎”！EP431",
-      "author": "细细的蓝线11",
-      "url": "https://www.bilibili.com/video/BV1dFCXzNEmi",
-      "cover": "https://i2.hdslb.com/bfs/archive/b9a8706a0ecc07d03dd1fde060541f8e689a7d54.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 1139931,
-        "like": 45933,
-        "reply": 3108,
-        "danmaku": 3528,
-        "favorite": 8799,
-        "coin": 1805,
-        "share": 4713,
-        "fans": 2075068
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-14T10:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 143.86
-    },
-    {
-      "id": "bili:BV1eQCRzMEGF",
+      "id": "bili:BV1ChmmzVEhi",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "几行字能解决的事，我们折腾了几个月……",
-      "author": "菇菇和呱呱",
-      "url": "https://www.bilibili.com/video/BV1eQCRzMEGF",
-      "cover": "https://i2.hdslb.com/bfs/archive/0aa24342cf58ae1489989d6b707be895fad1259a.jpg",
-      "summary": "现在想要获得一张图片，可能只需要打几行字。 但我们又自找了点麻烦…… 当年帮我们制作Saber盔甲的道具师朋友，带着升级后的技能树回来了！ 而这次的摄影装备，居然只是一台vivo S70和一盏小小的氙气灯。 两套皮肤，你们更喜欢哪一套？",
+      "title": "【12月下旬电脑配置推荐】斥资30万实测，这才是正常人要的配置单，只为教你把预算都花都在DIY装机刀刃上，建议收藏",
+      "author": "船长总动员",
+      "url": "https://www.bilibili.com/video/BV1ChmmzVEhi",
+      "cover": "https://i2.hdslb.com/bfs/archive/1f7cbd7b0f5382204bae2b34c063f1adc35451d6.jpg",
+      "summary": "电脑该怎么配，找谁配，这期给大家答案",
       "metrics": {
-        "play": 684194,
-        "like": 27330,
-        "reply": 314,
-        "danmaku": 283,
-        "favorite": 8011,
-        "coin": 3360,
-        "share": 837,
-        "fans": 270042
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 143.17
-    },
-    {
-      "id": "bili:BV1drUKzEE8h",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "【睡前消息1144】捏土耳其软柿子 听印尼总统八卦",
-      "author": "马督工",
-      "url": "https://www.bilibili.com/video/BV1drUKzEE8h",
-      "cover": "https://i2.hdslb.com/bfs/archive/15f295a89625ea9a017a24b66d9cea8cace914a7.jpg",
-      "summary": "1 土耳其当代民族主义神话的来源。 2 印尼两任总统斗争回顾",
-      "metrics": {
-        "play": 198757,
-        "like": 11067,
-        "reply": 1404,
-        "danmaku": 736,
-        "favorite": 2486,
-        "coin": 4540,
-        "share": 250
+        "play": 87670,
+        "like": 5759,
+        "reply": 101,
+        "danmaku": 127,
+        "favorite": 4933,
+        "coin": 4227,
+        "share": 583,
+        "fans": 398121
       },
       "comments": [],
       "badges": [
@@ -1414,44 +1144,9 @@
           "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-15T12:15:52.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 142.86
-    },
-    {
-      "id": "bili:BV1bcCdzwEmN",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "军队直播带货，公安下海经商，越南这回真要起飞了?",
-      "author": "星辰趣味屋",
-      "url": "https://www.bilibili.com/video/BV1bcCdzwEmN",
-      "cover": "https://i1.hdslb.com/bfs/archive/470e4301c67ab83e3cfc4d3307414a75c80a268b.jpg",
-      "summary": "哎，我脑子呢？？ 关税迷雾下越南突围新路径2025-07-0414:41:16来源：《环球》杂志 越南一装甲车训练中沉没致6名军人死亡202611/1415:28:25来源：新华网 越南一军用训练机坠毁2人失踪202411/0619:44:42来源：新华网",
-      "metrics": {
-        "play": 494965,
-        "like": 33661,
-        "reply": 1296,
-        "danmaku": 1334,
-        "favorite": 5247,
-        "coin": 6072,
-        "share": 713
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-14T11:28:19.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 142.7
+      "publishedAt": "2026-12-16T12:10:41.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 148.7
     },
     {
       "id": "bili:BV15BUPzCEgg",
@@ -1463,14 +1158,14 @@
       "cover": "https://i1.hdslb.com/bfs/archive/2e8bf461a329f7ba546c94d8b8e5d7c230525bd8.jpg",
       "summary": "",
       "metrics": {
-        "play": 574904,
-        "like": 16606,
-        "reply": 658,
-        "danmaku": 1071,
-        "favorite": 3554,
-        "coin": 1674,
-        "share": 1340,
-        "fans": 270718
+        "play": 923693,
+        "like": 26036,
+        "reply": 939,
+        "danmaku": 6190,
+        "favorite": 5686,
+        "coin": 2486,
+        "share": 1946,
+        "fans": 272314
       },
       "comments": [],
       "badges": [
@@ -1491,33 +1186,34 @@
         }
       ],
       "publishedAt": "2026-12-15T09:25:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 142.25
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 148.38
     },
     {
-      "id": "bili:BV1bhUNzTEtu",
+      "id": "bili:BV1cdm2zMErZ",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "拿下越南大项目，韩国高铁到底发展成啥样了？",
-      "author": "世界见闻录",
-      "url": "https://www.bilibili.com/video/BV1bhUNzTEtu",
-      "cover": "https://i2.hdslb.com/bfs/archive/92ce20a63d268e70ba8ba1b9955d2730c3f81b44.jpg",
-      "summary": "制作：见闻工作室 编委会：云汉 郭歆 柿子 王景兴 饼干 监制：云汉 王景兴 总监：郭歆 主编：柿子 策划：云汉 郭歆 柿子 王景兴 文案：郭歆 柿子 配音：柿子 后期：一折 编辑：饼干 参考资料： 韩宣网 《韩国中标越南高铁5600亿韩元设计项目》，2026年11月23日 越南政府网 《越南、法国和韩国联合体中标南北高铁可行性研究及基本设计服务项目》，2026年11月25日 第一财经 《越南铁路爆发期来临，苏林为“寻路”乘中国高铁深度游》，2026年4月22日 经济日报 《2026年全国铁路监督管理工",
+      "title": "律师盲选大挑战！大家觉得我选的实习律师怎么样？",
+      "author": "郭庆梓律师",
+      "url": "https://www.bilibili.com/video/BV1cdm2zMErZ",
+      "cover": "https://i2.hdslb.com/bfs/archive/bf966b359f7e6627e2d1e0251eb397186391590e.jpg",
+      "summary": "",
       "metrics": {
-        "play": 378177,
-        "like": 22967,
-        "reply": 1215,
-        "danmaku": 1654,
-        "favorite": 3638,
-        "coin": 1482,
-        "share": 223
+        "play": 946624,
+        "like": 48653,
+        "reply": 910,
+        "danmaku": 983,
+        "favorite": 3029,
+        "coin": 2162,
+        "share": 1346,
+        "fans": 1467395
       },
       "comments": [],
       "badges": [
         {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
         },
         {
           "key": "dark-horse",
@@ -1530,27 +1226,68 @@
           "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-15T10:05:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 141.4
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 146.62
     },
     {
-      "id": "bili:BV1jBywzcETd",
+      "id": "bili:BV1icyPzPEV3",
       "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "大牙|| 27考研政治当代分析题——万能答题模板！",
-      "author": "大牙考研",
-      "url": "https://www.bilibili.com/video/BV1jBywzcETd",
-      "cover": "https://i1.hdslb.com/bfs/archive/a0eee2e43eba671c2c4a7d91a806803752b37718.jpg",
+      "category": "bili-tech",
+      "title": "把鸟蛤放在它的天敌舞袖涡螺身上，能快速吐沙！",
+      "author": "海岛小爬菜",
+      "url": "https://www.bilibili.com/video/BV1icyPzPEV3",
+      "cover": "https://i1.hdslb.com/bfs/archive/5aea14079c64d878a6f3e8aaea943c8931e0feab.jpg",
       "summary": "",
       "metrics": {
-        "play": 961476,
-        "like": 29498,
-        "reply": 1778,
-        "danmaku": 8701,
-        "favorite": 31143,
-        "coin": 24188,
-        "share": 3527
+        "play": 2016662,
+        "like": 42339,
+        "reply": 1128,
+        "danmaku": 235,
+        "favorite": 4279,
+        "coin": 838,
+        "share": 441,
+        "fans": 89859
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
+        {
+          "key": "breakout",
+          "label": "🐣 小号爆款",
+          "tone": "success"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-12T08:08:51.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 146.56
+    },
+    {
+      "id": "bili:BV1mJCXzHE6q",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "全球陷入国债危机，各国政府怎么救？",
+      "author": "小Lin说",
+      "url": "https://www.bilibili.com/video/BV1mJCXzHE6q",
+      "cover": "https://i0.hdslb.com/bfs/archive/d548589d610b7420155cc71ff6763e523b935160.jpg",
+      "summary": "",
+      "metrics": {
+        "play": 946230,
+        "like": 50674,
+        "reply": 2693,
+        "danmaku": 2935,
+        "favorite": 13007,
+        "coin": 17989,
+        "share": 2067
       },
       "comments": [],
       "badges": [
@@ -1570,9 +1307,251 @@
           "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-12T04:26:47.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 141.21
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 146.47
+    },
+    {
+      "id": "bili:BV1UcmUzXEEX",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "【考研英语】27考研最后一课！各题型做题方法及蒙题技巧",
+      "author": "晓艳教英语",
+      "url": "https://www.bilibili.com/video/BV1UcmUzXEEX",
+      "cover": "https://i2.hdslb.com/bfs/archive/def67cf5d3b7c04e1b81237a1415bb1e40b23a70.jpg",
+      "summary": "27考研最后一课！",
+      "metrics": {
+        "play": 83674,
+        "like": 6023,
+        "reply": 343,
+        "danmaku": 382,
+        "favorite": 5873,
+        "coin": 1005,
+        "share": 1069
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T10:44:28.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 145.94
+    },
+    {
+      "id": "bili:BV1TZUKzBEve",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "战忽大业毁于一旦！因为珠海航展，美军被自己人疯狂上压力？",
+      "author": "毒舌的南瓜",
+      "url": "https://www.bilibili.com/video/BV1TZUKzBEve",
+      "cover": "https://i0.hdslb.com/bfs/archive/e194fae45c8829d4a496b6e745cc6e48d2f94045.jpg",
+      "summary": "美军准将罕见现身，俄罗斯中将认真“听课”，珠海航展30年，轮到我们给美国军方上压力了",
+      "metrics": {
+        "play": 718511,
+        "like": 44367,
+        "reply": 2509,
+        "danmaku": 2253,
+        "favorite": 7360,
+        "coin": 5413,
+        "share": 966
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-15T12:10:58.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 145.63
+    },
+    {
+      "id": "bili:BV1eomSzPEtX",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "新暴雪来了：南方多地暴雪12月少见，新雨雪更强局部特大暴雪",
+      "author": "中气爱",
+      "url": "https://www.bilibili.com/video/BV1eomSzPEtX",
+      "cover": "https://i0.hdslb.com/bfs/archive/a10d65cfd1c371da10cc78599eef77b30c158fbc.jpg",
+      "summary": "12月15日夜间到12月16日白天，长江中下游的湖北湖南安徽江苏下了暴雪到大暴雪，局部特大暴雪。尤其是12月16日凌晨到上午，湖北湖南安徽江苏出现12月少见的红波雪，强降雪云团所到之处，雪花像大棉花团一样掉下来，在地面温度还高于0度的情况下，屋顶车顶树冠瞬间刷白，很多地方在短短几个小时内就达到暴雪量级。气象数据显示，湖北武汉市区大部的总降雪量已经达到大暴雪量级，武汉国家站观测到16厘米积雪，雪深为2008年2月以来最厚，也是武汉12月历史第二（仅次于1954年12月30厘米），此外湖南澧县、湖北公安等多地",
+      "metrics": {
+        "play": 310661,
+        "like": 18614,
+        "reply": 2294,
+        "danmaku": 697,
+        "favorite": 1006,
+        "coin": 844,
+        "share": 1806
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T14:17:27.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 145.16
+    },
+    {
+      "id": "bili:BV12bmSzpE4f",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "服务器内存库存积压：现货价暴跌约40%｜显卡日报12月17日",
+      "author": "芝士华莱士",
+      "url": "https://www.bilibili.com/video/BV12bmSzpE4f",
+      "cover": "https://i1.hdslb.com/bfs/archive/34a9d3fd79883bca706a6417643d2d81dec59d81.jpg",
+      "summary": "日报有用记得关注哦，你的鼓励真的很重要",
+      "metrics": {
+        "play": 366169,
+        "like": 15118,
+        "reply": 3185,
+        "danmaku": 708,
+        "favorite": 1112,
+        "coin": 2524,
+        "share": 1544,
+        "fans": 565604
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T15:02:13.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 144.72
+    },
+    {
+      "id": "bili:BV1cjyTzDEpL",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "骆宾王：七岁我写诗向天歌，五十岁我提笔问天下【完整版】",
+      "author": "子非秋月",
+      "url": "https://www.bilibili.com/video/BV1cjyTzDEpL",
+      "cover": "https://i1.hdslb.com/bfs/archive/6cdb6aa9dd2c999396c566fde65c9eca364e21d7.jpg",
+      "summary": "很多人第一次认识骆宾王的时候，甚至还不认识几个汉字。 一首《咏鹅》，陪伴了无数中国孩子的童年。可当我们渐渐长大，却很少有人再去了解，那个七岁便能吟诗的孩子，后来究竟度过了怎样的一生。 他曾远赴西域，在天山的风雪中怀念长安；也曾为了奉养老母，放弃难得的仕途机遇。他写过帝京的繁华，写过牢狱中的秋蝉，也曾凭借一纸檄文，震动整个大唐。 从天真烂漫的少年，到满头白发的文人，在将近半个世纪的人生里，他有过怎样的理想，又经历过怎样的失望？ 这一期视频，让我们再一次以第一人称的视角，走进“初唐四杰”之一，骆宾王的一生。",
+      "metrics": {
+        "play": 148746,
+        "like": 13549,
+        "reply": 230,
+        "danmaku": 153,
+        "favorite": 3426,
+        "coin": 1097,
+        "share": 186
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 144.72
+    },
+    {
+      "id": "bili:BV1zqCRzmEmD",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "12岁梁杰财案凶手被曝10岁就持刀杀老师",
+      "author": "波士顿圆脸",
+      "url": "https://www.bilibili.com/video/BV1zqCRzmEmD",
+      "cover": "https://i0.hdslb.com/bfs/archive/802829ebe88f3ad179cf7aeccfecab4368c150e9.jpg",
+      "summary": "",
+      "metrics": {
+        "play": 932249,
+        "like": 54349,
+        "reply": 3368,
+        "danmaku": 7178,
+        "favorite": 5712,
+        "coin": 4495,
+        "share": 2277,
+        "fans": 5665894
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-14T13:00:36.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 144.5
     },
     {
       "id": "bili:BV1pBUAz9Er1",
@@ -1584,16 +1563,21 @@
       "cover": "https://i0.hdslb.com/bfs/archive/f733c32b3d2f6b3e940fbfa8c7f26bcbc8a4e75e.jpg",
       "summary": "",
       "metrics": {
-        "play": 399808,
-        "like": 26523,
-        "reply": 376,
-        "danmaku": 81,
-        "favorite": 6028,
-        "coin": 774,
-        "share": 220
+        "play": 760409,
+        "like": 47520,
+        "reply": 736,
+        "danmaku": 142,
+        "favorite": 10420,
+        "coin": 1391,
+        "share": 434
       },
       "comments": [],
       "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
         {
           "key": "interactive",
           "label": "⚡ 互动率极高",
@@ -1603,75 +1587,29 @@
           "key": "dark-horse",
           "label": "🐴 近期黑马",
           "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
         }
       ],
       "publishedAt": "2026-12-15T04:30:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 141.19
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 143.88
     },
     {
-      "id": "bili:BV1vWUTzSEc2",
+      "id": "bili:BV1dFCXzNEmi",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "炒股半年，大梦一场",
-      "author": "老蒋巨靠谱",
-      "url": "https://www.bilibili.com/video/BV1vWUTzSEc2",
-      "cover": "https://i2.hdslb.com/bfs/archive/8cc8447f2a762494d0ae69b82a5d3ac58dacb471.jpg",
+      "title": "19岁少年开直播枪击清真寺，遭持枪保安反杀“倒地哀嚎”！EP431",
+      "author": "细细的蓝线11",
+      "url": "https://www.bilibili.com/video/BV1dFCXzNEmi",
+      "cover": "https://i2.hdslb.com/bfs/archive/b9a8706a0ecc07d03dd1fde060541f8e689a7d54.jpg",
       "summary": "",
       "metrics": {
-        "play": 188516,
-        "like": 8370,
-        "reply": 2275,
-        "danmaku": 2186,
-        "favorite": 5305,
-        "coin": 4161,
-        "share": 2458
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T11:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 140.94
-    },
-    {
-      "id": "bili:BV1QfC1zrEhJ",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "韩国机构预测：内存下跌66% 闪存下跌79%｜显卡日报12月14日",
-      "author": "芝士华莱士",
-      "url": "https://www.bilibili.com/video/BV1QfC1zrEhJ",
-      "cover": "https://i0.hdslb.com/bfs/archive/254f25d44f4e5b9bee3e7d99154be6a5aab2026a.jpg",
-      "summary": "日报有用记得关注哦，你的鼓励真的很重要",
-      "metrics": {
-        "play": 984899,
-        "like": 22678,
-        "reply": 5875,
-        "danmaku": 829,
-        "favorite": 2300,
-        "coin": 3503,
-        "share": 2650,
-        "fans": 564002
+        "play": 1289560,
+        "like": 51572,
+        "reply": 3308,
+        "danmaku": 3850,
+        "favorite": 10025,
+        "coin": 2172,
+        "share": 5334
       },
       "comments": [],
       "badges": [
@@ -1686,264 +1624,28 @@
           "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 140.69
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 142.99
     },
     {
-      "id": "bili:BV1iEUNzLEAU",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "冻梨的花式吃法你一定没见过",
-      "author": "八零彪子",
-      "url": "https://www.bilibili.com/video/BV1iEUNzLEAU",
-      "cover": "https://i2.hdslb.com/bfs/archive/86df69dadab399c10d9f2f7bd79d399f15871d56.jpg",
-      "summary": "-",
-      "metrics": {
-        "play": 523296,
-        "like": 27596,
-        "reply": 959,
-        "danmaku": 536,
-        "favorite": 1595,
-        "coin": 620,
-        "share": 350,
-        "fans": 969228
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T07:48:07.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 140.27
-    },
-    {
-      "id": "bili:BV1r8CXzyEVX",
+      "id": "bili:BV1TjUKziEM8",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "“2ch最恶劣的殿堂级恐怖帖：子取箱（又名，小鸟箱）”“印染厂连续诡异事件：人三鬼四”“新发怪事，小小言事件”",
-      "author": "鲶鱼夜话",
-      "url": "https://www.bilibili.com/video/BV1r8CXzyEVX",
-      "cover": "https://i1.hdslb.com/bfs/archive/640164d290d602ef710fb83cd8812bdb2297b3fb.jpg",
-      "summary": "主播：老于、缪缪 音频：阿伟 视频：阿伟 简介： 本期给大家带来了2ch著名都市传说《取子箱》。",
-      "metrics": {
-        "play": 48284,
-        "like": 3450,
-        "reply": 229,
-        "danmaku": 176,
-        "favorite": 1413,
-        "coin": 958,
-        "share": 72
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-16T04:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 140.11
-    },
-    {
-      "id": "bili:BV1QXUMzUES2",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "华硕突然预热下一代显卡：会是RTX60系吗？显卡日报12月16日",
-      "author": "芝士华莱士",
-      "url": "https://www.bilibili.com/video/BV1QXUMzUES2",
-      "cover": "https://i0.hdslb.com/bfs/archive/9224038f6d3d7fec7f2d8c1773f75440dfe8da33.jpg",
-      "summary": "日报有用记得关注哦，你的鼓励真的很重要～",
-      "metrics": {
-        "play": 264743,
-        "like": 11809,
-        "reply": 2331,
-        "danmaku": 494,
-        "favorite": 621,
-        "coin": 1764,
-        "share": 643,
-        "fans": 564002
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 139.9
-    },
-    {
-      "id": "bili:BV1mwC9zXEVs",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "丈夫说，发现妻子时水龙头还开着。可浴缸是干的 ｜ 奥兰多浴缸谋杀案",
-      "author": "X调查",
-      "url": "https://www.bilibili.com/video/BV1mwC9zXEVs",
-      "cover": "https://i2.hdslb.com/bfs/archive/381eca50c74a239c547702c5e16d5c9f4d50d7b0.jpg",
-      "summary": "2018年4月，美国佛州奥兰多，一名男子报警求助，说39岁的妻子已经没了呼吸。他告诉警员，自己发现妻子倒在浴缸里时，水龙头还开着。可警探勘查现场时，连浴室外的地毯都是干的。就在两天前，一档房屋改造真人秀刚刚选中了夫妻俩装修三年仍未完工的老宅。他们等来了开拍的消息，却没能等到镜头开机的那一天...",
-      "metrics": {
-        "play": 209603,
-        "like": 11558,
-        "reply": 663,
-        "danmaku": 1528,
-        "favorite": 3984,
-        "coin": 4827,
-        "share": 340
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T10:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 139.87
-    },
-    {
-      "id": "bili:BV1y1UTzvEqr",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "谁在定义好游戏？从TGA看游戏行业的西方中心主义",
-      "author": "空山猎人",
-      "url": "https://www.bilibili.com/video/BV1y1UTzvEqr",
-      "cover": "https://i0.hdslb.com/bfs/archive/7456dabf10c27d7bc838a3252da30853d2432d03.jpg",
-      "summary": "2026 猎人杯｜把年度最佳游戏的决定权，交还给玩家。无论是单机、网游、手游，还是小游戏，都可以为你真正喜欢的游戏投上一票，打个分，写两句真话。 我也自掏腰包准备了 PS5 Pro、Switch 2 等物品，投票后别忘了免费领取资格码！ 【投票入口】https://www.bilibili.com/toy/hunter-cup-2026/index.html 【截止时间】2026 年 12 月 31 日 23:59 *本视频不含广告 部分参考信源： [01] Determinants and Im",
-      "metrics": {
-        "play": 382404,
-        "like": 18780,
-        "reply": 1414,
-        "danmaku": 502,
-        "favorite": 5147,
-        "coin": 1360,
-        "share": 196
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T10:05:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 139.59
-    },
-    {
-      "id": "bili:BV18GUKzuE8w",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "嘴上说去极端化，却给东突发身份证？阿富汗塔利班到底在干啥？【乌鸦校尉】",
-      "author": "乌鸦校尉CaptainWuya",
-      "url": "https://www.bilibili.com/video/BV18GUKzuE8w",
-      "cover": "https://i1.hdslb.com/bfs/archive/d42e611c1ddd4713aba65b8e6b4770828c1103af.jpg",
-      "summary": "薛定谔的“反恐”！塔利班为何死保东突当“白手套”",
-      "metrics": {
-        "play": 193460,
-        "like": 13852,
-        "reply": 1410,
-        "danmaku": 927,
-        "favorite": 3177,
-        "coin": 1757,
-        "share": 352
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T10:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 139.32
-    },
-    {
-      "id": "bili:BV1YXCRzqEvA",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "五次创业两次入狱，赔光所有家产，发明方便面！泡面之王安藤百福",
-      "author": "世界大抬杠",
-      "url": "https://www.bilibili.com/video/BV1YXCRzqEvA",
-      "cover": "https://i2.hdslb.com/bfs/archive/680a3215b16ad4df011bead99dc645a7e5e6dd84.jpg",
+      "title": "20块大水 3000标间 G20让懂王赚多少？",
+      "author": "波士顿圆脸",
+      "url": "https://www.bilibili.com/video/BV1TjUKziEM8",
+      "cover": "https://i1.hdslb.com/bfs/archive/2cad02a07ddb35c5b1d3dab63a347fcd483c9588.jpg",
       "summary": "",
       "metrics": {
-        "play": 524070,
-        "like": 27066,
-        "reply": 1173,
-        "danmaku": 982,
-        "favorite": 6906,
-        "coin": 2233,
-        "share": 505
+        "play": 837501,
+        "like": 42245,
+        "reply": 1157,
+        "danmaku": 918,
+        "favorite": 4395,
+        "coin": 2564,
+        "share": 1090,
+        "fans": 5665894
       },
       "comments": [],
       "badges": [
@@ -1963,34 +1665,35 @@
           "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-14T10:45:33.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 139.06
+      "publishedAt": "2026-12-15T12:44:57.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 142.83
     },
     {
-      "id": "bili:BV17BUKzHE8Y",
+      "id": "bili:BV1iCm1z4EzK",
       "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "【JUMP】智驾付费太搞笑了",
-      "author": "暴躁的仙人JUMP",
-      "url": "https://www.bilibili.com/video/BV17BUKzHE8Y",
-      "cover": "https://i2.hdslb.com/bfs/archive/d0c5bd8b3c5b6b3f1029706b8e7c0b5034a60086.jpg",
-      "summary": "得倒给你钱才对",
+      "category": "bili-tech",
+      "title": "没有新手机，也没有新产品，但要开个万人的盛典？！",
+      "author": "大狸子切切里",
+      "url": "https://www.bilibili.com/video/BV1iCm1z4EzK",
+      "cover": "https://i1.hdslb.com/bfs/archive/de6767324888809a72245941ab8b1392ba81a2c9.jpg",
+      "summary": "其实在我看来，一个生态真正能成功的关键之一，不是有多少APP，有多少用户，而是有多少人愿意在这里，把自己的想法变成更好的体验。",
       "metrics": {
-        "play": 120667,
-        "like": 5052,
-        "reply": 1001,
-        "danmaku": 312,
-        "favorite": 635,
-        "coin": 966,
-        "share": 302
+        "play": 571073,
+        "like": 10153,
+        "reply": 319,
+        "danmaku": 454,
+        "favorite": 2860,
+        "coin": 4329,
+        "share": 609,
+        "fans": 2748250
       },
       "comments": [],
       "badges": [
         {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
         },
         {
           "key": "dark-horse",
@@ -2003,75 +1706,34 @@
           "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-16T04:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 138.32
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 142.44
     },
     {
-      "id": "bili:BV1CxCXz7Eeu",
+      "id": "bili:BV1ZGUNzJE5N",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "全球第一个感染艾滋的人，到底对黑猩猩做了什么",
-      "author": "赛雷三分钟",
-      "url": "https://www.bilibili.com/video/BV1CxCXz7Eeu",
-      "cover": "https://i0.hdslb.com/bfs/archive/0f34cfff48ec3617cb13f41db431d7ea4776949c.jpg",
-      "summary": "自80年代人类发现艾滋病的存在，已有将近1亿人感染，而且至今没有找到彻底治愈的方法。这场浩劫，到底是从哪儿开始的？",
-      "metrics": {
-        "play": 599520,
-        "like": 27367,
-        "reply": 1989,
-        "danmaku": 1653,
-        "favorite": 4312,
-        "coin": 1827,
-        "share": 1102
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-14T08:16:16.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 138.12
-    },
-    {
-      "id": "bili:BV172Ucz6E5g",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "霍启山迎娶“妲己”娜然，揭开香港豪门霍家隐秘往事！",
-      "author": "M2档案",
-      "url": "https://www.bilibili.com/video/BV172Ucz6E5g",
-      "cover": "https://i2.hdslb.com/bfs/archive/961b367ec634eb2ddfa5559682cbab52eb2e5f6e.jpg",
+      "title": "【邓肯】恐怖的萨默顿海滩无名男尸事件——时隔73年终于真相大白！",
+      "author": "勾手老大爷邓肯",
+      "url": "https://www.bilibili.com/video/BV1ZGUNzJE5N",
+      "cover": "https://i0.hdslb.com/bfs/archive/e312dcb061cebb6a4b42de423fd896feee15b118.jpg",
       "summary": "",
       "metrics": {
-        "play": 572063,
-        "like": 13603,
-        "reply": 1414,
-        "danmaku": 2567,
-        "favorite": 5728,
-        "coin": 3342,
-        "share": 1553,
-        "fans": 1214216
+        "play": 402269,
+        "like": 24400,
+        "reply": 1244,
+        "danmaku": 1951,
+        "favorite": 6793,
+        "coin": 5781,
+        "share": 586
       },
       "comments": [],
       "badges": [
         {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
         },
         {
           "key": "dark-horse",
@@ -2084,9 +1746,9 @@
           "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-15T03:45:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 137.95
+      "publishedAt": "2026-12-15T09:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 141.58
     },
     {
       "id": "bili:BV1A8CCz9Eui",
@@ -2098,14 +1760,14 @@
       "cover": "https://i0.hdslb.com/bfs/archive/420019e1a1cecf14607b702d7ae19fb2db4473e8.jpg",
       "summary": "",
       "metrics": {
-        "play": 294616,
-        "like": 9074,
-        "reply": 1673,
-        "danmaku": 847,
-        "favorite": 7498,
-        "coin": 2578,
-        "share": 1459,
-        "fans": 4875
+        "play": 406761,
+        "like": 14600,
+        "reply": 2270,
+        "danmaku": 1044,
+        "favorite": 11219,
+        "coin": 3564,
+        "share": 2096,
+        "fans": 6494
       },
       "comments": [],
       "badges": [
@@ -2126,107 +1788,26 @@
         }
       ],
       "publishedAt": "2026-12-13T03:13:54.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 137.9
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 141.13
     },
     {
-      "id": "bili:BV1JyUAzSEeJ",
+      "id": "bili:BV1TnCXzQEuY",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "大牙|| 肖4选择题逐题精讲（第三套卷），全网讲解最清晰！",
-      "author": "大牙考研",
-      "url": "https://www.bilibili.com/video/BV1JyUAzSEeJ",
-      "cover": "https://i2.hdslb.com/bfs/archive/2829f5d9614e54d0ee575782775b7a0c8508d5e6.jpg",
-      "summary": "",
+      "title": "“文青喜欢秋天落叶，但环卫工不喜欢”",
+      "author": "WY的灯塔",
+      "url": "https://www.bilibili.com/video/BV1TnCXzQEuY",
+      "cover": "https://i2.hdslb.com/bfs/archive/31dfcf948d19d3568b05cdf46d9633c7aaf71060.jpg",
+      "summary": "“文青喜欢秋天落叶，但环卫工不喜欢”",
       "metrics": {
-        "play": 302001,
-        "like": 7728,
-        "reply": 1048,
-        "danmaku": 2669,
-        "favorite": 2709,
-        "coin": 8847,
-        "share": 187
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T03:04:13.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 136.47
-    },
-    {
-      "id": "bili:BV1TjUKziEdc",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "宅老家一年了，看100块钱能在农村买到啥。找到了好的庇护所，寒潮退去要出去浪了。",
-      "author": "浪仔小牛",
-      "url": "https://www.bilibili.com/video/BV1TjUKziEdc",
-      "cover": "https://i0.hdslb.com/bfs/archive/81798171ad32d60c30b89c775ac79fbc55aa6892.jpg",
-      "summary": "-",
-      "metrics": {
-        "play": 106395,
-        "like": 5804,
-        "reply": 398,
-        "danmaku": 919,
-        "favorite": 555,
-        "coin": 2881,
-        "share": 110,
-        "fans": 550278
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T13:08:57.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 136.13
-    },
-    {
-      "id": "bili:BV1kUyAzGEoq",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "有哪些外行人觉得很蠢的设计，实际上精妙无比？",
-      "author": "北门锅锅",
-      "url": "https://www.bilibili.com/video/BV1kUyAzGEoq",
-      "cover": "https://i0.hdslb.com/bfs/archive/a4fd81266688bc50ce8929298be77a68e5884211.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 1239138,
-        "like": 45987,
-        "reply": 733,
-        "danmaku": 680,
-        "favorite": 6061,
-        "coin": 773,
-        "share": 323
+        "play": 1107577,
+        "like": 50627,
+        "reply": 2005,
+        "danmaku": 489,
+        "favorite": 4162,
+        "coin": 1527,
+        "share": 336
       },
       "comments": [],
       "badges": [
@@ -2241,58 +1822,68 @@
           "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-12T09:52:05.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 134.24
+      "publishedAt": "2026-12-14T10:35:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 141.12
     },
     {
-      "id": "bili:BV1LpC9zuEb4",
+      "id": "bili:BV1iEUNzLEAU",
       "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "第7期 历史上八个兵家不争之地❗到底谁才是第一❓",
-      "author": "地图史记",
-      "url": "https://www.bilibili.com/video/BV1LpC9zuEb4",
-      "cover": "https://i0.hdslb.com/bfs/archive/132f0daa73b824d56ca6e5d5fecf26df4cf49897.jpg",
-      "summary": "",
+      "category": "bili-tech",
+      "title": "冻梨的花式吃法你一定没见过",
+      "author": "八零彪子",
+      "url": "https://www.bilibili.com/video/BV1iEUNzLEAU",
+      "cover": "https://i2.hdslb.com/bfs/archive/86df69dadab399c10d9f2f7bd79d399f15871d56.jpg",
+      "summary": "-",
       "metrics": {
-        "play": 413917,
-        "like": 12639,
-        "reply": 2181,
-        "danmaku": 2790,
-        "favorite": 4666,
-        "coin": 2104,
-        "share": 341
+        "play": 759942,
+        "like": 36407,
+        "reply": 1219,
+        "danmaku": 634,
+        "favorite": 2089,
+        "coin": 852,
+        "share": 476,
+        "fans": 969689
       },
       "comments": [],
       "badges": [
         {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
+        {
           "key": "dark-horse",
           "label": "🐴 近期黑马",
           "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-14T06:39:41.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 133.51
+      "publishedAt": "2026-12-15T07:48:07.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 139.83
     },
     {
-      "id": "bili:BV1zJUuzcEyQ",
+      "id": "bili:BV1PSm2zGE7G",
       "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "玩完《GTA6》，我开始怀疑现实世界的真实性",
-      "author": "GenJi是真想教会你",
-      "url": "https://www.bilibili.com/video/BV1zJUuzcEyQ",
-      "cover": "https://i1.hdslb.com/bfs/archive/e451228e6ade810e6411ec9a58ae968896d552d5.jpg",
-      "summary": "从乒乓球小游戏到《GTA6》，人类只用了半个多世纪。难怪马斯克说，我们活在“原始现实”的概率只有数十亿分之一。 造一个以假乱真的世界，核心卡在三件事：算力、记忆和“不穿帮”。本期借亚马逊云科技 re:Invent 大会，一起看看人类离亲手“造出一个世界”还有多远？",
+      "category": "bili-knowledge",
+      "title": "【巫师】中国出口，屠戮全球，年度盘点中企海外成绩",
+      "author": "巫师财经",
+      "url": "https://www.bilibili.com/video/BV1PSm2zGE7G",
+      "cover": "https://i1.hdslb.com/bfs/archive/1f190c9ceb8bd471dae69c24b8c46edb8b396222.jpg",
+      "summary": "",
       "metrics": {
-        "play": 128453,
-        "like": 5327,
-        "reply": 225,
-        "danmaku": 421,
-        "favorite": 1658,
-        "coin": 1184,
-        "share": 213,
-        "fans": 3557350
+        "play": 278250,
+        "like": 12694,
+        "reply": 1859,
+        "danmaku": 1452,
+        "favorite": 5023,
+        "coin": 4056,
+        "share": 821
       },
       "comments": [],
       "badges": [
@@ -2312,9 +1903,506 @@
           "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-15T14:39:28.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 133.04
+      "publishedAt": "2026-12-16T05:00:34.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 139.74
+    },
+    {
+      "id": "bili:BV1VemUzcEJD",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "《闺蜜，这瓜保熟？》华强丢瓜摊打架，古风闺蜜接盘！",
+      "author": "GenJi是真想教会你",
+      "url": "https://www.bilibili.com/video/BV1VemUzcEJD",
+      "cover": "https://i2.hdslb.com/bfs/archive/25d88bc48f210bdfbe3e523e684a2c6eeb6c01ae.jpg",
+      "summary": "刷到各种AI魔改鬼畜手痒想整活，可自己一上手，画面要么满屏塑料感、要么镜头一切角色直接错位，甚至画外音时嘴还在动？其实这未必是模型不行，而是踩中了AI视频最常见的三个坑。这期视频，我们直接拿《华强买瓜》《天下第一好》《琵琶曲》三大名场面开刀，用HappyWan手把手拆解：怎么把抽象情绪写成微表情提示词？如何用局部视频编辑精准修穿帮？怎样靠全模态多素材参考稳住抽象3D画风？视频中用到的全部提示词已整理放在置顶评论，投币自取，欢迎来评论区交作业！",
+      "metrics": {
+        "play": 342928,
+        "like": 10844,
+        "reply": 138,
+        "danmaku": 256,
+        "favorite": 3388,
+        "coin": 2212,
+        "share": 380,
+        "fans": 3557876
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T08:23:21.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 139.44
+    },
+    {
+      "id": "bili:BV1jqmRzpEDg",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "品质做工新标杆：GL.iNet云帆V7路由器MESH套装首发测评",
+      "author": "晨钟酱Official",
+      "url": "https://www.bilibili.com/video/BV1jqmRzpEDg",
+      "cover": "https://i0.hdslb.com/bfs/archive/568e602739ac155fa62759de3bd913f81aed4fbe.jpg",
+      "summary": "众所周知，国内对单台路由器的无线发射功率是有限制的，所以一台机器的穿墙效果再好，也不如拿两台来组 Mesh 覆盖得更广。这期就给大家看看GL.iNet全新的云帆 V7 Mesh 套装，它的表现到底如何呢？看完本期视频，相信你能找到答案！",
+      "metrics": {
+        "play": 27021,
+        "like": 1435,
+        "reply": 45,
+        "danmaku": 53,
+        "favorite": 960,
+        "coin": 895,
+        "share": 135,
+        "fans": 1118475
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-17T03:29:33.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 139.26
+    },
+    {
+      "id": "bili:BV1bhUNzTEtu",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "拿下越南大项目，韩国高铁到底发展成啥样了？",
+      "author": "世界见闻录",
+      "url": "https://www.bilibili.com/video/BV1bhUNzTEtu",
+      "cover": "https://i2.hdslb.com/bfs/archive/92ce20a63d268e70ba8ba1b9955d2730c3f81b44.jpg",
+      "summary": "制作：见闻工作室 编委会：云汉 郭歆 柿子 王景兴 饼干 监制：云汉 王景兴 总监：郭歆 主编：柿子 策划：云汉 郭歆 柿子 王景兴 文案：郭歆 柿子 配音：柿子 后期：一折 编辑：饼干 参考资料： 韩宣网 《韩国中标越南高铁5600亿韩元设计项目》，2026年11月23日 越南政府网 《越南、法国和韩国联合体中标南北高铁可行性研究及基本设计服务项目》，2026年11月25日 第一财经 《越南铁路爆发期来临，苏林为“寻路”乘中国高铁深度游》，2026年4月22日 经济日报 《2026年全国铁路监督管理工",
+      "metrics": {
+        "play": 487320,
+        "like": 27232,
+        "reply": 1458,
+        "danmaku": 1998,
+        "favorite": 3969,
+        "coin": 1833,
+        "share": 312
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-15T10:05:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 139.24
+    },
+    {
+      "id": "bili:BV1CgUuzTEYS",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "面对面漫威总裁 | 18年38部电影，路人还能看懂《复联5》吗？",
+      "author": "空山猎人",
+      "url": "https://www.bilibili.com/video/BV1CgUuzTEYS",
+      "cover": "https://i2.hdslb.com/bfs/archive/64f3b906cf7ff271c4d6ae60f7a79aa4bf8ce89d.jpg",
+      "summary": "《复联5》上映前六天，我面对面采访了漫威影业总裁凯文·费奇。 关于 18 年、38 部电影，和这一张电影票背后最难解的商业命题。",
+      "metrics": {
+        "play": 277274,
+        "like": 15284,
+        "reply": 1315,
+        "danmaku": 307,
+        "favorite": 4599,
+        "coin": 685,
+        "share": 225
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 137.63
+    },
+    {
+      "id": "bili:BV172Ucz6E5g",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "霍启山迎娶“妲己”娜然，揭开香港豪门霍家隐秘往事！",
+      "author": "M2档案",
+      "url": "https://www.bilibili.com/video/BV172Ucz6E5g",
+      "cover": "https://i2.hdslb.com/bfs/archive/961b367ec634eb2ddfa5559682cbab52eb2e5f6e.jpg",
+      "summary": "",
+      "metrics": {
+        "play": 762208,
+        "like": 17017,
+        "reply": 1694,
+        "danmaku": 3744,
+        "favorite": 7210,
+        "coin": 4049,
+        "share": 2026
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-15T03:45:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 137.52
+    },
+    {
+      "id": "bili:BV1mwC9zXEVs",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "丈夫说，发现妻子时水龙头还开着。可浴缸是干的 ｜ 奥兰多浴缸谋杀案",
+      "author": "X调查",
+      "url": "https://www.bilibili.com/video/BV1mwC9zXEVs",
+      "cover": "https://i2.hdslb.com/bfs/archive/381eca50c74a239c547702c5e16d5c9f4d50d7b0.jpg",
+      "summary": "2018年4月，美国佛州奥兰多，一名男子报警求助，说39岁的妻子已经没了呼吸。他告诉警员，自己发现妻子倒在浴缸里时，水龙头还开着。可警探勘查现场时，连浴室外的地毯都是干的。就在两天前，一档房屋改造真人秀刚刚选中了夫妻俩装修三年仍未完工的老宅。他们等来了开拍的消息，却没能等到镜头开机的那一天...",
+      "metrics": {
+        "play": 279094,
+        "like": 13880,
+        "reply": 740,
+        "danmaku": 1893,
+        "favorite": 4550,
+        "coin": 5956,
+        "share": 420
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 137.36
+    },
+    {
+      "id": "bili:BV1gBmUztEbv",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "2026年度盘点，谁才是年度最佳新游？",
+      "author": "咸鱼小章",
+      "url": "https://www.bilibili.com/video/BV1gBmUztEbv",
+      "cover": "https://i0.hdslb.com/bfs/archive/a53de9d7d4f8125f6303fa89c8cd4bd33f1f4e99.jpg",
+      "summary": "今年这些新游戏，你玩过几个？",
+      "metrics": {
+        "play": 84045,
+        "like": 7222,
+        "reply": 89,
+        "danmaku": 112,
+        "favorite": 803,
+        "coin": 1332,
+        "share": 5,
+        "fans": 319118
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 136.91
+    },
+    {
+      "id": "bili:BV1gvm2zQEwn",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "【热门拆解】如何复刻千万播放的洞潜灾难视频？类似于神秘园的视频好做吗？",
+      "author": "Git源宝",
+      "url": "https://www.bilibili.com/video/BV1gvm2zQEwn",
+      "cover": "https://i2.hdslb.com/bfs/archive/71220204056ba3afcaaede15633c886c8f8905d4.jpg",
+      "summary": "看before：这人钻洞有什么好看的？ 看after：我来负责搅动泥沙！我来肘击队友！我来…… 全套工具、提示词、参考截图链接已丢评论区，速存！ 看成品直接跳视频对应时间点",
+      "metrics": {
+        "play": 260228,
+        "like": 10123,
+        "reply": 211,
+        "danmaku": 311,
+        "favorite": 5495,
+        "coin": 3303,
+        "share": 58,
+        "fans": 1440845
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T04:31:38.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 136.14
+    },
+    {
+      "id": "bili:BV17BUKzHE8Y",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "【JUMP】智驾付费太搞笑了",
+      "author": "暴躁的仙人JUMP",
+      "url": "https://www.bilibili.com/video/BV17BUKzHE8Y",
+      "cover": "https://i2.hdslb.com/bfs/archive/d0c5bd8b3c5b6b3f1029706b8e7c0b5034a60086.jpg",
+      "summary": "得倒给你钱才对",
+      "metrics": {
+        "play": 417527,
+        "like": 12306,
+        "reply": 2611,
+        "danmaku": 643,
+        "favorite": 1463,
+        "coin": 2578,
+        "share": 743
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 135.94
+    },
+    {
+      "id": "bili:BV1mHmmzJEog",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "挑战全网最萌灯神🪄小宝会满足你的一切愿望【OC/填词翻唱】",
+      "author": "应用宝电脑版",
+      "url": "https://www.bilibili.com/video/BV1mHmmzJEog",
+      "cover": "https://i0.hdslb.com/bfs/archive/81257aa9501b457fc52f1fe6fc760b0f18585ee9.jpg",
+      "summary": "诶OKOK 用户的愿望小宝都实现，诶OKOK 小宝太萌要抱回家 诶？╰(*°▽°*)╯ 原曲：Approve Please, Genie! - TRAP CHICK/重音テト/音街ウナ 参考：BV1GzV36pE5h",
+      "metrics": {
+        "play": 58646,
+        "like": 3984,
+        "reply": 68,
+        "danmaku": 379,
+        "favorite": 1920,
+        "coin": 1038,
+        "share": 1020,
+        "fans": 189767
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T11:11:19.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 135.75
+    },
+    {
+      "id": "bili:BV17smUzTEEA",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "税改迈出重要一步！重塑城市间竞争模式，我们将迈入消费型社会？丨花生AI",
+      "author": "蓝白argentina",
+      "url": "https://www.bilibili.com/video/BV17smUzTEEA",
+      "cover": "https://i2.hdslb.com/bfs/archive/7a6d123b819acefc2478846af125604748a7290a.jpg",
+      "summary": "我们先聊消费税的构成，现状，改革的时间线，再聊这次有哪些调整，最后聊未来的推演和长远的影响。 参考资料： 《财政部 海关总署 税务总局关于调整消费税征收环节等有关事项的公告》 《中国财政》杂志社：消费税改革落地 部分品目征收环节后移 招商宏观 | 征管先行，收入后置——消费税征收环节后移公告点评 【浙商李超林成炜宏观团队】消费税改革释放哪些信号？ 范子英：服务于高质量发展的税制改革",
+      "metrics": {
+        "play": 215726,
+        "like": 5103,
+        "reply": 1862,
+        "danmaku": 383,
+        "favorite": 3307,
+        "coin": 588,
+        "share": 636
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T09:23:40.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 135.46
+    },
+    {
+      "id": "bili:BV1Ffm2zKEVw",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "如何靠一张25万的终身机票，把美国航空变成自家私人公交车？",
+      "author": "杰克拆世界",
+      "url": "https://www.bilibili.com/video/BV1Ffm2zKEVw",
+      "cover": "https://i2.hdslb.com/bfs/archive/67b206e905060248d0940539da02fed0971e0e59.jpg",
+      "summary": "二零零八年十二月十三日，在美国航空飞了三千多万英里的头号大金主，走到芝加哥奥黑尔机场的头等舱值机柜台，等来的却是一封终身通行证永久作废的信。",
+      "metrics": {
+        "play": 211082,
+        "like": 4453,
+        "reply": 754,
+        "danmaku": 541,
+        "favorite": 2030,
+        "coin": 719,
+        "share": 183,
+        "fans": 36324
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "breakout",
+          "label": "🐣 小号爆款",
+          "tone": "success"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T03:15:43.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 135.45
+    },
+    {
+      "id": "bili:BV1TPmUzQELy",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "（26年12月下旬电脑配置推荐）等等党终于等到降价了？2000~4W+预算，25套高性价比电脑配置清单，全部实拍实测！小白装机直接抄作业！",
+      "author": "评测臻选",
+      "url": "https://www.bilibili.com/video/BV1TPmUzQELy",
+      "cover": "https://i0.hdslb.com/bfs/archive/5ae34b39b60bd05c1845df036f19e22ebac0e6c4.jpg",
+      "summary": "固态总算降价了，DDR5却还是贵得离谱，年底装机到底怎么配才划算？这次我们准备了25套电脑配置，从2000元一路测到4万以上，游戏帧数、生产力、温度功耗全给大家测明白了！不会装机的小伙伴直接抄作业就行~",
+      "metrics": {
+        "play": 164672,
+        "like": 4037,
+        "reply": 191,
+        "danmaku": 173,
+        "favorite": 3338,
+        "coin": 3155,
+        "share": 1160,
+        "fans": 746088
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        },
+        {
+          "key": "brand-new",
+          "label": "🌱 新星起飞",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T09:15:19.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 135.13
     },
     {
       "id": "bili:BV1X6UwzYEMr",
@@ -2326,13 +2414,114 @@
       "cover": "https://i1.hdslb.com/bfs/archive/45374b71749001d119a310947328b51c51c8a4de.jpg",
       "summary": "-",
       "metrics": {
-        "play": 196158,
-        "like": 7861,
-        "reply": 593,
-        "danmaku": 118,
-        "favorite": 6647,
-        "coin": 653,
-        "share": 367
+        "play": 349679,
+        "like": 13295,
+        "reply": 1188,
+        "danmaku": 230,
+        "favorite": 10999,
+        "coin": 1134,
+        "share": 650
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-14T19:19:58.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 134.26
+    },
+    {
+      "id": "bili:BV11kyAzjEBd",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "河南犹太人。隐秘上千年说着河南话，被以色列拒绝承认？他们从哪里来？现在的生活又是怎样的？放弃国籍后过的还好嘛？",
+      "author": "野马指南",
+      "url": "https://www.bilibili.com/video/BV11kyAzjEBd",
+      "cover": "https://i1.hdslb.com/bfs/archive/02626fe1896cec051259a0c36726cc5adb4c7289.jpg",
+      "summary": "2016年五个土生土长的河南开封女孩，放弃中国国籍，飞到耶路撒冷，在哭墙下面祷告，认定自己是犹太人，最终加入以色列国籍，河南开封哪来的冒出来犹太人？这个犹太族群在河南隐秘了上千年？他们是从哪里来的，现在的生活是什么样的，为什么后来有些人，又要返回以色列。这里面的故事很多人搞得神秘兮兮，模棱两可。这把我们就解密河南犹太人，看看羊肉汤和约柜，酱牛肉和圣经是怎么在老城里碰撞的。到底有什么惊天大瓜！",
+      "metrics": {
+        "play": 1325959,
+        "like": 38066,
+        "reply": 2404,
+        "danmaku": 3891,
+        "favorite": 9844,
+        "coin": 2729,
+        "share": 4454
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "hot",
+          "label": "🔥 播放破 50 万",
+          "tone": "error"
+        },
+        {
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
+        }
+      ],
+      "publishedAt": "2026-12-12T10:13:07.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 133.67
+    },
+    {
+      "id": "bili:BV1uzmUzoE9S",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "我复刻了苹果1999年的贝壳iBook G3，但是触屏版。。。",
+      "author": "舒灿",
+      "url": "https://www.bilibili.com/video/BV1uzmUzoE9S",
+      "cover": "https://i1.hdslb.com/bfs/archive/e1ec944545e8d080912c280a9477a9a381e62adc.jpg",
+      "summary": "我把几百万人看过的iPadBook改造成了苹果1999年的iBook G3贝壳笔记本造型，我把它叫做iPadBook G3。",
+      "metrics": {
+        "play": 46932,
+        "like": 2865,
+        "reply": 109,
+        "danmaku": 219,
+        "favorite": 1161,
+        "coin": 1425,
+        "share": 43,
+        "fans": 213924
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 133.19
+    },
+    {
+      "id": "bili:BV1r8CXzyEVX",
+      "platform": "bilibili",
+      "category": "bili-knowledge",
+      "title": "“2ch最恶劣的殿堂级恐怖帖：子取箱（又名，小鸟箱）”“印染厂连续诡异事件：人三鬼四”“新发怪事，小小言事件”",
+      "author": "鲶鱼夜话",
+      "url": "https://www.bilibili.com/video/BV1r8CXzyEVX",
+      "cover": "https://i1.hdslb.com/bfs/archive/640164d290d602ef710fb83cd8812bdb2297b3fb.jpg",
+      "summary": "主播：老于、缪缪 音频：阿伟 视频：阿伟 简介： 本期给大家带来了2ch著名都市传说《取子箱》。",
+      "metrics": {
+        "play": 131735,
+        "like": 6472,
+        "reply": 371,
+        "danmaku": 356,
+        "favorite": 3461,
+        "coin": 1777,
+        "share": 195
       },
       "comments": [],
       "badges": [
@@ -2352,39 +2541,9 @@
           "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-14T19:19:58.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 131.46
-    },
-    {
-      "id": "bili:BV1qhC5z8EY8",
-      "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "芯片厂为了防振有多拼？从一个脚步到一场地震",
-      "author": "辞月赴尘",
-      "url": "https://www.bilibili.com/video/BV1qhC5z8EY8",
-      "cover": "https://i2.hdslb.com/bfs/archive/bff37c7ae460069c1c7228896605b9d8de7ddc3e.jpg",
-      "summary": "十米外一个普通的脚步，就能让一台三点五亿欧元的光刻机刻废整片晶圆。芯片厂的地板为什么一米厚、却打满几千个洞？跟着这一步走完它的旅程：VC 振动标准，硬、隔、挡三件老武器各自的死角，2001 年一条没通车的高铁吓跑两座芯片厂，光刻机自己的平衡质量块和主动隔振，还有打不赢的地震。 关键词：微振动 Micro-Vibration｜振动标准曲线 Vibration Criteria VC｜华夫板 Waffle Slab｜固有频率 Natural Frequency｜共振 Resonance｜隔振 Vibrati",
-      "metrics": {
-        "play": 472865,
-        "like": 9868,
-        "reply": 800,
-        "danmaku": 359,
-        "favorite": 5144,
-        "coin": 1483,
-        "share": 365
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        }
-      ],
-      "publishedAt": "2026-12-14T09:45:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 131.4
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 132.46
     },
     {
       "id": "bili:BV1SVkHzwEPF",
@@ -2396,11 +2555,11 @@
       "cover": "https://i0.hdslb.com/bfs/archive/e336cf64aa2a5140ad60c47b261d46574563059d.jpg",
       "summary": "",
       "metrics": {
-        "play": 3335288,
-        "like": 123644,
-        "reply": 9726,
-        "danmaku": 8403,
-        "favorite": 43170,
+        "play": 3374377,
+        "like": 124565,
+        "reply": 9757,
+        "danmaku": 8440,
+        "favorite": 43455,
         "coin": 0,
         "share": 0
       },
@@ -2413,26 +2572,27 @@
         }
       ],
       "publishedAt": "2026-12-04T09:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 129.58
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 129.25
     },
     {
-      "id": "bili:BV1GTUKzkE3R",
+      "id": "bili:BV1eNUMzQEoQ",
       "platform": "bilibili",
-      "category": "bili-knowledge",
-      "title": "我给 GPT-6.3 Astra 发了四张从未公开的照片，让它找到我拍照的位置",
-      "author": "matiksのあい",
-      "url": "https://www.bilibili.com/video/BV1GTUKzkE3R",
-      "cover": "https://i2.hdslb.com/bfs/archive/2091531d4f0eefb10105f9f335bccf7adfdbb9cd.jpg",
-      "summary": "-",
+      "category": "bili-tech",
+      "title": "用了一个月duo，这是最不像 iPhone 的一台 iPhone",
+      "author": "不烦Review",
+      "url": "https://www.bilibili.com/video/BV1eNUMzQEoQ",
+      "cover": "https://i0.hdslb.com/bfs/archive/72467b3c4ae677d3f46871e47df9b11bee1e003c.jpg",
+      "summary": "",
       "metrics": {
-        "play": 154396,
-        "like": 4073,
-        "reply": 2597,
-        "danmaku": 536,
-        "favorite": 2717,
-        "coin": 836,
-        "share": 4065
+        "play": 23430,
+        "like": 4522,
+        "reply": 204,
+        "danmaku": 387,
+        "favorite": 2831,
+        "coin": 0,
+        "share": 0,
+        "fans": 253240
       },
       "comments": [],
       "badges": [
@@ -2440,40 +2600,30 @@
           "key": "interactive",
           "label": "⚡ 互动率极高",
           "tone": "warning"
-        },
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-15T05:21:59.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 128.79
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 127.72
     },
     {
-      "id": "bili:BV1cwUczrE3V",
+      "id": "bili:BV1QXUMzUES2",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "内存扩产投资超预期 闪存扩产急刹车｜显卡日报12月15日",
+      "title": "华硕突然预热下一代显卡：会是RTX60系吗？显卡日报12月16日",
       "author": "芝士华莱士",
-      "url": "https://www.bilibili.com/video/BV1cwUczrE3V",
-      "cover": "https://i0.hdslb.com/bfs/archive/0c10423f8131256cc0c78efe27f6c9e289684f52.jpg",
-      "summary": "日报有用记得关注哦，你的鼓励真的很重要",
+      "url": "https://www.bilibili.com/video/BV1QXUMzUES2",
+      "cover": "https://i0.hdslb.com/bfs/archive/9224038f6d3d7fec7f2d8c1773f75440dfe8da33.jpg",
+      "summary": "日报有用记得关注哦，你的鼓励真的很重要～",
       "metrics": {
-        "play": 313495,
-        "like": 13178,
-        "reply": 2978,
-        "danmaku": 500,
-        "favorite": 781,
+        "play": 308226,
+        "like": 12803,
+        "reply": 2640,
+        "danmaku": 573,
+        "favorite": 712,
         "coin": 0,
         "share": 0,
-        "fans": 564002
+        "fans": 565604
       },
       "comments": [],
       "badges": [
@@ -2488,9 +2638,9 @@
           "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 125.13
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 125.51
     },
     {
       "id": "bili:BV1P3yzz5Ea6",
@@ -2502,14 +2652,14 @@
       "cover": "https://i0.hdslb.com/bfs/archive/6db1ef4de46340ed2430f0559d284ba907091a6a.jpg",
       "summary": "又一次推翻之前所有测试数据，对所有的数据从头到尾进行了重测 ----------------------------------------------------------------- 自费装机，没恰厂商饭，实拍实测，数据真实有效 20套配置，测试12款主流游戏及多种常见生产力软件，小白可抄 【工作量不出意外又是雷霆宇宙霹雳闪电nb爆炸大，跪求总裁们三连支持一下！】",
       "metrics": {
-        "play": 1931579,
-        "like": 44576,
-        "reply": 3888,
-        "danmaku": 512,
-        "favorite": 14428,
+        "play": 1938290,
+        "like": 44650,
+        "reply": 3903,
+        "danmaku": 513,
+        "favorite": 14464,
         "coin": 0,
         "share": 0,
-        "fans": 420984
+        "fans": 421323
       },
       "comments": [],
       "badges": [
@@ -2520,85 +2670,68 @@
         }
       ],
       "publishedAt": "2026-11-25T03:44:48.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 124.13
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 123.92
     },
     {
-      "id": "bili:BV1zGUNzJEaQ",
+      "id": "bili:BV1mJCXzHECq",
       "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "我用 GPT-6.3 Astra 搓了 10 个视频，看完直接瘫坐！",
-      "author": "程序员鱼皮",
-      "url": "https://www.bilibili.com/video/BV1zGUNzJEaQ",
-      "cover": "https://i0.hdslb.com/bfs/archive/12cf5cf9bc662805eb0bcfe59990d41c4991dabd.jpg",
-      "summary": "我用 GPT-6.3 Astra 搞了 10 个不同风格的视频，带你感受「许愿式做视频」的魅力，同时帮你了解 AI 做视频的原理，附完整提示词，对 AI 爱好者、AI 办公同学、程序员、AI 视频创作者都有帮助。 编程学习教程+实战项目+简历模板：codefather.cn 免费 AI 编程教程：github.com/liyupi/ai-guide 记得三连支持、关注鱼皮，让更多朋友学到知识哦~",
+      "category": "bili-knowledge",
+      "title": "邀请博主猜历史人物第四十一期",
+      "author": "一只玄九尘",
+      "url": "https://www.bilibili.com/video/BV1mJCXzHECq",
+      "cover": "https://i1.hdslb.com/bfs/archive/f18a3c62a850b8e61ef8cd724ea373f6ad154288.jpg",
+      "summary": "",
       "metrics": {
-        "play": 133938,
-        "like": 6591,
-        "reply": 503,
-        "danmaku": 418,
-        "favorite": 3056,
+        "play": 319726,
+        "like": 13843,
+        "reply": 957,
+        "danmaku": 1873,
+        "favorite": 1585,
         "coin": 0,
-        "share": 0,
-        "fans": 1069749
+        "share": 0
       },
       "comments": [],
       "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        },
         {
           "key": "dark-horse",
           "label": "🐴 近期黑马",
           "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-15T06:57:01.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 123.31
+      "publishedAt": "2026-12-14T10:05:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 122.84
     },
     {
-      "id": "bili:BV1Y7CPzbE1x",
+      "id": "bili:BV1LpC9zuEb4",
       "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "内存条，固态硬盘暴跌大跳水即将开始，兄弟们做好准备！电脑DIY即将复活！",
-      "author": "老冕丶送手办",
-      "url": "https://www.bilibili.com/video/BV1Y7CPzbE1x",
-      "cover": "https://i2.hdslb.com/bfs/archive/ad25ab3476c8c628b2eec3bfea87a2b45888385b.jpg",
-      "summary": "话少，事大 兄弟们做好准备 先收藏，到时候过来看看我说的对不对！ 内存条，固态硬盘暴跌大跳水即将开始，兄弟们做好准备！ （等等党要等到了）现在就等显卡降价了！",
+      "category": "bili-knowledge",
+      "title": "第7期 历史上八个兵家不争之地❗到底谁才是第一❓",
+      "author": "地图史记",
+      "url": "https://www.bilibili.com/video/BV1LpC9zuEb4",
+      "cover": "https://i2.hdslb.com/bfs/archive/132f0daa73b824d56ca6e5d5fecf26df4cf49897.jpg",
+      "summary": "",
       "metrics": {
-        "play": 801402,
-        "like": 9360,
-        "reply": 6980,
-        "danmaku": 1345,
-        "favorite": 3446,
+        "play": 480923,
+        "like": 14573,
+        "reply": 2311,
+        "danmaku": 3574,
+        "favorite": 5537,
         "coin": 0,
-        "share": 0,
-        "fans": 57868
+        "share": 0
       },
       "comments": [],
       "badges": [
         {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
-        },
-        {
-          "key": "breakout",
-          "label": "🐣 小号爆款",
-          "tone": "success"
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-06T00:50:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 122.44
+      "publishedAt": "2026-12-14T06:39:41.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 122.23
     },
     {
       "id": "bili:BV1xMCdz4E8K",
@@ -2610,11 +2743,11 @@
       "cover": "https://i1.hdslb.com/bfs/archive/b57ef2d9db44475d6656421d40454f1ffaf089f6.jpg",
       "summary": "",
       "metrics": {
-        "play": 589298,
-        "like": 26449,
-        "reply": 1445,
-        "danmaku": 845,
-        "favorite": 2321,
+        "play": 606400,
+        "like": 26864,
+        "reply": 1448,
+        "danmaku": 855,
+        "favorite": 2371,
         "coin": 0,
         "share": 0
       },
@@ -2632,24 +2765,86 @@
         }
       ],
       "publishedAt": "2026-12-12T10:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 122.11
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 121.14
     },
     {
-      "id": "bili:BV1qhkQzwETR",
+      "id": "bili:BV1uzmUzoEfw",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "24份总价值37039元奖品！百万UP主免费送RTX 5070Ti显卡、迈从全家桶、黄金生肖羊金粒！",
+      "author": "MCHOSE迈从",
+      "url": "https://www.bilibili.com/video/BV1uzmUzoEfw",
+      "cover": "https://i0.hdslb.com/bfs/archive/39902457769381838dd2fe8848a85de528a7c000.jpg",
+      "summary": "参与直达→https://www.bilibili.com/opus/1282055262682742786?spm_id_from=333.1387.0.0 关注 @MCHOSE迈从 ，评论区说下你最想中奖哪款！我们将随机揪出一位从粉送一份迈从定制周边（版本颜色随机）！",
+      "metrics": {
+        "play": 33614,
+        "like": 2202,
+        "reply": 1038,
+        "danmaku": 3,
+        "favorite": 511,
+        "coin": 0,
+        "share": 0,
+        "fans": 1004565
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-16T07:51:58.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 120.35
+    },
+    {
+      "id": "bili:BV1QNCtzREby",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "当K歌之王遇见科技舞王...",
+      "author": "REDMI红米手机",
+      "url": "https://www.bilibili.com/video/BV1QNCtzREby",
+      "cover": "https://i2.hdslb.com/bfs/archive/76756309763bceecaf7358d0c5a867a1d3323328.jpg",
+      "summary": "-",
+      "metrics": {
+        "play": 67850,
+        "like": 9573,
+        "reply": 569,
+        "danmaku": 99,
+        "favorite": 1365,
+        "coin": 0,
+        "share": 0,
+        "fans": 643205
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-11T12:26:07.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 118.65
+    },
+    {
+      "id": "bili:BV1zTCBzPE1T",
       "platform": "bilibili",
       "category": "bili-knowledge",
-      "title": "地球上有没有能扛得住高温火焰的生物？",
-      "author": "行者道荣",
-      "url": "https://www.bilibili.com/video/BV1qhkQzwETR",
-      "cover": "https://i1.hdslb.com/bfs/archive/7212a68faef7f01ecea0f6bfd0462b5b4541601e.jpg",
+      "title": "一墙之隔！故宫冷宫为何一直锁死？",
+      "author": "宇宙世界0",
+      "url": "https://www.bilibili.com/video/BV1zTCBzPE1T",
+      "cover": "https://i0.hdslb.com/bfs/archive/5f9da96b061e77eae9171e86b1833b84f7530780.jpg",
       "summary": "",
       "metrics": {
-        "play": 1051327,
-        "like": 58474,
-        "reply": 2563,
-        "danmaku": 1126,
-        "favorite": 5617,
+        "play": 2144344,
+        "like": 2878,
+        "reply": 41,
+        "danmaku": 22,
+        "favorite": 3546,
         "coin": 0,
         "share": 0
       },
@@ -2659,114 +2854,11 @@
           "key": "hot",
           "label": "🔥 播放破 50 万",
           "tone": "error"
-        },
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
         }
       ],
-      "publishedAt": "2026-12-07T12:10:26.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 121.12
-    },
-    {
-      "id": "bili:BV1Z2UgzhEM6",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "1394t/s？！压榨显卡极限，千问4引擎调优黑科技！！！！",
-      "author": "沈三殊",
-      "url": "https://www.bilibili.com/video/BV1Z2UgzhEM6",
-      "cover": "https://i1.hdslb.com/bfs/archive/422f058af9bbb86e8e9b76c5cd281f7f3b3ced46.jpg",
-      "summary": "引擎是按本机的显卡和cpu打造的，并不通用，所以本次不提供成品的引擎制品， 而是提供优化工具，优化skill， 喜欢折腾本地部署的朋友们，可以用我们的这套工具，快速获得专属的高性能算子，先进的kv压缩技术。 没魔法的下这个：https://pan.quark.cn/s/4a7111daf573 有魔法的下这个：https://github.com/1314521gjy/engine-tuning-kit 大家可以期待后续的雷霆项目，感兴趣可以关注一手。",
-      "metrics": {
-        "play": 10256,
-        "like": 684,
-        "reply": 134,
-        "danmaku": 33,
-        "favorite": 930,
-        "coin": 0,
-        "share": 0,
-        "fans": 21258
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        }
-      ],
-      "publishedAt": "2026-12-15T18:19:09.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 120.83
-    },
-    {
-      "id": "bili:BV1eNUMzQEoQ",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "用了一个月duo，这是最不像 iPhone 的一台 iPhone",
-      "author": "不烦Review",
-      "url": "https://www.bilibili.com/video/BV1eNUMzQEoQ",
-      "cover": "https://i0.hdslb.com/bfs/archive/72467b3c4ae677d3f46871e47df9b11bee1e003c.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 13363,
-        "like": 1168,
-        "reply": 112,
-        "danmaku": 217,
-        "favorite": 161,
-        "coin": 0,
-        "share": 0,
-        "fans": 253270
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        }
-      ],
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 120.72
-    },
-    {
-      "id": "bili:BV1syUTzKE1Y",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "日报新增内存价格指数｜显卡日报",
-      "author": "芝士华莱士",
-      "url": "https://www.bilibili.com/video/BV1syUTzKE1Y",
-      "cover": "https://i0.hdslb.com/bfs/archive/749e0a96f290d4dfadb9aed09c7e4aead079d3b5.jpg",
-      "summary": "日报有用记得三连哦，你的鼓励真的很重要～",
-      "metrics": {
-        "play": 128271,
-        "like": 6078,
-        "reply": 844,
-        "danmaku": 220,
-        "favorite": 317,
-        "coin": 0,
-        "share": 0,
-        "fans": 564002
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "dark-horse",
-          "label": "🐴 近期黑马",
-          "tone": "primary"
-        },
-        {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-15T10:08:06.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 119.88
+      "publishedAt": "2026-12-09T13:13:17.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 118.47
     },
     {
       "id": "bili:BV1qkkvzSEH8",
@@ -2778,14 +2870,14 @@
       "cover": "https://i1.hdslb.com/bfs/archive/6036f4ef9b01e180b05852f05dd6892f13566a23.jpg",
       "summary": "本视频全程无广！无任何厂家充值！所有产品均为自费购买，实拍实测，横评对比！大家可以放心抄作业 制作不易，拜托各位观众老爷帮忙点点赞吧!",
       "metrics": {
-        "play": 581581,
-        "like": 36294,
-        "reply": 4789,
-        "danmaku": 641,
-        "favorite": 15149,
+        "play": 587468,
+        "like": 36458,
+        "reply": 4902,
+        "danmaku": 643,
+        "favorite": 15276,
         "coin": 0,
         "share": 0,
-        "fans": 1150594
+        "fans": 1150521
       },
       "comments": [],
       "badges": [
@@ -2801,151 +2893,26 @@
         }
       ],
       "publishedAt": "2026-12-02T13:40:17.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 118.09
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 117.79
     },
     {
-      "id": "bili:BV1RhU3zhEd8",
+      "id": "bili:BV19smdzJEYB",
       "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "【建议收藏】年末随身WiFi撕破脸锐评！花哨的配置哪些才是真有用？|随身WiFi选购攻略|随身WiFi测评|随身WiFi推荐|高性价比|租房党|上班族|学生党",
-      "author": "搞点黑科技",
-      "url": "https://www.bilibili.com/video/BV1RhU3zhEd8",
-      "cover": "https://i1.hdslb.com/bfs/archive/926d053b22b2087414b74a295b81200c1df9fc91.jpg",
+      "category": "bili-knowledge",
+      "title": "时至今日，人类并不知道引力有多强？",
+      "author": "李论科学",
+      "url": "https://www.bilibili.com/video/BV19smdzJEYB",
+      "cover": "https://i1.hdslb.com/bfs/archive/520f6436966c29e01ec93ab8ffc9184062d99fae.jpg",
       "summary": "",
       "metrics": {
-        "play": 6583,
-        "like": 446,
-        "reply": 45,
-        "danmaku": 122,
-        "favorite": 412,
+        "play": 12661,
+        "like": 938,
+        "reply": 66,
+        "danmaku": 14,
+        "favorite": 138,
         "coin": 0,
-        "share": 0,
-        "fans": 437911
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        }
-      ],
-      "publishedAt": "2026-12-16T02:46:36.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 117.23
-    },
-    {
-      "id": "bili:BV1FEU3z6EZu",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "最惨富哥！修电脑被打劫，又花17000买了个组装机",
-      "author": "刘大师兄笔记本维修",
-      "url": "https://www.bilibili.com/video/BV1FEU3z6EZu",
-      "cover": "https://i0.hdslb.com/bfs/archive/22480410fd862417dde6d4d87780db4f8f1ad519.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 5997,
-        "like": 470,
-        "reply": 76,
-        "danmaku": 63,
-        "favorite": 51,
-        "coin": 0,
-        "share": 0,
-        "fans": 349536
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        }
-      ],
-      "publishedAt": "2026-12-16T09:30:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 116.61
-    },
-    {
-      "id": "bili:BV19kUKzmE9b",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "两年前的骁龙8至尊版还流畅吗？2026买新还是买旧？",
-      "author": "WHYLAB",
-      "url": "https://www.bilibili.com/video/BV19kUKzmE9b",
-      "cover": "https://i2.hdslb.com/bfs/archive/5bf3987afecbb836b9fffe826c7a4023ff1123ab.jpg",
-      "summary": "买骁龙 8 至尊版最好的时间，一个是 2024 年，另一个是现在。芯片还是那颗芯片，但新机和老旗舰的取舍已经完全不一样了。新机有万级电池、新调度和高刷屏；老旗舰有潜望长焦、旗舰影像和大存储。同价位下，到底是买新更稳，还是淘旧更香？老机器有没有被负优化？",
-      "metrics": {
-        "play": 41313,
-        "like": 1801,
-        "reply": 400,
-        "danmaku": 767,
-        "favorite": 931,
-        "coin": 0,
-        "share": 0,
-        "fans": 701318
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        }
-      ],
-      "publishedAt": "2026-12-15T11:47:17.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 115.03
-    },
-    {
-      "id": "bili:BV1U7C8zsEKJ",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "Ora：全球首个下一代决策式实时视觉交互模型",
-      "author": "iPollo-Ora",
-      "url": "https://www.bilibili.com/video/BV1U7C8zsEKJ",
-      "cover": "https://i1.hdslb.com/bfs/archive/a04b3de18eee898dd9ec0b8949d9f60cd2cc5769.jpg",
-      "summary": "12 月 15 日，iPollo 将向全世界发布 Ora。 过去几年，大语言模型让机器学会了人类的语言。接下来的十年，属于能够理解空间、时间与因果的智能。我们把它称为时空智能，Ora 是我们迈出的第一步。 Ora 的核心是原生时空决策模型 NSDM。今天的生成式模型，大多在稠密的像素或潜空间中逐步采样。NSDM 把计算迁移到稀疏的时空状态空间，以视觉符号为基本单元，对几何、拓扑、运动、音频与时间做联合决策，实时推演世界的下一个状态。 我们的目标，是让 AI 用一个实时生成、持续演化、可以交互的视觉空间，来",
-      "metrics": {
-        "play": 174941,
-        "like": 4758,
-        "reply": 1124,
-        "danmaku": 173,
-        "favorite": 4404,
-        "coin": 0,
-        "share": 0,
-        "fans": 5418
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "breakout",
-          "label": "🐣 小号爆款",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-08T15:10:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 114.46
-    },
-    {
-      "id": "bili:BV1aHUAzvEzV",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "硬件≠体验?! vivo S70旗舰版,14天使用实话实说！",
-      "author": "小猪隊长",
-      "url": "https://www.bilibili.com/video/BV1aHUAzvEzV",
-      "cover": "https://i0.hdslb.com/bfs/archive/1a83b2b109fca52e62dc378804f5e38df4b4d6d4.jpg",
-      "summary": "-",
-      "metrics": {
-        "play": 77833,
-        "like": 3087,
-        "reply": 319,
-        "danmaku": 280,
-        "favorite": 1089,
-        "coin": 0,
-        "share": 0,
-        "fans": 122785
+        "share": 0
       },
       "comments": [],
       "badges": [
@@ -2955,14 +2922,45 @@
           "tone": "warning"
         },
         {
-          "key": "brand-new",
-          "label": "🌱 新星起飞",
-          "tone": "success"
+          "key": "dark-horse",
+          "label": "🐴 近期黑马",
+          "tone": "primary"
         }
       ],
-      "publishedAt": "2026-12-15T04:03:56.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 113.88
+      "publishedAt": "2026-12-17T02:40:48.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 117.77
+    },
+    {
+      "id": "bili:BV1u2khzhEZ3",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "绝版旗舰？狂降到 5999 的 OPPO Find X9Ultra 还能买吗？",
+      "author": "冷君ColdDream",
+      "url": "https://www.bilibili.com/video/BV1u2khzhEZ3",
+      "cover": "https://i0.hdslb.com/bfs/archive/9be724518bc7d778831ca052769447aadcd2c9aa.jpg",
+      "summary": "-",
+      "metrics": {
+        "play": 60873,
+        "like": 8551,
+        "reply": 438,
+        "danmaku": 354,
+        "favorite": 3620,
+        "coin": 0,
+        "share": 0,
+        "fans": 197420
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-05T05:52:44.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 113.95
     },
     {
       "id": "bili:BV1mP1sz1E1R",
@@ -2974,14 +2972,14 @@
       "cover": "https://i0.hdslb.com/bfs/archive/2d441f87ab43f277e325af340f7e28b46fa50762.jpg",
       "summary": "在上一代发布一年之后，华为Mate X8 也终于迎来了一波大更新",
       "metrics": {
-        "play": 1939961,
-        "like": 18695,
-        "reply": 1123,
-        "danmaku": 1272,
-        "favorite": 6820,
+        "play": 1940806,
+        "like": 18710,
+        "reply": 1124,
+        "danmaku": 1273,
+        "favorite": 6821,
         "coin": 0,
         "share": 0,
-        "fans": 2748281
+        "fans": 2748250
       },
       "comments": [],
       "badges": [
@@ -2992,27 +2990,27 @@
         }
       ],
       "publishedAt": "2026-11-27T07:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 113.54
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 113.29
     },
     {
-      "id": "bili:BV1XsyAzZE1U",
+      "id": "bili:BV1jymmzvEou",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "【科技补全132】GPT-6.3 Astra发布，OpenAI王者归来！手机电脑市场全面崩盘，销量跌回20年前；",
-      "author": "玄离199",
-      "url": "https://www.bilibili.com/video/BV1XsyAzZE1U",
-      "cover": "https://i0.hdslb.com/bfs/archive/e4e09661fc5bf3b23afd8cb292648184fa8c980f.jpg",
-      "summary": "- 黄仁勋年薪降至一美元 ➡️跳转03:50 - OpenAI 发布 GPT-6.3 Astra ➡️跳转05:14 - 512G闪存芯片价格下跌20.46% ➡️跳转10:18 - 手机电脑销量崩盘，跌回20年前 ➡️跳转11:20",
+      "title": "4.5代QD-OLED+2K 320Hz，显示界黑神话？飞利浦弈威黑·神画27M4N6500U显示器评测",
+      "author": "评测臻选",
+      "url": "https://www.bilibili.com/video/BV1jymmzvEou",
+      "cover": "https://i1.hdslb.com/bfs/archive/92d2bb4fcb451e3cbcc5f5884e8769807b7b971d.jpg",
+      "summary": "预算不到2800想冲OLED电竞显示器，又怕白天开灯泛紫、高温烧屏？ 这台飞利浦弈威黑·神画 27M4N6500U 直接把痛点补齐了： 26.5英寸4.5代 QD-OLED，2K320Hz高刷+ClearMR 18000 用上AR3.0镜面黑透屏（0.7%低反射+3H 硬度），开灯黑位也沉得下去 还有石墨烯+大面积铝合金背板智冷散热、专业模式ΔE＜1 专业色准 实测烤机、色彩表现，游戏延迟和开灯抗反光表现到底怎么样？一期测透！",
       "metrics": {
-        "play": 103521,
-        "like": 5278,
-        "reply": 705,
-        "danmaku": 728,
-        "favorite": 2435,
+        "play": 27717,
+        "like": 1367,
+        "reply": 112,
+        "danmaku": 84,
+        "favorite": 236,
         "coin": 0,
         "share": 0,
-        "fans": 675158
+        "fans": 746088
       },
       "comments": [],
       "badges": [
@@ -3022,40 +3020,71 @@
           "tone": "warning"
         }
       ],
-      "publishedAt": "2026-12-12T11:12:40.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 110.48
+      "publishedAt": "2026-12-16T10:24:27.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 110.69
     },
     {
-      "id": "bili:BV1X4CbzbEiS",
+      "id": "bili:BV1FEU3z6EZu",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "首发抢先看！杀疯了 小米18标准版详细体验 | 双两亿镜头 潜望大底长焦看齐Pro「科技美学体验」",
-      "author": "科技美学",
-      "url": "https://www.bilibili.com/video/BV1X4CbzbEiS",
-      "cover": "https://i2.hdslb.com/bfs/archive/52d3ca7e0cc9159dde711f4f508cfd99eaa0c066.jpg",
-      "summary": "首发抢先看！杀疯了 小米18标准版详细体验 | 双两亿镜头 潜望大底长焦看齐Pro「科技美学体验」 *由厂商提供测试机 视频含部分推广内容",
+      "title": "最惨富哥！修电脑被打劫，又花17000买了个组装机",
+      "author": "刘大师兄笔记本维修",
+      "url": "https://www.bilibili.com/video/BV1FEU3z6EZu",
+      "cover": "https://i0.hdslb.com/bfs/archive/22480410fd862417dde6d4d87780db4f8f1ad519.jpg",
+      "summary": "",
       "metrics": {
-        "play": 590643,
-        "like": 7515,
-        "reply": 3198,
-        "danmaku": 984,
-        "favorite": 1157,
+        "play": 12550,
+        "like": 959,
+        "reply": 165,
+        "danmaku": 128,
+        "favorite": 100,
         "coin": 0,
         "share": 0,
-        "fans": 4469995
+        "fans": 349634
       },
       "comments": [],
       "badges": [
         {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
         }
       ],
-      "publishedAt": "2026-12-09T02:10:09.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 108.68
+      "publishedAt": "2026-12-16T09:30:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 109.86
+    },
+    {
+      "id": "bili:BV143mDz9Euh",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "华为鸿蒙大推送丨骁龙8至尊贵25%丨华为nova17万级电池—科技信息差",
+      "author": "迪科技",
+      "url": "https://www.bilibili.com/video/BV143mDz9Euh",
+      "cover": "https://i2.hdslb.com/bfs/archive/a865787d8eb84e2cdb52f46d8ff6ae9f78724ab7.jpg",
+      "summary": "1.华为鸿蒙大推送 2.骁龙8至尊贵25% 3.华为nova17万级电池 4.安卓公平运存机制认证 5.中美芯片差距曾只有1年 6.GPT6.3拼回碎纸 7.苹果27.4内测推送 8.苹果20周年引入陶瓷工艺 9.小米澎湃OS4二测 10.百度文心智能体停运",
+      "metrics": {
+        "play": 18194,
+        "like": 816,
+        "reply": 164,
+        "danmaku": 74,
+        "favorite": 71,
+        "coin": 0,
+        "share": 0,
+        "fans": 76496
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-16T12:38:03.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 106.51
     },
     {
       "id": "bili:BV1qfChzLEZB",
@@ -3067,14 +3096,14 @@
       "cover": "https://i1.hdslb.com/bfs/archive/8b0da1799f79f488fbde7fd7b6b1978b3fd58f36.jpg",
       "summary": "人像特长生，长焦小夯机——vivo S70旗舰版来了，还带来了全新配件，这期视频咱们就来看看它的颜值和人像功能！",
       "metrics": {
-        "play": 511070,
-        "like": 8004,
-        "reply": 186,
-        "danmaku": 269,
-        "favorite": 2153,
+        "play": 511476,
+        "like": 8014,
+        "reply": 187,
+        "danmaku": 272,
+        "favorite": 2159,
         "coin": 0,
         "share": 0,
-        "fans": 1265018
+        "fans": 1264970
       },
       "comments": [],
       "badges": [
@@ -3085,39 +3114,8 @@
         }
       ],
       "publishedAt": "2026-12-09T01:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 106.95
-    },
-    {
-      "id": "bili:BV1owCRzrEDh",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "vivo S70系列价格公布！弹幕满屏逆天，666这价格是认真的吗？vivo S7O价格不烧心，让友商怎么办！",
-      "author": "同学的童话",
-      "url": "https://www.bilibili.com/video/BV1owCRzrEDh",
-      "cover": "https://i1.hdslb.com/bfs/archive/0aeac20483a902b2010bbc601252f03865311fb8.jpg",
-      "summary": "-",
-      "metrics": {
-        "play": 34283,
-        "like": 227,
-        "reply": 261,
-        "danmaku": 100,
-        "favorite": 28,
-        "coin": 0,
-        "share": 0,
-        "fans": 1540
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "breakout",
-          "label": "🐣 小号爆款",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-14T12:26:42.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 106.93
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 106.31
     },
     {
       "id": "bili:BV1jAkxzxEp3",
@@ -3129,101 +3127,82 @@
       "cover": "https://i1.hdslb.com/bfs/archive/150397897e8f2a2e8400a7f744764f37e969caeb.jpg",
       "summary": "",
       "metrics": {
-        "play": 316395,
-        "like": 16505,
-        "reply": 912,
-        "danmaku": 316,
-        "favorite": 1006,
+        "play": 323779,
+        "like": 16654,
+        "reply": 938,
+        "danmaku": 321,
+        "favorite": 1016,
         "coin": 0,
         "share": 0,
-        "fans": 1733528
+        "fans": 1733516
       },
       "comments": [],
       "badges": [],
       "publishedAt": "2026-12-04T09:27:18.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 105.72
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 105.42
     },
     {
-      "id": "bili:BV1Rykvz7EAH",
+      "id": "bili:BV1owCRzrEDh",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "(双12电脑配置推荐)硬件涨价怎么配不亏？耗资30W+实测，教你把预算花在DIY装机刀刃上，全实拍实测!",
-      "author": "评测臻选",
-      "url": "https://www.bilibili.com/video/BV1Rykvz7EAH",
-      "cover": "https://i0.hdslb.com/bfs/archive/87c7f31e1897d9dff2d60311936c646f6a301792.jpg",
-      "summary": "最近市场市场依旧动荡，真有刚需的小伙伴，建议尽快入手哦~ 本期配置推荐，全部采用实拍实测，每个型号都有详解详测，并从2K价位到4W价位，再从游戏到生产力，做到了价位需求全覆盖的26套配置，如果对你有帮助的话，发财的小手三连点一点，万分感谢~",
+      "title": "vivo S70系列价格公布！弹幕满屏逆天，666这价格是认真的吗？vivo S7O价格不烧心，让友商怎么办！",
+      "author": "同学的童话",
+      "url": "https://www.bilibili.com/video/BV1owCRzrEDh",
+      "cover": "https://i1.hdslb.com/bfs/archive/0aeac20483a902b2010bbc601252f03865311fb8.jpg",
+      "summary": "-",
       "metrics": {
-        "play": 570619,
-        "like": 9816,
-        "reply": 1758,
-        "danmaku": 484,
-        "favorite": 5008,
+        "play": 35660,
+        "like": 238,
+        "reply": 267,
+        "danmaku": 106,
+        "favorite": 31,
         "coin": 0,
         "share": 0,
-        "fans": 746089
+        "fans": 1541
       },
       "comments": [],
       "badges": [
         {
-          "key": "hot",
-          "label": "🔥 播放破 50 万",
-          "tone": "error"
+          "key": "breakout",
+          "label": "🐣 小号爆款",
+          "tone": "success"
         }
       ],
-      "publishedAt": "2026-12-02T13:21:09.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 105.67
+      "publishedAt": "2026-12-14T12:26:42.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 105.18
     },
     {
-      "id": "bili:BV1vtUuzREFj",
+      "id": "bili:BV1pJCxzqEbh",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "《显卡价格日报》12月16日｜第1093期｜DDR4双16G跌破700元！存储要大跳水，内存最多跌66%，闪存最多跌79%",
-      "author": "显卡价格信息",
-      "url": "https://www.bilibili.com/video/BV1vtUuzREFj",
-      "cover": "https://i2.hdslb.com/bfs/archive/6ee6a21fa20328ecbd857e30b8b4135f91469c92.jpg",
-      "summary": "",
+      "title": "【全978集】目前B站最全最细的Python+AI零基础全套教程（包含爬虫+数据分析+AI）全程干货，学完即可就业！从入门到精通Python，看完这一套就够了！",
+      "author": "Python入门零基础教程君",
+      "url": "https://www.bilibili.com/video/BV1pJCxzqEbh",
+      "cover": "https://i2.hdslb.com/bfs/archive/c2a7f5813b2a71efd3aab78f369fe02577f75747.jpg",
+      "summary": "本套教程为今年最新录制，非常适合毫无编程经验的零基础小白，用来学习提升自己，为后续学习打下坚实的基础 老师会手把手带你学习，包含所有干货和教学！",
       "metrics": {
-        "play": 14930,
-        "like": 425,
-        "reply": 46,
-        "danmaku": 5,
-        "favorite": 34,
+        "play": 9339,
+        "like": 654,
+        "reply": 251,
+        "danmaku": 576,
+        "favorite": 1076,
         "coin": 0,
         "share": 0,
-        "fans": 9951
+        "fans": 117728
       },
       "comments": [],
-      "badges": [],
-      "publishedAt": "2026-12-15T14:17:50.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 102.3
-    },
-    {
-      "id": "bili:BV1QMCXzfEfJ",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "显卡这么贵，核显能先过渡吗？",
-      "author": "缴柏廷",
-      "url": "https://www.bilibili.com/video/BV1QMCXzfEfJ",
-      "cover": "https://i2.hdslb.com/bfs/archive/b73f3363d668a95616d887e0c440a15e4f1b4a45.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 39852,
-        "like": 1255,
-        "reply": 305,
-        "danmaku": 48,
-        "favorite": 310,
-        "coin": 0,
-        "share": 0,
-        "fans": 62375
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 101.87
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-11T08:02:04.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 103.07
     },
     {
       "id": "bili:BV18ryDzpEAE",
@@ -3235,14 +3214,14 @@
       "cover": "https://i0.hdslb.com/bfs/archive/202cb30b71488ea94c21f8c170b5831a135c082d.jpg",
       "summary": "仅百元的高颜值娱乐本~",
       "metrics": {
-        "play": 127449,
-        "like": 4603,
-        "reply": 446,
-        "danmaku": 164,
-        "favorite": 3421,
+        "play": 128695,
+        "like": 4633,
+        "reply": 448,
+        "danmaku": 165,
+        "favorite": 3444,
         "coin": 0,
         "share": 0,
-        "fans": 29076
+        "fans": 29176
       },
       "comments": [],
       "badges": [
@@ -3258,120 +3237,114 @@
         }
       ],
       "publishedAt": "2026-11-23T10:53:05.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 101.61
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 101.45
     },
     {
-      "id": "bili:BV1hGUKzuEAA",
+      "id": "bili:BV1ZeUPzLEik",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "《显卡价格日报》12月15日加更｜AMD RX 9050大曝光！入门卡出撼讯半高三风扇版：小机箱能装，但还得接8pin",
+      "title": "BBC：Anthropic 首席执行官表示，我们尚不清楚人工智能模型的工作原理 | BBC 新闻",
+      "author": "Web3天空之城",
+      "url": "https://www.bilibili.com/video/BV1ZeUPzLEik",
+      "cover": "https://i2.hdslb.com/bfs/archive/84131548c0f2a6a4d702e2723fdffa6be7398e16.jpg",
+      "summary": "人工智能科技企业负责人达里奥·阿莫代伊与投资人亚历克斯·哈斯特里克围绕人工智能的内部机制与安全风险展开了深入探讨。达里奥·阿莫代伊指出，当前人工智能模型依赖海量数据进行自组织学习，行业尚无法完全洞察其内部具体运作机理，这种不可知性引发了人们对系统安全性的担忧。 亚历克斯·哈斯特里克进一步分析了自主化技术的潜在威胁，指出自主决策系统的发展正逐渐削弱人类在关键链条中的干预能力。此外，随着小型模块化数据中心等硬件的发展，对技术扩散的限制愈发困难。哈斯特里克强调，人工智能兼具巨大益处与深远风险，鉴于其极快的普及",
+      "metrics": {
+        "play": 65163,
+        "like": 387,
+        "reply": 328,
+        "danmaku": 18,
+        "favorite": 568,
+        "coin": 0,
+        "share": 0,
+        "fans": 481813
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": "2026-12-15T00:38:11.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 101.14
+    },
+    {
+      "id": "bili:BV1bNmDzZExM",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "【内存日报】12月16日|显卡专报:AMD新卡皇曝光！36GB显存+1.2万核心，光追直接翻倍，A卡要杀回高端！",
+      "author": "内存硬件信息",
+      "url": "https://www.bilibili.com/video/BV1bNmDzZExM",
+      "cover": "https://i0.hdslb.com/bfs/archive/4ca6829ffd4b5927ed2dd4e9ea10d7afeb52987d.jpg",
+      "summary": "AMD新卡皇曝光！36GB显存+1.2万核心，光追直接翻倍，A卡要杀回高端！",
+      "metrics": {
+        "play": 7552,
+        "like": 185,
+        "reply": 56,
+        "danmaku": 3,
+        "favorite": 13,
+        "coin": 0,
+        "share": 0,
+        "fans": 1198
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "breakout",
+          "label": "🐣 小号爆款",
+          "tone": "success"
+        }
+      ],
+      "publishedAt": "2026-12-16T14:03:38.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 100.88
+    },
+    {
+      "id": "bili:BV1QMCXzfEfJ",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "显卡这么贵，核显能先过渡吗？",
+      "author": "缴柏廷",
+      "url": "https://www.bilibili.com/video/BV1QMCXzfEfJ",
+      "cover": "https://i2.hdslb.com/bfs/archive/b73f3363d668a95616d887e0c440a15e4f1b4a45.jpg",
+      "summary": "",
+      "metrics": {
+        "play": 42818,
+        "like": 1302,
+        "reply": 330,
+        "danmaku": 49,
+        "favorite": 348,
+        "coin": 0,
+        "share": 0,
+        "fans": 62392
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 100.33
+    },
+    {
+      "id": "bili:BV1hcmDzhEpC",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "《显卡价格日报》12月17日｜第1094期｜RTX 3070 Ti后续：复产月底出货！用的是3080 Ti大核心",
       "author": "显卡价格信息",
-      "url": "https://www.bilibili.com/video/BV1hGUKzuEAA",
-      "cover": "https://i0.hdslb.com/bfs/archive/93c3a1ce5507283248b789ab326d1d2f88fb1d27.jpg",
+      "url": "https://www.bilibili.com/video/BV1hcmDzhEpC",
+      "cover": "https://i0.hdslb.com/bfs/archive/17db65f02abc1b031e46428f6a793f88d7fb734a.jpg",
       "summary": "",
       "metrics": {
-        "play": 25084,
-        "like": 564,
-        "reply": 111,
-        "danmaku": 14,
-        "favorite": 41,
+        "play": 13069,
+        "like": 284,
+        "reply": 65,
+        "danmaku": 5,
+        "favorite": 12,
         "coin": 0,
         "share": 0,
-        "fans": 9951
+        "fans": 10175
       },
       "comments": [],
       "badges": [],
-      "publishedAt": "2026-12-15T05:08:41.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 100.5
-    },
-    {
-      "id": "bili:BV1K4C1zeEZu",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "盘点一周AI大事(12月13日)｜GPT6.3重夺最强",
-      "author": "产品君",
-      "url": "https://www.bilibili.com/video/BV1K4C1zeEZu",
-      "cover": "https://i1.hdslb.com/bfs/archive/0d7a0dbc272515f551f38f3b419eadc29412d18d.jpg",
-      "summary": "OpenAI发布「GPT-6.3 Astra」旗舰模型 Google上线最强图像模型「Nano Banana 3」 Anthropic透露下一代模型「Model 7」风险 阿里上线最强视频模型「HappyWan」 研究员开源最强小模型「Nanbeige4.3-3B」 Midjourney正式上线「Midjourney V9」 Google上线最强语音识别模型「Gemini Transcribe & Live 1」 ACE放出最强开源音乐模型「ACE Music V1 Flash」 宇树开源机器人Skill",
-      "metrics": {
-        "play": 31133,
-        "like": 884,
-        "reply": 183,
-        "danmaku": 39,
-        "favorite": 762,
-        "coin": 0,
-        "share": 0,
-        "fans": 256890
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        }
-      ],
-      "publishedAt": "2026-12-13T14:51:43.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 99.06
-    },
-    {
-      "id": "bili:BV1EJUTzWEAh",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "【百元电脑】340¥就能买到小米轻薄本？全功能C口/金属机身/甚至比硬币还薄？！",
-      "author": "游手好闲的青大入",
-      "url": "https://www.bilibili.com/video/BV1EJUTzWEAh",
-      "cover": "https://i1.hdslb.com/bfs/archive/04d97e4f2e3189a56ee34abe4d2f42d30a1fc55f.jpg",
-      "summary": "目前最便宜的小米轻薄本~适合作为备用机",
-      "metrics": {
-        "play": 17241,
-        "like": 450,
-        "reply": 121,
-        "danmaku": 114,
-        "favorite": 291,
-        "coin": 0,
-        "share": 0,
-        "fans": 29076
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": "2026-12-15T11:09:59.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 98.96
-    },
-    {
-      "id": "bili:BV1yZUPzfEei",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "老将重新上桌！来到700价位的12600KF值得玩吗？「穷数码」",
-      "author": "穷数码CHANNEL",
-      "url": "https://www.bilibili.com/video/BV1yZUPzfEei",
-      "cover": "https://i1.hdslb.com/bfs/archive/81313e87e8acfec21c664c4c6acbcadb04c42b0d.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 5069,
-        "like": 207,
-        "reply": 86,
-        "danmaku": 9,
-        "favorite": 36,
-        "coin": 0,
-        "share": 0,
-        "fans": 94279
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        }
-      ],
-      "publishedAt": "2026-12-16T03:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 98.65
+      "publishedAt": "2026-12-16T14:20:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 97.61
     },
     {
       "id": "bili:BV1P618z4Epf",
@@ -3383,182 +3356,45 @@
       "cover": "https://i2.hdslb.com/bfs/archive/5753a959208f5e18baf68c879523712e149e8656.jpg",
       "summary": "12月哪些显卡可以买？性价比最高！现在可以配电脑吗？ 全是路边一条！买什么买，被门夹了才会买！！！ 忍住兄弟们，等我通知！！！！",
       "metrics": {
-        "play": 154544,
-        "like": 3383,
-        "reply": 2146,
-        "danmaku": 591,
-        "favorite": 1404,
+        "play": 157087,
+        "like": 3421,
+        "reply": 2166,
+        "danmaku": 596,
+        "favorite": 1429,
         "coin": 0,
         "share": 0,
-        "fans": 57868
+        "fans": 58073
       },
       "comments": [],
       "badges": [],
       "publishedAt": "2026-11-27T18:17:07.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 97.53
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 97.39
     },
     {
-      "id": "bili:BV1r5m2zKEGv",
+      "id": "bili:BV1vtUuzREFj",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "《显卡价格日报》12月16日加更｜英特尔新U皇要来了！酷睿Ultra 9系列跑分泄露：28核单核领先9800X3D 22%，旗舰52核+288MB大缓存",
+      "title": "《显卡价格日报》12月16日｜第1093期｜DDR4双16G跌破700元！存储要大跳水，内存最多跌66%，闪存最多跌79%",
       "author": "显卡价格信息",
-      "url": "https://www.bilibili.com/video/BV1r5m2zKEGv",
-      "cover": "https://i0.hdslb.com/bfs/archive/ba1f5033e81f96df77d6b8a64756ebc44b300589.jpg",
+      "url": "https://www.bilibili.com/video/BV1vtUuzREFj",
+      "cover": "https://i2.hdslb.com/bfs/archive/6ee6a21fa20328ecbd857e30b8b4135f91469c92.jpg",
       "summary": "",
       "metrics": {
-        "play": 5562,
-        "like": 137,
-        "reply": 36,
-        "danmaku": 11,
-        "favorite": 18,
+        "play": 18845,
+        "like": 538,
+        "reply": 60,
+        "danmaku": 7,
+        "favorite": 49,
         "coin": 0,
         "share": 0,
-        "fans": 9951
+        "fans": 10175
       },
       "comments": [],
       "badges": [],
-      "publishedAt": "2026-12-16T06:18:50.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 97.15
-    },
-    {
-      "id": "bili:BV1ank8zbEaG",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "华强北Duo阔直板开箱测评①",
-      "author": "数码农夫",
-      "url": "https://www.bilibili.com/video/BV1ank8zbEaG",
-      "cover": "https://i1.hdslb.com/bfs/archive/418553716e35475fe19f2e245b71532c5fe13c75.jpg",
-      "summary": "-",
-      "metrics": {
-        "play": 71661,
-        "like": 1170,
-        "reply": 311,
-        "danmaku": 318,
-        "favorite": 229,
-        "coin": 0,
-        "share": 0,
-        "fans": 223
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "breakout",
-          "label": "🐣 小号爆款",
-          "tone": "success"
-        }
-      ],
-      "publishedAt": "2026-12-05T01:45:40.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 97.07
-    },
-    {
-      "id": "bili:BV1fHU3zqEzQ",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "固态降价！1TB跌到442，2TB跌到999，5060今日3105，5060ti今日3555，12.16日显卡价格",
-      "author": "惊叹号diy电脑",
-      "url": "https://www.bilibili.com/video/BV1fHU3zqEzQ",
-      "cover": "https://i1.hdslb.com/bfs/archive/f2ddf4ed9d2ceda8f4258ecb7f7c0f421952caf0.jpg",
-      "summary": "关注我，显卡硬件好价每天分享",
-      "metrics": {
-        "play": 8753,
-        "like": 136,
-        "reply": 77,
-        "danmaku": 3,
-        "favorite": 14,
-        "coin": 0,
-        "share": 0,
-        "fans": 70691
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": "2026-12-16T02:56:16.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 97.02
-    },
-    {
-      "id": "bili:BV1V8C9zeEQw",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "《显卡价格日报》12月15日｜第1092期｜显卡太贵卖不动！一个季度少卖120多万张，DDR5双48G降250元",
-      "author": "显卡价格信息",
-      "url": "https://www.bilibili.com/video/BV1V8C9zeEQw",
-      "cover": "https://i2.hdslb.com/bfs/archive/d6035c33a4a5640be19d38fc4929fc20ee7dbf60.jpg",
-      "summary": "",
-      "metrics": {
-        "play": 21624,
-        "like": 547,
-        "reply": 113,
-        "danmaku": 9,
-        "favorite": 35,
-        "coin": 0,
-        "share": 0,
-        "fans": 9951
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": "2026-12-14T14:20:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 97.02
-    },
-    {
-      "id": "bili:BV1LzCtzaEtL",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "只有3000多预算装台式电脑？按需升级思路分享",
-      "author": "农民新八",
-      "url": "https://www.bilibili.com/video/BV1LzCtzaEtL",
-      "cover": "https://i0.hdslb.com/bfs/archive/f93e051eb91f58b4150b3cc0ef5a2a1dcc00fe1c.jpg",
-      "summary": "无论买车还是买任何产品，了解自己需求 不被“创造需求洗脑”最重要 #装机# 省流： 0.主要是升级思路的分享 1.因为之前电脑在直播容易出现卡顿，起了换机想法，何奈换电脑实在是太贵了（所以只能部分更新一下； 2.任何消费品都没有一步到位，部分沿用老的配置，主要升级了主板、CPU以及加装了一块固态硬盘； 3.满足需求第一，满足需求第一，满足需求第一。现在使用足够，等到下一次想要的时候，也许内存已经降价了（希望",
-      "metrics": {
-        "play": 40352,
-        "like": 1283,
-        "reply": 788,
-        "danmaku": 305,
-        "favorite": 377,
-        "coin": 0,
-        "share": 0,
-        "fans": 323245
-      },
-      "comments": [],
-      "badges": [
-        {
-          "key": "interactive",
-          "label": "⚡ 互动率极高",
-          "tone": "warning"
-        }
-      ],
-      "publishedAt": "2026-12-12T02:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 96.46
-    },
-    {
-      "id": "bili:BV1PgyTzRE3b",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "【神车】全网最便宜5060和5060TI显卡主机，现在车还在！",
-      "author": "老冕丶送手办",
-      "url": "https://www.bilibili.com/video/BV1PgyTzRE3b",
-      "cover": "https://i2.hdslb.com/bfs/archive/dd0b0c6a57ebbe6a579a5cf64934d1bf50aa463f.jpg",
-      "summary": "【神车】全网最便宜5060和5060TI显卡主机，现在车还在！ 链接在Q群里，自取，关注UP，有好车好价会第一时间在群里发！ 关注老冕，让你剩下更多的米，买到最多的性能！",
-      "metrics": {
-        "play": 52135,
-        "like": 934,
-        "reply": 597,
-        "danmaku": 104,
-        "favorite": 375,
-        "coin": 0,
-        "share": 0,
-        "fans": 57868
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": "2026-12-13T00:30:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 95.34
+      "publishedAt": "2026-12-15T14:17:50.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 96.76
     },
     {
       "id": "bili:BV1e2yizXEeP",
@@ -3570,14 +3406,14 @@
       "cover": "https://i0.hdslb.com/bfs/archive/e8cc9ef5b01c2703f941b250aa1a8155db8872db.jpg",
       "summary": "-",
       "metrics": {
-        "play": 102573,
-        "like": 655,
-        "reply": 689,
+        "play": 104495,
+        "like": 667,
+        "reply": 693,
         "danmaku": 131,
-        "favorite": 583,
+        "favorite": 597,
         "coin": 0,
         "share": 0,
-        "fans": 1813
+        "fans": 1814
       },
       "comments": [],
       "badges": [
@@ -3588,8 +3424,8 @@
         }
       ],
       "publishedAt": "2026-11-25T01:31:19.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 95.24
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 95.18
     },
     {
       "id": "bili:BV1v8CyzkEGX",
@@ -3601,14 +3437,14 @@
       "cover": "https://i1.hdslb.com/bfs/archive/7cc68b03eae18575113be2d2abbdd08b18536245.jpg",
       "summary": "Mate90ProMax分享测评喵~（非专业内容，仅供参考）",
       "metrics": {
-        "play": 15796,
-        "like": 159,
-        "reply": 183,
-        "danmaku": 104,
-        "favorite": 109,
+        "play": 17854,
+        "like": 181,
+        "reply": 207,
+        "danmaku": 114,
+        "favorite": 127,
         "coin": 0,
         "share": 0,
-        "fans": 1600
+        "fans": 1605
       },
       "comments": [],
       "badges": [
@@ -3619,27 +3455,52 @@
         }
       ],
       "publishedAt": "2026-12-13T08:35:13.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 90.96
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 94.81
     },
     {
-      "id": "bili:BV1D1k9z8EUT",
+      "id": "bili:BV1PgyTzRE3b",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "程序员物种观察：古法编程 VS AI编程",
-      "author": "林粒粒呀",
-      "url": "https://www.bilibili.com/video/BV1D1k9z8EUT",
-      "cover": "https://i2.hdslb.com/bfs/archive/e768a4e32eadca87f319d62058d0a190245f8374.jpg",
-      "summary": "21 世纪 20 年代 程序员逐渐分化出了两个物种 古法程序员和 AI 程序员",
+      "title": "【神车】全网最便宜5060和5060TI显卡主机，现在车还在！",
+      "author": "老冕丶送手办",
+      "url": "https://www.bilibili.com/video/BV1PgyTzRE3b",
+      "cover": "https://i2.hdslb.com/bfs/archive/dd0b0c6a57ebbe6a579a5cf64934d1bf50aa463f.jpg",
+      "summary": "【神车】全网最便宜5060和5060TI显卡主机，现在车还在！ 链接在Q群里，自取，关注UP，有好车好价会第一时间在群里发！ 关注老冕，让你剩下更多的米，买到最多的性能！",
       "metrics": {
-        "play": 45311,
-        "like": 1609,
-        "reply": 527,
-        "danmaku": 181,
-        "favorite": 943,
+        "play": 55050,
+        "like": 981,
+        "reply": 612,
+        "danmaku": 105,
+        "favorite": 400,
         "coin": 0,
         "share": 0,
-        "fans": 724027
+        "fans": 58073
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": "2026-12-13T00:30:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 94.51
+    },
+    {
+      "id": "bili:BV1K4C1zeEZu",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "盘点一周AI大事(12月13日)｜GPT6.3重夺最强",
+      "author": "产品君",
+      "url": "https://www.bilibili.com/video/BV1K4C1zeEZu",
+      "cover": "https://i1.hdslb.com/bfs/archive/0d7a0dbc272515f551f38f3b419eadc29412d18d.jpg",
+      "summary": "OpenAI发布「GPT-6.3 Astra」旗舰模型 Google上线最强图像模型「Nano Banana 3」 Anthropic透露下一代模型「Model 7」风险 阿里上线最强视频模型「HappyWan」 研究员开源最强小模型「Nanbeige4.3-3B」 Midjourney正式上线「Midjourney V9」 Google上线最强语音识别模型「Gemini Transcribe & Live 1」 ACE放出最强开源音乐模型「ACE Music V1 Flash」 宇树开源机器人Skill",
+      "metrics": {
+        "play": 32237,
+        "like": 912,
+        "reply": 186,
+        "danmaku": 40,
+        "favorite": 798,
+        "coin": 0,
+        "share": 0,
+        "fans": 256924
       },
       "comments": [],
       "badges": [
@@ -3649,59 +3510,208 @@
           "tone": "warning"
         }
       ],
-      "publishedAt": "2026-12-08T10:15:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 90.42
+      "publishedAt": "2026-12-13T14:51:43.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 93.87
     },
     {
-      "id": "bili:BV1ajC1z3EAD",
+      "id": "bili:BV1yZUPzfEei",
       "platform": "bilibili",
       "category": "bili-tech",
-      "title": "iPhone 20首曝光🔥",
-      "author": "极客电台",
-      "url": "https://www.bilibili.com/video/BV1ajC1z3EAD",
-      "cover": "https://i1.hdslb.com/bfs/archive/0b44310010503d218e2a15ce713499364cfcedd6.jpg",
-      "summary": "🖼️ 全面屏方案调整与边框设计 🧱 3D 打印钛金属边框 📷 LOFIC 传感器与 HDR 原理 ⚡ 硅负极电池与续航预期 🗂️ 苹果内部代号与机型悬念 🔗 https://www.youtube.com/watch?v=jei3690P23M",
-      "metrics": {
-        "play": 39795,
-        "like": 213,
-        "reply": 108,
-        "danmaku": 13,
-        "favorite": 90,
-        "coin": 0,
-        "share": 0,
-        "fans": 29407
-      },
-      "comments": [],
-      "badges": [],
-      "publishedAt": "2026-12-13T10:00:00.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 88.29
-    },
-    {
-      "id": "bili:BV1Z6UMzoEk1",
-      "platform": "bilibili",
-      "category": "bili-tech",
-      "title": "微星5060TI 万图师 3602，瀚铠9070 超合金 4910，更新多款显卡低价，12.16显卡日报及价格汇总",
-      "author": "十六鸽diy显卡硬件",
-      "url": "https://www.bilibili.com/video/BV1Z6UMzoEk1",
-      "cover": "https://i2.hdslb.com/bfs/archive/518768f78cb11cf2d1e9a97e742d4a4f2ac2ca4e.jpg",
+      "title": "老将重新上桌！来到700价位的12600KF值得玩吗？「穷数码」",
+      "author": "穷数码CHANNEL",
+      "url": "https://www.bilibili.com/video/BV1yZUPzfEei",
+      "cover": "https://i1.hdslb.com/bfs/archive/81313e87e8acfec21c664c4c6acbcadb04c42b0d.jpg",
       "summary": "",
       "metrics": {
-        "play": 6343,
-        "like": 92,
-        "reply": 31,
-        "danmaku": 6,
-        "favorite": 17,
+        "play": 7012,
+        "like": 291,
+        "reply": 99,
+        "danmaku": 10,
+        "favorite": 53,
         "coin": 0,
         "share": 0,
-        "fans": 4708
+        "fans": 94438
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-16T03:00:00.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 90.31
+    },
+    {
+      "id": "bili:BV1MhCLzJE4z",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "别光看参数！一加 Ace 7 Pro 真实体验，优点和短板一次性说清！",
+      "author": "简数码",
+      "url": "https://www.bilibili.com/video/BV1MhCLzJE4z",
+      "cover": "https://i1.hdslb.com/bfs/archive/9fc2f1c0f5215e8168026653183982f0e7ad3090.jpg",
+      "summary": "有风扇，玩游戏手机不怎么发烫，还有不错的拍照能力，整体体验还不错！",
+      "metrics": {
+        "play": 15005,
+        "like": 711,
+        "reply": 489,
+        "danmaku": 107,
+        "favorite": 382,
+        "coin": 0,
+        "share": 0,
+        "fans": 54749
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-10T04:36:23.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 87.1
+    },
+    {
+      "id": "bili:BV1DXm1znEeL",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "打脸了兄弟们：显卡怎么突然就降了？",
+      "author": "摩西电脑",
+      "url": "https://www.bilibili.com/video/BV1DXm1znEeL",
+      "cover": "https://i2.hdslb.com/bfs/archive/de46cfbaec50f907e0902395e1ef856baf298e57.jpg",
+      "summary": "淘宝店铺：摩西电脑 欢迎小伙伴进店咨询！！",
+      "metrics": {
+        "play": 7119,
+        "like": 34,
+        "reply": 48,
+        "danmaku": 13,
+        "favorite": 6,
+        "coin": 0,
+        "share": 0,
+        "fans": 47724
       },
       "comments": [],
       "badges": [],
-      "publishedAt": "2026-12-15T16:30:38.000Z",
-      "fetchedAt": "2026-12-16T11:57:49.349Z",
-      "score": 88.08
+      "publishedAt": "2026-12-16T07:37:48.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 86.58
+    },
+    {
+      "id": "bili:BV1Sy1Lz4EpF",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "黄仁勋：普通人学Python？骂醒一个是一个！！！！",
+      "author": "Python教程中心",
+      "url": "https://www.bilibili.com/video/BV1Sy1Lz4EpF",
+      "cover": "https://i1.hdslb.com/bfs/archive/37033849f87ff4c373068ff4ba50d2ce6bce42ec.jpg",
+      "summary": "黄仁勋：普通人学Python？骂醒一个是一个！！！！",
+      "metrics": {
+        "play": 103041,
+        "like": 685,
+        "reply": 342,
+        "danmaku": 43,
+        "favorite": 802,
+        "coin": 0,
+        "share": 0,
+        "fans": 76229
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": "2026-11-29T08:58:03.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 84.11
+    },
+    {
+      "id": "bili:BV15BUPzCEFt",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "这么小的电源能扛住360W？超频又能坚持多久？酷态科30号笔记本适配器深度实测！",
+      "author": "离火测拆",
+      "url": "https://www.bilibili.com/video/BV15BUPzCEFt",
+      "cover": "https://i2.hdslb.com/bfs/archive/bbbf91f6402533e1021596f7334b449e71f6b13d.jpg",
+      "summary": "这么小的电源能扛住360W？超频又能坚持多久？酷态科30号笔记本适配器深度实测！ 这么小的体积，却拥有360W的额定输出能力，酷态科30号笔记本适配器究竟有多强？本期离火测拆将通过八个章节，从输出电压、静态稳压、转换效率、待机功耗、输出纹波、动态负载、原配线材损耗，到长时间满载烤机及超频保护，全面验证这台氮化镓适配器的实际电气性能。对于游戏本玩家来说，它能否成为原装大砖头电源的便携替代方案？让实测数据给出答案！ 兄弟们，喜欢这种硬核测拆内容的，别忘了点赞、收藏、投币、关注，测是为了了解，拆是为了真相！",
+      "metrics": {
+        "play": 5217,
+        "like": 180,
+        "reply": 88,
+        "danmaku": 1,
+        "favorite": 50,
+        "coin": 0,
+        "share": 0,
+        "fans": 51756
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-15T10:09:21.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 83.54
+    },
+    {
+      "id": "bili:BV1QzCvzyE1q",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "【百元电脑】11年前的雷神游戏本现在只要580￥甚至能玩星铁能打瓦？【雷神笔记本】",
+      "author": "游手好闲的青大入",
+      "url": "https://www.bilibili.com/video/BV1QzCvzyE1q",
+      "cover": "https://i0.hdslb.com/bfs/archive/7fb0a1c2bb909c46cea7cf3598883673711e6340.jpg",
+      "summary": "百元游戏本推荐，雷神911M笔记本~",
+      "metrics": {
+        "play": 21634,
+        "like": 759,
+        "reply": 175,
+        "danmaku": 118,
+        "favorite": 495,
+        "coin": 0,
+        "share": 0,
+        "fans": 29176
+      },
+      "comments": [],
+      "badges": [
+        {
+          "key": "interactive",
+          "label": "⚡ 互动率极高",
+          "tone": "warning"
+        }
+      ],
+      "publishedAt": "2026-12-09T10:56:32.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 82.87
+    },
+    {
+      "id": "bili:BV1EKUGzqEAq",
+      "platform": "bilibili",
+      "category": "bili-tech",
+      "title": "RTX 5050今天2099，正好等于首发价，这算回到正常了吗？",
+      "author": "每日显卡价格统计",
+      "url": "https://www.bilibili.com/video/BV1EKUGzqEAq",
+      "cover": "https://i2.hdslb.com/bfs/archive/08a687d5b7e14e7d7d1fcd22786f86a0efa833b1.jpg",
+      "summary": "2026年12月16日显卡价格统计。 RTX 5050 最低2099，正好等于国行首发价2099。 RTX 5070 Ti 最低7999，比国行首发6299贵27%（贵1700）。 RTX 5070 最低5599，比国行首发贵22%；RX 9070 最低5699，比建议价低10%，两张只差100。 RX 9070 XT 最低5299，比建议价低24%；RX 7650 GRE 最低2199，低27%。 RTX 5060 Ti 16G 最低4199、最高7799，同款价差3600。 到手价含券/补贴，价格随时",
+      "metrics": {
+        "play": 6366,
+        "like": 47,
+        "reply": 32,
+        "danmaku": 2,
+        "favorite": 7,
+        "coin": 0,
+        "share": 0,
+        "fans": 27885
+      },
+      "comments": [],
+      "badges": [],
+      "publishedAt": "2026-12-15T23:42:01.000Z",
+      "fetchedAt": "2026-12-17T06:44:20.138Z",
+      "score": 79.43
     }
   ]
 }
